@@ -1,0 +1,101 @@
+warehouse_id,warehouse_name,country,region,currency,capacity
+WH0001,Global Warehouse 1,Mexico,North America,MXN,14472
+WH0002,Global Warehouse 2,Germany,Europe,EUR,21530
+WH0003,Global Warehouse 3,South Korea,Asia Pacific,KRW,97726
+WH0004,Global Warehouse 4,Spain,Europe,EUR,29674
+WH0005,Global Warehouse 5,Switzerland,Europe,CHF,26194
+WH0006,Global Warehouse 6,Germany,Europe,EUR,85935
+WH0007,Global Warehouse 7,UK,Europe,GBP,74771
+WH0008,Global Warehouse 8,Nigeria,Africa,NGN,54291
+WH0009,Global Warehouse 9,Singapore,Asia Pacific,SGD,89589
+WH0010,Global Warehouse 10,Netherlands,Europe,EUR,56406
+WH0011,Global Warehouse 11,Mexico,North America,MXN,34445
+WH0012,Global Warehouse 12,Mexico,North America,MXN,49932
+WH0013,Global Warehouse 13,Kenya,Africa,KES,26579
+WH0014,Global Warehouse 14,Canada,North America,CAD,57910
+WH0015,Global Warehouse 15,Switzerland,Europe,CHF,74162
+WH0016,Global Warehouse 16,Switzerland,Europe,CHF,66666
+WH0017,Global Warehouse 17,UAE,Middle East,AED,55724
+WH0018,Global Warehouse 18,India,Asia Pacific,INR,99272
+WH0019,Global Warehouse 19,Australia,Asia Pacific,AUD,51897
+WH0020,Global Warehouse 20,New Zealand,Asia Pacific,NZD,51468
+WH0021,Global Warehouse 21,Argentina,South America,ARS,91847
+WH0022,Global Warehouse 22,USA,North America,USD,89955
+WH0023,Global Warehouse 23,Saudi Arabia,Middle East,SAR,14039
+WH0024,Global Warehouse 24,India,Asia Pacific,INR,52572
+WH0025,Global Warehouse 25,UAE,Middle East,AED,42812
+WH0026,Global Warehouse 26,China,Asia Pacific,CNY,75507
+WH0027,Global Warehouse 27,Germany,Europe,EUR,63850
+WH0028,Global Warehouse 28,Nigeria,Africa,NGN,55477
+WH0029,Global Warehouse 29,Mexico,North America,MXN,43003
+WH0030,Global Warehouse 30,France,Europe,EUR,49039
+WH0031,Global Warehouse 31,Germany,Europe,EUR,42238
+WH0032,Global Warehouse 32,Netherlands,Europe,EUR,91170
+WH0033,Global Warehouse 33,UAE,Middle East,AED,61623
+WH0034,Global Warehouse 34,Brazil,South America,BRL,82277
+WH0035,Global Warehouse 35,Canada,North America,CAD,33924
+WH0036,Global Warehouse 36,USA,North America,USD,17646
+WH0037,Global Warehouse 37,Kenya,Africa,KES,15729
+WH0038,Global Warehouse 38,UK,Europe,GBP,31631
+WH0039,Global Warehouse 39,Switzerland,Europe,CHF,92219
+WH0040,Global Warehouse 40,UK,Europe,GBP,32730
+WH0041,Global Warehouse 41,Italy,Europe,EUR,59657
+WH0042,Global Warehouse 42,Italy,Europe,EUR,66330
+WH0043,Global Warehouse 43,Kenya,Africa,KES,68650
+WH0044,Global Warehouse 44,South Korea,Asia Pacific,KRW,14696
+WH0045,Global Warehouse 45,USA,North America,USD,28775
+WH0046,Global Warehouse 46,Japan,Asia Pacific,JPY,34794
+WH0047,Global Warehouse 47,France,Europe,EUR,92031
+WH0048,Global Warehouse 48,Mexico,North America,MXN,35722
+WH0049,Global Warehouse 49,Singapore,Asia Pacific,SGD,51793
+WH0050,Global Warehouse 50,UK,Europe,GBP,61628
+WH0051,Global Warehouse 51,Argentina,South America,ARS,83144
+WH0052,Global Warehouse 52,Saudi Arabia,Middle East,SAR,39507
+WH0053,Global Warehouse 53,Argentina,South America,ARS,38445
+WH0054,Global Warehouse 54,Italy,Europe,EUR,92428
+WH0055,Global Warehouse 55,New Zealand,Asia Pacific,NZD,76595
+WH0056,Global Warehouse 56,Japan,Asia Pacific,JPY,84710
+WH0057,Global Warehouse 57,USA,North America,USD,72560
+WH0058,Global Warehouse 58,New Zealand,Asia Pacific,NZD,46926
+WH0059,Global Warehouse 59,New Zealand,Asia Pacific,NZD,79360
+WH0060,Global Warehouse 60,UAE,Middle East,AED,58549
+WH0061,Global Warehouse 61,Singapore,Asia Pacific,SGD,72177
+WH0062,Global Warehouse 62,Nigeria,Africa,NGN,60931
+WH0063,Global Warehouse 63,Australia,Asia Pacific,AUD,60153
+WH0064,Global Warehouse 64,Saudi Arabia,Middle East,SAR,57242
+WH0065,Global Warehouse 65,New Zealand,Asia Pacific,NZD,24287
+WH0066,Global Warehouse 66,Italy,Europe,EUR,38447
+WH0067,Global Warehouse 67,South Africa,Africa,ZAR,41909
+WH0068,Global Warehouse 68,UK,Europe,GBP,58820
+WH0069,Global Warehouse 69,Brazil,South America,BRL,36316
+WH0070,Global Warehouse 70,Argentina,South America,ARS,35726
+WH0071,Global Warehouse 71,Argentina,South America,ARS,96359
+WH0072,Global Warehouse 72,Qatar,Middle East,QAR,76799
+WH0073,Global Warehouse 73,USA,North America,USD,65877
+WH0074,Global Warehouse 74,USA,North America,USD,89884
+WH0075,Global Warehouse 75,Switzerland,Europe,CHF,62050
+WH0076,Global Warehouse 76,Germany,Europe,EUR,76029
+WH0077,Global Warehouse 77,South Korea,Asia Pacific,KRW,48904
+WH0078,Global Warehouse 78,India,Asia Pacific,INR,15294
+WH0079,Global Warehouse 79,Argentina,South America,ARS,49648
+WH0080,Global Warehouse 80,Kenya,Africa,KES,69418
+WH0081,Global Warehouse 81,Canada,North America,CAD,44033
+WH0082,Global Warehouse 82,India,Asia Pacific,INR,34303
+WH0083,Global Warehouse 83,France,Europe,EUR,57558
+WH0084,Global Warehouse 84,Spain,Europe,EUR,39390
+WH0085,Global Warehouse 85,Germany,Europe,EUR,63453
+WH0086,Global Warehouse 86,Switzerland,Europe,CHF,22915
+WH0087,Global Warehouse 87,Kenya,Africa,KES,54896
+WH0088,Global Warehouse 88,Brazil,South America,BRL,55940
+WH0089,Global Warehouse 89,Nigeria,Africa,NGN,37663
+WH0090,Global Warehouse 90,Netherlands,Europe,EUR,61269
+WH0091,Global Warehouse 91,Japan,Asia Pacific,JPY,38633
+WH0092,Global Warehouse 92,UK,Europe,GBP,45805
+WH0093,Global Warehouse 93,India,Asia Pacific,INR,21782
+WH0094,Global Warehouse 94,Canada,North America,CAD,68650
+WH0095,Global Warehouse 95,Mexico,North America,MXN,73389
+WH0096,Global Warehouse 96,Canada,North America,CAD,16601
+WH0097,Global Warehouse 97,Switzerland,Europe,CHF,49075
+WH0098,Global Warehouse 98,UAE,Middle East,AED,30325
+WH0099,Global Warehouse 99,France,Europe,EUR,39425
+WH0100,Global Warehouse 100,Saudi Arabia,Middle East,SAR,63405

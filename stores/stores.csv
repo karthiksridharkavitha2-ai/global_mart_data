@@ -1,0 +1,501 @@
+store_id,store_name,country,country_code,region,currency,timezone,store_type
+STORE00001,GlobalMart Store 1,France,FR,Europe,EUR,Europe/Paris,Online
+STORE00002,GlobalMart Store 2,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Online
+STORE00003,GlobalMart Store 3,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00004,GlobalMart Store 4,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Warehouse
+STORE00005,GlobalMart Store 5,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00006,GlobalMart Store 6,India,IN,Asia Pacific,INR,Asia/Kolkata,Online
+STORE00007,GlobalMart Store 7,USA,US,North America,USD,America/New_York,Online
+STORE00008,GlobalMart Store 8,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00009,GlobalMart Store 9,India,IN,Asia Pacific,INR,Asia/Kolkata,Online
+STORE00010,GlobalMart Store 10,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00011,GlobalMart Store 11,Italy,IT,Europe,EUR,Europe/Rome,Warehouse
+STORE00012,GlobalMart Store 12,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Online
+STORE00013,GlobalMart Store 13,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00014,GlobalMart Store 14,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Online
+STORE00015,GlobalMart Store 15,Nigeria,NG,Africa,NGN,Africa/Lagos,Retail
+STORE00016,GlobalMart Store 16,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Online
+STORE00017,GlobalMart Store 17,Nigeria,NG,Africa,NGN,Africa/Lagos,Retail
+STORE00018,GlobalMart Store 18,Canada,CA,North America,CAD,America/Toronto,Online
+STORE00019,GlobalMart Store 19,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Online
+STORE00020,GlobalMart Store 20,Switzerland,CH,Europe,CHF,Europe/Zurich,Online
+STORE00021,GlobalMart Store 21,Germany,DE,Europe,EUR,Europe/Berlin,Retail
+STORE00022,GlobalMart Store 22,Spain,ES,Europe,EUR,Europe/Madrid,Online
+STORE00023,GlobalMart Store 23,Switzerland,CH,Europe,CHF,Europe/Zurich,Online
+STORE00024,GlobalMart Store 24,Mexico,MX,North America,MXN,America/Mexico_City,Online
+STORE00025,GlobalMart Store 25,Nigeria,NG,Africa,NGN,Africa/Lagos,Online
+STORE00026,GlobalMart Store 26,Kenya,KE,Africa,KES,Africa/Nairobi,Online
+STORE00027,GlobalMart Store 27,Switzerland,CH,Europe,CHF,Europe/Zurich,Warehouse
+STORE00028,GlobalMart Store 28,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00029,GlobalMart Store 29,China,CN,Asia Pacific,CNY,Asia/Shanghai,Online
+STORE00030,GlobalMart Store 30,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00031,GlobalMart Store 31,USA,US,North America,USD,America/New_York,Retail
+STORE00032,GlobalMart Store 32,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00033,GlobalMart Store 33,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00034,GlobalMart Store 34,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Retail
+STORE00035,GlobalMart Store 35,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00036,GlobalMart Store 36,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Online
+STORE00037,GlobalMart Store 37,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Online
+STORE00038,GlobalMart Store 38,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Retail
+STORE00039,GlobalMart Store 39,Italy,IT,Europe,EUR,Europe/Rome,Warehouse
+STORE00040,GlobalMart Store 40,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Retail
+STORE00041,GlobalMart Store 41,Qatar,QA,Middle East,QAR,Asia/Qatar,Online
+STORE00042,GlobalMart Store 42,UAE,AE,Middle East,AED,Asia/Dubai,Retail
+STORE00043,GlobalMart Store 43,Italy,IT,Europe,EUR,Europe/Rome,Online
+STORE00044,GlobalMart Store 44,Nigeria,NG,Africa,NGN,Africa/Lagos,Warehouse
+STORE00045,GlobalMart Store 45,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Retail
+STORE00046,GlobalMart Store 46,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Retail
+STORE00047,GlobalMart Store 47,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Online
+STORE00048,GlobalMart Store 48,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00049,GlobalMart Store 49,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Online
+STORE00050,GlobalMart Store 50,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00051,GlobalMart Store 51,UK,GB,Europe,GBP,Europe/London,Warehouse
+STORE00052,GlobalMart Store 52,Nigeria,NG,Africa,NGN,Africa/Lagos,Retail
+STORE00053,GlobalMart Store 53,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Retail
+STORE00054,GlobalMart Store 54,Mexico,MX,North America,MXN,America/Mexico_City,Online
+STORE00055,GlobalMart Store 55,Qatar,QA,Middle East,QAR,Asia/Qatar,Retail
+STORE00056,GlobalMart Store 56,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Online
+STORE00057,GlobalMart Store 57,Mexico,MX,North America,MXN,America/Mexico_City,Warehouse
+STORE00058,GlobalMart Store 58,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Online
+STORE00059,GlobalMart Store 59,Italy,IT,Europe,EUR,Europe/Rome,Retail
+STORE00060,GlobalMart Store 60,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00061,GlobalMart Store 61,USA,US,North America,USD,America/New_York,Online
+STORE00062,GlobalMart Store 62,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Retail
+STORE00063,GlobalMart Store 63,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Warehouse
+STORE00064,GlobalMart Store 64,India,IN,Asia Pacific,INR,Asia/Kolkata,Retail
+STORE00065,GlobalMart Store 65,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Warehouse
+STORE00066,GlobalMart Store 66,Nigeria,NG,Africa,NGN,Africa/Lagos,Warehouse
+STORE00067,GlobalMart Store 67,Nigeria,NG,Africa,NGN,Africa/Lagos,Warehouse
+STORE00068,GlobalMart Store 68,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Retail
+STORE00069,GlobalMart Store 69,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Online
+STORE00070,GlobalMart Store 70,Spain,ES,Europe,EUR,Europe/Madrid,Warehouse
+STORE00071,GlobalMart Store 71,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00072,GlobalMart Store 72,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Retail
+STORE00073,GlobalMart Store 73,Canada,CA,North America,CAD,America/Toronto,Warehouse
+STORE00074,GlobalMart Store 74,Brazil,BR,South America,BRL,America/Sao_Paulo,Retail
+STORE00075,GlobalMart Store 75,Germany,DE,Europe,EUR,Europe/Berlin,Warehouse
+STORE00076,GlobalMart Store 76,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00077,GlobalMart Store 77,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Retail
+STORE00078,GlobalMart Store 78,UK,GB,Europe,GBP,Europe/London,Online
+STORE00079,GlobalMart Store 79,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00080,GlobalMart Store 80,UAE,AE,Middle East,AED,Asia/Dubai,Online
+STORE00081,GlobalMart Store 81,USA,US,North America,USD,America/New_York,Retail
+STORE00082,GlobalMart Store 82,Italy,IT,Europe,EUR,Europe/Rome,Online
+STORE00083,GlobalMart Store 83,Spain,ES,Europe,EUR,Europe/Madrid,Warehouse
+STORE00084,GlobalMart Store 84,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00085,GlobalMart Store 85,Qatar,QA,Middle East,QAR,Asia/Qatar,Retail
+STORE00086,GlobalMart Store 86,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00087,GlobalMart Store 87,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00088,GlobalMart Store 88,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00089,GlobalMart Store 89,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00090,GlobalMart Store 90,Nigeria,NG,Africa,NGN,Africa/Lagos,Warehouse
+STORE00091,GlobalMart Store 91,Nigeria,NG,Africa,NGN,Africa/Lagos,Retail
+STORE00092,GlobalMart Store 92,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Online
+STORE00093,GlobalMart Store 93,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00094,GlobalMart Store 94,UK,GB,Europe,GBP,Europe/London,Online
+STORE00095,GlobalMart Store 95,China,CN,Asia Pacific,CNY,Asia/Shanghai,Warehouse
+STORE00096,GlobalMart Store 96,Qatar,QA,Middle East,QAR,Asia/Qatar,Online
+STORE00097,GlobalMart Store 97,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00098,GlobalMart Store 98,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Online
+STORE00099,GlobalMart Store 99,Mexico,MX,North America,MXN,America/Mexico_City,Retail
+STORE00100,GlobalMart Store 100,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Warehouse
+STORE00101,GlobalMart Store 101,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Retail
+STORE00102,GlobalMart Store 102,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Retail
+STORE00103,GlobalMart Store 103,Italy,IT,Europe,EUR,Europe/Rome,Online
+STORE00104,GlobalMart Store 104,Mexico,MX,North America,MXN,America/Mexico_City,Warehouse
+STORE00105,GlobalMart Store 105,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00106,GlobalMart Store 106,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00107,GlobalMart Store 107,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00108,GlobalMart Store 108,Qatar,QA,Middle East,QAR,Asia/Qatar,Online
+STORE00109,GlobalMart Store 109,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00110,GlobalMart Store 110,India,IN,Asia Pacific,INR,Asia/Kolkata,Online
+STORE00111,GlobalMart Store 111,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00112,GlobalMart Store 112,Germany,DE,Europe,EUR,Europe/Berlin,Warehouse
+STORE00113,GlobalMart Store 113,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Online
+STORE00114,GlobalMart Store 114,Canada,CA,North America,CAD,America/Toronto,Online
+STORE00115,GlobalMart Store 115,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Online
+STORE00116,GlobalMart Store 116,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00117,GlobalMart Store 117,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00118,GlobalMart Store 118,Qatar,QA,Middle East,QAR,Asia/Qatar,Retail
+STORE00119,GlobalMart Store 119,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Online
+STORE00120,GlobalMart Store 120,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Warehouse
+STORE00121,GlobalMart Store 121,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Online
+STORE00122,GlobalMart Store 122,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00123,GlobalMart Store 123,Germany,DE,Europe,EUR,Europe/Berlin,Warehouse
+STORE00124,GlobalMart Store 124,UK,GB,Europe,GBP,Europe/London,Retail
+STORE00125,GlobalMart Store 125,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00126,GlobalMart Store 126,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Online
+STORE00127,GlobalMart Store 127,Kenya,KE,Africa,KES,Africa/Nairobi,Warehouse
+STORE00128,GlobalMart Store 128,France,FR,Europe,EUR,Europe/Paris,Online
+STORE00129,GlobalMart Store 129,Kenya,KE,Africa,KES,Africa/Nairobi,Retail
+STORE00130,GlobalMart Store 130,Italy,IT,Europe,EUR,Europe/Rome,Warehouse
+STORE00131,GlobalMart Store 131,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Retail
+STORE00132,GlobalMart Store 132,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Retail
+STORE00133,GlobalMart Store 133,Kenya,KE,Africa,KES,Africa/Nairobi,Retail
+STORE00134,GlobalMart Store 134,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Warehouse
+STORE00135,GlobalMart Store 135,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00136,GlobalMart Store 136,Spain,ES,Europe,EUR,Europe/Madrid,Warehouse
+STORE00137,GlobalMart Store 137,Spain,ES,Europe,EUR,Europe/Madrid,Warehouse
+STORE00138,GlobalMart Store 138,France,FR,Europe,EUR,Europe/Paris,Online
+STORE00139,GlobalMart Store 139,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Warehouse
+STORE00140,GlobalMart Store 140,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Retail
+STORE00141,GlobalMart Store 141,Kenya,KE,Africa,KES,Africa/Nairobi,Warehouse
+STORE00142,GlobalMart Store 142,UAE,AE,Middle East,AED,Asia/Dubai,Online
+STORE00143,GlobalMart Store 143,UK,GB,Europe,GBP,Europe/London,Online
+STORE00144,GlobalMart Store 144,Spain,ES,Europe,EUR,Europe/Madrid,Online
+STORE00145,GlobalMart Store 145,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00146,GlobalMart Store 146,India,IN,Asia Pacific,INR,Asia/Kolkata,Online
+STORE00147,GlobalMart Store 147,Switzerland,CH,Europe,CHF,Europe/Zurich,Warehouse
+STORE00148,GlobalMart Store 148,Canada,CA,North America,CAD,America/Toronto,Warehouse
+STORE00149,GlobalMart Store 149,UAE,AE,Middle East,AED,Asia/Dubai,Online
+STORE00150,GlobalMart Store 150,Kenya,KE,Africa,KES,Africa/Nairobi,Warehouse
+STORE00151,GlobalMart Store 151,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Retail
+STORE00152,GlobalMart Store 152,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Online
+STORE00153,GlobalMart Store 153,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Online
+STORE00154,GlobalMart Store 154,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Online
+STORE00155,GlobalMart Store 155,Spain,ES,Europe,EUR,Europe/Madrid,Retail
+STORE00156,GlobalMart Store 156,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Retail
+STORE00157,GlobalMart Store 157,Switzerland,CH,Europe,CHF,Europe/Zurich,Warehouse
+STORE00158,GlobalMart Store 158,Spain,ES,Europe,EUR,Europe/Madrid,Retail
+STORE00159,GlobalMart Store 159,UK,GB,Europe,GBP,Europe/London,Warehouse
+STORE00160,GlobalMart Store 160,UAE,AE,Middle East,AED,Asia/Dubai,Warehouse
+STORE00161,GlobalMart Store 161,Mexico,MX,North America,MXN,America/Mexico_City,Online
+STORE00162,GlobalMart Store 162,Italy,IT,Europe,EUR,Europe/Rome,Online
+STORE00163,GlobalMart Store 163,UAE,AE,Middle East,AED,Asia/Dubai,Online
+STORE00164,GlobalMart Store 164,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00165,GlobalMart Store 165,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Online
+STORE00166,GlobalMart Store 166,Germany,DE,Europe,EUR,Europe/Berlin,Online
+STORE00167,GlobalMart Store 167,Qatar,QA,Middle East,QAR,Asia/Qatar,Online
+STORE00168,GlobalMart Store 168,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00169,GlobalMart Store 169,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Online
+STORE00170,GlobalMart Store 170,Italy,IT,Europe,EUR,Europe/Rome,Retail
+STORE00171,GlobalMart Store 171,Switzerland,CH,Europe,CHF,Europe/Zurich,Warehouse
+STORE00172,GlobalMart Store 172,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Retail
+STORE00173,GlobalMart Store 173,Italy,IT,Europe,EUR,Europe/Rome,Retail
+STORE00174,GlobalMart Store 174,Canada,CA,North America,CAD,America/Toronto,Warehouse
+STORE00175,GlobalMart Store 175,Germany,DE,Europe,EUR,Europe/Berlin,Warehouse
+STORE00176,GlobalMart Store 176,USA,US,North America,USD,America/New_York,Warehouse
+STORE00177,GlobalMart Store 177,Qatar,QA,Middle East,QAR,Asia/Qatar,Online
+STORE00178,GlobalMart Store 178,Canada,CA,North America,CAD,America/Toronto,Retail
+STORE00179,GlobalMart Store 179,Italy,IT,Europe,EUR,Europe/Rome,Online
+STORE00180,GlobalMart Store 180,Switzerland,CH,Europe,CHF,Europe/Zurich,Retail
+STORE00181,GlobalMart Store 181,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Warehouse
+STORE00182,GlobalMart Store 182,Canada,CA,North America,CAD,America/Toronto,Online
+STORE00183,GlobalMart Store 183,France,FR,Europe,EUR,Europe/Paris,Online
+STORE00184,GlobalMart Store 184,Italy,IT,Europe,EUR,Europe/Rome,Warehouse
+STORE00185,GlobalMart Store 185,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00186,GlobalMart Store 186,UAE,AE,Middle East,AED,Asia/Dubai,Retail
+STORE00187,GlobalMart Store 187,China,CN,Asia Pacific,CNY,Asia/Shanghai,Retail
+STORE00188,GlobalMart Store 188,China,CN,Asia Pacific,CNY,Asia/Shanghai,Retail
+STORE00189,GlobalMart Store 189,UAE,AE,Middle East,AED,Asia/Dubai,Online
+STORE00190,GlobalMart Store 190,UAE,AE,Middle East,AED,Asia/Dubai,Online
+STORE00191,GlobalMart Store 191,Kenya,KE,Africa,KES,Africa/Nairobi,Online
+STORE00192,GlobalMart Store 192,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Warehouse
+STORE00193,GlobalMart Store 193,India,IN,Asia Pacific,INR,Asia/Kolkata,Online
+STORE00194,GlobalMart Store 194,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Online
+STORE00195,GlobalMart Store 195,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Online
+STORE00196,GlobalMart Store 196,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Retail
+STORE00197,GlobalMart Store 197,Germany,DE,Europe,EUR,Europe/Berlin,Retail
+STORE00198,GlobalMart Store 198,Germany,DE,Europe,EUR,Europe/Berlin,Retail
+STORE00199,GlobalMart Store 199,China,CN,Asia Pacific,CNY,Asia/Shanghai,Online
+STORE00200,GlobalMart Store 200,USA,US,North America,USD,America/New_York,Retail
+STORE00201,GlobalMart Store 201,China,CN,Asia Pacific,CNY,Asia/Shanghai,Retail
+STORE00202,GlobalMart Store 202,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00203,GlobalMart Store 203,India,IN,Asia Pacific,INR,Asia/Kolkata,Online
+STORE00204,GlobalMart Store 204,Spain,ES,Europe,EUR,Europe/Madrid,Retail
+STORE00205,GlobalMart Store 205,Switzerland,CH,Europe,CHF,Europe/Zurich,Warehouse
+STORE00206,GlobalMart Store 206,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Retail
+STORE00207,GlobalMart Store 207,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Retail
+STORE00208,GlobalMart Store 208,Qatar,QA,Middle East,QAR,Asia/Qatar,Warehouse
+STORE00209,GlobalMart Store 209,India,IN,Asia Pacific,INR,Asia/Kolkata,Retail
+STORE00210,GlobalMart Store 210,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Online
+STORE00211,GlobalMart Store 211,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00212,GlobalMart Store 212,Brazil,BR,South America,BRL,America/Sao_Paulo,Retail
+STORE00213,GlobalMart Store 213,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Online
+STORE00214,GlobalMart Store 214,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00215,GlobalMart Store 215,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Warehouse
+STORE00216,GlobalMart Store 216,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00217,GlobalMart Store 217,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Online
+STORE00218,GlobalMart Store 218,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00219,GlobalMart Store 219,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Retail
+STORE00220,GlobalMart Store 220,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Retail
+STORE00221,GlobalMart Store 221,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00222,GlobalMart Store 222,China,CN,Asia Pacific,CNY,Asia/Shanghai,Warehouse
+STORE00223,GlobalMart Store 223,Brazil,BR,South America,BRL,America/Sao_Paulo,Online
+STORE00224,GlobalMart Store 224,Canada,CA,North America,CAD,America/Toronto,Retail
+STORE00225,GlobalMart Store 225,Nigeria,NG,Africa,NGN,Africa/Lagos,Retail
+STORE00226,GlobalMart Store 226,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00227,GlobalMart Store 227,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00228,GlobalMart Store 228,Germany,DE,Europe,EUR,Europe/Berlin,Retail
+STORE00229,GlobalMart Store 229,Italy,IT,Europe,EUR,Europe/Rome,Retail
+STORE00230,GlobalMart Store 230,UK,GB,Europe,GBP,Europe/London,Warehouse
+STORE00231,GlobalMart Store 231,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00232,GlobalMart Store 232,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00233,GlobalMart Store 233,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00234,GlobalMart Store 234,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Retail
+STORE00235,GlobalMart Store 235,Qatar,QA,Middle East,QAR,Asia/Qatar,Retail
+STORE00236,GlobalMart Store 236,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Online
+STORE00237,GlobalMart Store 237,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Warehouse
+STORE00238,GlobalMart Store 238,UK,GB,Europe,GBP,Europe/London,Online
+STORE00239,GlobalMart Store 239,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00240,GlobalMart Store 240,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00241,GlobalMart Store 241,Germany,DE,Europe,EUR,Europe/Berlin,Retail
+STORE00242,GlobalMart Store 242,Brazil,BR,South America,BRL,America/Sao_Paulo,Retail
+STORE00243,GlobalMart Store 243,Mexico,MX,North America,MXN,America/Mexico_City,Warehouse
+STORE00244,GlobalMart Store 244,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00245,GlobalMart Store 245,UK,GB,Europe,GBP,Europe/London,Retail
+STORE00246,GlobalMart Store 246,UK,GB,Europe,GBP,Europe/London,Warehouse
+STORE00247,GlobalMart Store 247,Spain,ES,Europe,EUR,Europe/Madrid,Warehouse
+STORE00248,GlobalMart Store 248,Canada,CA,North America,CAD,America/Toronto,Warehouse
+STORE00249,GlobalMart Store 249,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Warehouse
+STORE00250,GlobalMart Store 250,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Retail
+STORE00251,GlobalMart Store 251,China,CN,Asia Pacific,CNY,Asia/Shanghai,Retail
+STORE00252,GlobalMart Store 252,Canada,CA,North America,CAD,America/Toronto,Online
+STORE00253,GlobalMart Store 253,UAE,AE,Middle East,AED,Asia/Dubai,Online
+STORE00254,GlobalMart Store 254,Brazil,BR,South America,BRL,America/Sao_Paulo,Online
+STORE00255,GlobalMart Store 255,Mexico,MX,North America,MXN,America/Mexico_City,Retail
+STORE00256,GlobalMart Store 256,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00257,GlobalMart Store 257,Spain,ES,Europe,EUR,Europe/Madrid,Warehouse
+STORE00258,GlobalMart Store 258,Germany,DE,Europe,EUR,Europe/Berlin,Retail
+STORE00259,GlobalMart Store 259,Brazil,BR,South America,BRL,America/Sao_Paulo,Retail
+STORE00260,GlobalMart Store 260,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00261,GlobalMart Store 261,China,CN,Asia Pacific,CNY,Asia/Shanghai,Warehouse
+STORE00262,GlobalMart Store 262,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00263,GlobalMart Store 263,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Retail
+STORE00264,GlobalMart Store 264,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00265,GlobalMart Store 265,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Retail
+STORE00266,GlobalMart Store 266,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00267,GlobalMart Store 267,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00268,GlobalMart Store 268,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Retail
+STORE00269,GlobalMart Store 269,Switzerland,CH,Europe,CHF,Europe/Zurich,Retail
+STORE00270,GlobalMart Store 270,Kenya,KE,Africa,KES,Africa/Nairobi,Online
+STORE00271,GlobalMart Store 271,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Warehouse
+STORE00272,GlobalMart Store 272,Nigeria,NG,Africa,NGN,Africa/Lagos,Warehouse
+STORE00273,GlobalMart Store 273,Switzerland,CH,Europe,CHF,Europe/Zurich,Retail
+STORE00274,GlobalMart Store 274,Switzerland,CH,Europe,CHF,Europe/Zurich,Retail
+STORE00275,GlobalMart Store 275,Canada,CA,North America,CAD,America/Toronto,Retail
+STORE00276,GlobalMart Store 276,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Retail
+STORE00277,GlobalMart Store 277,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00278,GlobalMart Store 278,Switzerland,CH,Europe,CHF,Europe/Zurich,Retail
+STORE00279,GlobalMart Store 279,Canada,CA,North America,CAD,America/Toronto,Online
+STORE00280,GlobalMart Store 280,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00281,GlobalMart Store 281,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00282,GlobalMart Store 282,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Online
+STORE00283,GlobalMart Store 283,China,CN,Asia Pacific,CNY,Asia/Shanghai,Retail
+STORE00284,GlobalMart Store 284,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Warehouse
+STORE00285,GlobalMart Store 285,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00286,GlobalMart Store 286,Switzerland,CH,Europe,CHF,Europe/Zurich,Warehouse
+STORE00287,GlobalMart Store 287,Germany,DE,Europe,EUR,Europe/Berlin,Online
+STORE00288,GlobalMart Store 288,Switzerland,CH,Europe,CHF,Europe/Zurich,Retail
+STORE00289,GlobalMart Store 289,UAE,AE,Middle East,AED,Asia/Dubai,Online
+STORE00290,GlobalMart Store 290,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Retail
+STORE00291,GlobalMart Store 291,Kenya,KE,Africa,KES,Africa/Nairobi,Retail
+STORE00292,GlobalMart Store 292,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00293,GlobalMart Store 293,USA,US,North America,USD,America/New_York,Warehouse
+STORE00294,GlobalMart Store 294,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Retail
+STORE00295,GlobalMart Store 295,USA,US,North America,USD,America/New_York,Online
+STORE00296,GlobalMart Store 296,Qatar,QA,Middle East,QAR,Asia/Qatar,Warehouse
+STORE00297,GlobalMart Store 297,Brazil,BR,South America,BRL,America/Sao_Paulo,Retail
+STORE00298,GlobalMart Store 298,Italy,IT,Europe,EUR,Europe/Rome,Warehouse
+STORE00299,GlobalMart Store 299,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00300,GlobalMart Store 300,Spain,ES,Europe,EUR,Europe/Madrid,Warehouse
+STORE00301,GlobalMart Store 301,Spain,ES,Europe,EUR,Europe/Madrid,Online
+STORE00302,GlobalMart Store 302,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Online
+STORE00303,GlobalMart Store 303,Kenya,KE,Africa,KES,Africa/Nairobi,Warehouse
+STORE00304,GlobalMart Store 304,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Warehouse
+STORE00305,GlobalMart Store 305,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00306,GlobalMart Store 306,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00307,GlobalMart Store 307,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00308,GlobalMart Store 308,Qatar,QA,Middle East,QAR,Asia/Qatar,Warehouse
+STORE00309,GlobalMart Store 309,Italy,IT,Europe,EUR,Europe/Rome,Retail
+STORE00310,GlobalMart Store 310,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Warehouse
+STORE00311,GlobalMart Store 311,India,IN,Asia Pacific,INR,Asia/Kolkata,Retail
+STORE00312,GlobalMart Store 312,Canada,CA,North America,CAD,America/Toronto,Online
+STORE00313,GlobalMart Store 313,Qatar,QA,Middle East,QAR,Asia/Qatar,Warehouse
+STORE00314,GlobalMart Store 314,Nigeria,NG,Africa,NGN,Africa/Lagos,Warehouse
+STORE00315,GlobalMart Store 315,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00316,GlobalMart Store 316,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Warehouse
+STORE00317,GlobalMart Store 317,Brazil,BR,South America,BRL,America/Sao_Paulo,Online
+STORE00318,GlobalMart Store 318,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00319,GlobalMart Store 319,China,CN,Asia Pacific,CNY,Asia/Shanghai,Online
+STORE00320,GlobalMart Store 320,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00321,GlobalMart Store 321,Kenya,KE,Africa,KES,Africa/Nairobi,Online
+STORE00322,GlobalMart Store 322,Mexico,MX,North America,MXN,America/Mexico_City,Warehouse
+STORE00323,GlobalMart Store 323,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Warehouse
+STORE00324,GlobalMart Store 324,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00325,GlobalMart Store 325,UK,GB,Europe,GBP,Europe/London,Warehouse
+STORE00326,GlobalMart Store 326,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Online
+STORE00327,GlobalMart Store 327,UAE,AE,Middle East,AED,Asia/Dubai,Online
+STORE00328,GlobalMart Store 328,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Online
+STORE00329,GlobalMart Store 329,UK,GB,Europe,GBP,Europe/London,Warehouse
+STORE00330,GlobalMart Store 330,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00331,GlobalMart Store 331,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Warehouse
+STORE00332,GlobalMart Store 332,Qatar,QA,Middle East,QAR,Asia/Qatar,Warehouse
+STORE00333,GlobalMart Store 333,Nigeria,NG,Africa,NGN,Africa/Lagos,Online
+STORE00334,GlobalMart Store 334,Mexico,MX,North America,MXN,America/Mexico_City,Warehouse
+STORE00335,GlobalMart Store 335,Mexico,MX,North America,MXN,America/Mexico_City,Warehouse
+STORE00336,GlobalMart Store 336,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Warehouse
+STORE00337,GlobalMart Store 337,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Warehouse
+STORE00338,GlobalMart Store 338,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Retail
+STORE00339,GlobalMart Store 339,Spain,ES,Europe,EUR,Europe/Madrid,Online
+STORE00340,GlobalMart Store 340,Spain,ES,Europe,EUR,Europe/Madrid,Warehouse
+STORE00341,GlobalMart Store 341,UAE,AE,Middle East,AED,Asia/Dubai,Warehouse
+STORE00342,GlobalMart Store 342,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00343,GlobalMart Store 343,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Online
+STORE00344,GlobalMart Store 344,Italy,IT,Europe,EUR,Europe/Rome,Retail
+STORE00345,GlobalMart Store 345,Nigeria,NG,Africa,NGN,Africa/Lagos,Retail
+STORE00346,GlobalMart Store 346,France,FR,Europe,EUR,Europe/Paris,Retail
+STORE00347,GlobalMart Store 347,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00348,GlobalMart Store 348,Spain,ES,Europe,EUR,Europe/Madrid,Retail
+STORE00349,GlobalMart Store 349,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Warehouse
+STORE00350,GlobalMart Store 350,Nigeria,NG,Africa,NGN,Africa/Lagos,Online
+STORE00351,GlobalMart Store 351,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Online
+STORE00352,GlobalMart Store 352,China,CN,Asia Pacific,CNY,Asia/Shanghai,Warehouse
+STORE00353,GlobalMart Store 353,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Warehouse
+STORE00354,GlobalMart Store 354,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00355,GlobalMart Store 355,UAE,AE,Middle East,AED,Asia/Dubai,Online
+STORE00356,GlobalMart Store 356,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00357,GlobalMart Store 357,Spain,ES,Europe,EUR,Europe/Madrid,Warehouse
+STORE00358,GlobalMart Store 358,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Retail
+STORE00359,GlobalMart Store 359,Spain,ES,Europe,EUR,Europe/Madrid,Warehouse
+STORE00360,GlobalMart Store 360,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Online
+STORE00361,GlobalMart Store 361,China,CN,Asia Pacific,CNY,Asia/Shanghai,Retail
+STORE00362,GlobalMart Store 362,UK,GB,Europe,GBP,Europe/London,Retail
+STORE00363,GlobalMart Store 363,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00364,GlobalMart Store 364,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00365,GlobalMart Store 365,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Online
+STORE00366,GlobalMart Store 366,USA,US,North America,USD,America/New_York,Online
+STORE00367,GlobalMart Store 367,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00368,GlobalMart Store 368,Mexico,MX,North America,MXN,America/Mexico_City,Online
+STORE00369,GlobalMart Store 369,Germany,DE,Europe,EUR,Europe/Berlin,Retail
+STORE00370,GlobalMart Store 370,Switzerland,CH,Europe,CHF,Europe/Zurich,Online
+STORE00371,GlobalMart Store 371,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Retail
+STORE00372,GlobalMart Store 372,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00373,GlobalMart Store 373,Germany,DE,Europe,EUR,Europe/Berlin,Online
+STORE00374,GlobalMart Store 374,Germany,DE,Europe,EUR,Europe/Berlin,Retail
+STORE00375,GlobalMart Store 375,China,CN,Asia Pacific,CNY,Asia/Shanghai,Online
+STORE00376,GlobalMart Store 376,Qatar,QA,Middle East,QAR,Asia/Qatar,Online
+STORE00377,GlobalMart Store 377,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00378,GlobalMart Store 378,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Retail
+STORE00379,GlobalMart Store 379,Switzerland,CH,Europe,CHF,Europe/Zurich,Online
+STORE00380,GlobalMart Store 380,Mexico,MX,North America,MXN,America/Mexico_City,Warehouse
+STORE00381,GlobalMart Store 381,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00382,GlobalMart Store 382,Spain,ES,Europe,EUR,Europe/Madrid,Retail
+STORE00383,GlobalMart Store 383,France,FR,Europe,EUR,Europe/Paris,Online
+STORE00384,GlobalMart Store 384,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00385,GlobalMart Store 385,Kenya,KE,Africa,KES,Africa/Nairobi,Retail
+STORE00386,GlobalMart Store 386,Brazil,BR,South America,BRL,America/Sao_Paulo,Retail
+STORE00387,GlobalMart Store 387,Italy,IT,Europe,EUR,Europe/Rome,Warehouse
+STORE00388,GlobalMart Store 388,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00389,GlobalMart Store 389,Spain,ES,Europe,EUR,Europe/Madrid,Online
+STORE00390,GlobalMart Store 390,Germany,DE,Europe,EUR,Europe/Berlin,Warehouse
+STORE00391,GlobalMart Store 391,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Retail
+STORE00392,GlobalMart Store 392,Brazil,BR,South America,BRL,America/Sao_Paulo,Retail
+STORE00393,GlobalMart Store 393,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Online
+STORE00394,GlobalMart Store 394,France,FR,Europe,EUR,Europe/Paris,Retail
+STORE00395,GlobalMart Store 395,Kenya,KE,Africa,KES,Africa/Nairobi,Warehouse
+STORE00396,GlobalMart Store 396,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00397,GlobalMart Store 397,Brazil,BR,South America,BRL,America/Sao_Paulo,Online
+STORE00398,GlobalMart Store 398,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Warehouse
+STORE00399,GlobalMart Store 399,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Warehouse
+STORE00400,GlobalMart Store 400,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00401,GlobalMart Store 401,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00402,GlobalMart Store 402,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Retail
+STORE00403,GlobalMart Store 403,Kenya,KE,Africa,KES,Africa/Nairobi,Retail
+STORE00404,GlobalMart Store 404,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Online
+STORE00405,GlobalMart Store 405,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Warehouse
+STORE00406,GlobalMart Store 406,Qatar,QA,Middle East,QAR,Asia/Qatar,Online
+STORE00407,GlobalMart Store 407,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00408,GlobalMart Store 408,UAE,AE,Middle East,AED,Asia/Dubai,Warehouse
+STORE00409,GlobalMart Store 409,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00410,GlobalMart Store 410,Spain,ES,Europe,EUR,Europe/Madrid,Online
+STORE00411,GlobalMart Store 411,India,IN,Asia Pacific,INR,Asia/Kolkata,Retail
+STORE00412,GlobalMart Store 412,UK,GB,Europe,GBP,Europe/London,Online
+STORE00413,GlobalMart Store 413,Nigeria,NG,Africa,NGN,Africa/Lagos,Retail
+STORE00414,GlobalMart Store 414,UAE,AE,Middle East,AED,Asia/Dubai,Warehouse
+STORE00415,GlobalMart Store 415,Mexico,MX,North America,MXN,America/Mexico_City,Retail
+STORE00416,GlobalMart Store 416,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Online
+STORE00417,GlobalMart Store 417,Singapore,SG,Asia Pacific,SGD,Asia/Singapore,Warehouse
+STORE00418,GlobalMart Store 418,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Retail
+STORE00419,GlobalMart Store 419,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00420,GlobalMart Store 420,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00421,GlobalMart Store 421,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Online
+STORE00422,GlobalMart Store 422,Brazil,BR,South America,BRL,America/Sao_Paulo,Online
+STORE00423,GlobalMart Store 423,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Retail
+STORE00424,GlobalMart Store 424,Italy,IT,Europe,EUR,Europe/Rome,Retail
+STORE00425,GlobalMart Store 425,France,FR,Europe,EUR,Europe/Paris,Online
+STORE00426,GlobalMart Store 426,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Online
+STORE00427,GlobalMart Store 427,Mexico,MX,North America,MXN,America/Mexico_City,Retail
+STORE00428,GlobalMart Store 428,India,IN,Asia Pacific,INR,Asia/Kolkata,Online
+STORE00429,GlobalMart Store 429,Brazil,BR,South America,BRL,America/Sao_Paulo,Retail
+STORE00430,GlobalMart Store 430,Spain,ES,Europe,EUR,Europe/Madrid,Retail
+STORE00431,GlobalMart Store 431,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00432,GlobalMart Store 432,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Retail
+STORE00433,GlobalMart Store 433,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00434,GlobalMart Store 434,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Retail
+STORE00435,GlobalMart Store 435,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00436,GlobalMart Store 436,Mexico,MX,North America,MXN,America/Mexico_City,Online
+STORE00437,GlobalMart Store 437,Switzerland,CH,Europe,CHF,Europe/Zurich,Retail
+STORE00438,GlobalMart Store 438,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00439,GlobalMart Store 439,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Warehouse
+STORE00440,GlobalMart Store 440,UK,GB,Europe,GBP,Europe/London,Online
+STORE00441,GlobalMart Store 441,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Retail
+STORE00442,GlobalMart Store 442,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00443,GlobalMart Store 443,USA,US,North America,USD,America/New_York,Warehouse
+STORE00444,GlobalMart Store 444,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00445,GlobalMart Store 445,Germany,DE,Europe,EUR,Europe/Berlin,Online
+STORE00446,GlobalMart Store 446,Nigeria,NG,Africa,NGN,Africa/Lagos,Warehouse
+STORE00447,GlobalMart Store 447,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Online
+STORE00448,GlobalMart Store 448,Kenya,KE,Africa,KES,Africa/Nairobi,Retail
+STORE00449,GlobalMart Store 449,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Retail
+STORE00450,GlobalMart Store 450,New Zealand,NZ,Asia Pacific,NZD,Pacific/Auckland,Warehouse
+STORE00451,GlobalMart Store 451,China,CN,Asia Pacific,CNY,Asia/Shanghai,Warehouse
+STORE00452,GlobalMart Store 452,Qatar,QA,Middle East,QAR,Asia/Qatar,Warehouse
+STORE00453,GlobalMart Store 453,China,CN,Asia Pacific,CNY,Asia/Shanghai,Warehouse
+STORE00454,GlobalMart Store 454,Germany,DE,Europe,EUR,Europe/Berlin,Retail
+STORE00455,GlobalMart Store 455,Germany,DE,Europe,EUR,Europe/Berlin,Online
+STORE00456,GlobalMart Store 456,Canada,CA,North America,CAD,America/Toronto,Retail
+STORE00457,GlobalMart Store 457,Kenya,KE,Africa,KES,Africa/Nairobi,Online
+STORE00458,GlobalMart Store 458,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00459,GlobalMart Store 459,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00460,GlobalMart Store 460,Canada,CA,North America,CAD,America/Toronto,Warehouse
+STORE00461,GlobalMart Store 461,Kenya,KE,Africa,KES,Africa/Nairobi,Retail
+STORE00462,GlobalMart Store 462,Spain,ES,Europe,EUR,Europe/Madrid,Online
+STORE00463,GlobalMart Store 463,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Warehouse
+STORE00464,GlobalMart Store 464,USA,US,North America,USD,America/New_York,Online
+STORE00465,GlobalMart Store 465,Switzerland,CH,Europe,CHF,Europe/Zurich,Online
+STORE00466,GlobalMart Store 466,Canada,CA,North America,CAD,America/Toronto,Warehouse
+STORE00467,GlobalMart Store 467,China,CN,Asia Pacific,CNY,Asia/Shanghai,Warehouse
+STORE00468,GlobalMart Store 468,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Retail
+STORE00469,GlobalMart Store 469,France,FR,Europe,EUR,Europe/Paris,Online
+STORE00470,GlobalMart Store 470,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00471,GlobalMart Store 471,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Retail
+STORE00472,GlobalMart Store 472,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00473,GlobalMart Store 473,France,FR,Europe,EUR,Europe/Paris,Warehouse
+STORE00474,GlobalMart Store 474,Qatar,QA,Middle East,QAR,Asia/Qatar,Online
+STORE00475,GlobalMart Store 475,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Online
+STORE00476,GlobalMart Store 476,China,CN,Asia Pacific,CNY,Asia/Shanghai,Online
+STORE00477,GlobalMart Store 477,Mexico,MX,North America,MXN,America/Mexico_City,Warehouse
+STORE00478,GlobalMart Store 478,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Warehouse
+STORE00479,GlobalMart Store 479,Kenya,KE,Africa,KES,Africa/Nairobi,Retail
+STORE00480,GlobalMart Store 480,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Retail
+STORE00481,GlobalMart Store 481,Kenya,KE,Africa,KES,Africa/Nairobi,Retail
+STORE00482,GlobalMart Store 482,Japan,JP,Asia Pacific,JPY,Asia/Tokyo,Online
+STORE00483,GlobalMart Store 483,UAE,AE,Middle East,AED,Asia/Dubai,Retail
+STORE00484,GlobalMart Store 484,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Retail
+STORE00485,GlobalMart Store 485,Canada,CA,North America,CAD,America/Toronto,Online
+STORE00486,GlobalMart Store 486,UAE,AE,Middle East,AED,Asia/Dubai,Warehouse
+STORE00487,GlobalMart Store 487,Netherlands,NL,Europe,EUR,Europe/Amsterdam,Retail
+STORE00488,GlobalMart Store 488,Germany,DE,Europe,EUR,Europe/Berlin,Retail
+STORE00489,GlobalMart Store 489,Qatar,QA,Middle East,QAR,Asia/Qatar,Warehouse
+STORE00490,GlobalMart Store 490,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Online
+STORE00491,GlobalMart Store 491,Argentina,AR,South America,ARS,America/Argentina/Buenos_Aires,Warehouse
+STORE00492,GlobalMart Store 492,USA,US,North America,USD,America/New_York,Online
+STORE00493,GlobalMart Store 493,India,IN,Asia Pacific,INR,Asia/Kolkata,Warehouse
+STORE00494,GlobalMart Store 494,South Korea,KR,Asia Pacific,KRW,Asia/Seoul,Warehouse
+STORE00495,GlobalMart Store 495,Brazil,BR,South America,BRL,America/Sao_Paulo,Online
+STORE00496,GlobalMart Store 496,Australia,AU,Asia Pacific,AUD,Australia/Sydney,Retail
+STORE00497,GlobalMart Store 497,South Africa,ZA,Africa,ZAR,Africa/Johannesburg,Warehouse
+STORE00498,GlobalMart Store 498,Brazil,BR,South America,BRL,America/Sao_Paulo,Warehouse
+STORE00499,GlobalMart Store 499,Germany,DE,Europe,EUR,Europe/Berlin,Warehouse
+STORE00500,GlobalMart Store 500,Saudi Arabia,SA,Middle East,SAR,Asia/Riyadh,Online

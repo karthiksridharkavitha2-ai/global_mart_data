@@ -1,0 +1,2001 @@
+supplier_id,supplier_name,country,region,currency,supplier_status,lead_time_days
+SUP00001,Global Supplier 1,Argentina,South America,ARS,Active,3
+SUP00002,Global Supplier 2,Italy,Europe,EUR,Inactive,24
+SUP00003,Global Supplier 3,UK,Europe,GBP,Active,19
+SUP00004,Global Supplier 4,South Korea,Asia Pacific,KRW,Inactive,3
+SUP00005,Global Supplier 5,Japan,Asia Pacific,JPY,Active,10
+SUP00006,Global Supplier 6,Qatar,Middle East,QAR,Active,20
+SUP00007,Global Supplier 7,UK,Europe,GBP,Active,34
+SUP00008,Global Supplier 8,USA,North America,USD,Active,2
+SUP00009,Global Supplier 9,Kenya,Africa,KES,Inactive,40
+SUP00010,Global Supplier 10,India,Asia Pacific,INR,Inactive,39
+SUP00011,Global Supplier 11,UAE,Middle East,AED,Active,5
+SUP00012,Global Supplier 12,UAE,Middle East,AED,Inactive,36
+SUP00013,Global Supplier 13,USA,North America,USD,Inactive,33
+SUP00014,Global Supplier 14,Argentina,South America,ARS,Active,2
+SUP00015,Global Supplier 15,Argentina,South America,ARS,Active,32
+SUP00016,Global Supplier 16,India,Asia Pacific,INR,Active,19
+SUP00017,Global Supplier 17,France,Europe,EUR,Active,7
+SUP00018,Global Supplier 18,Germany,Europe,EUR,Active,17
+SUP00019,Global Supplier 19,Netherlands,Europe,EUR,Inactive,7
+SUP00020,Global Supplier 20,Nigeria,Africa,NGN,Active,23
+SUP00021,Global Supplier 21,Netherlands,Europe,EUR,Inactive,7
+SUP00022,Global Supplier 22,Japan,Asia Pacific,JPY,Inactive,27
+SUP00023,Global Supplier 23,Netherlands,Europe,EUR,Inactive,8
+SUP00024,Global Supplier 24,USA,North America,USD,Active,32
+SUP00025,Global Supplier 25,Switzerland,Europe,CHF,Inactive,39
+SUP00026,Global Supplier 26,South Africa,Africa,ZAR,Inactive,18
+SUP00027,Global Supplier 27,France,Europe,EUR,Inactive,16
+SUP00028,Global Supplier 28,USA,North America,USD,Active,36
+SUP00029,Global Supplier 29,Italy,Europe,EUR,Active,22
+SUP00030,Global Supplier 30,Singapore,Asia Pacific,SGD,Active,21
+SUP00031,Global Supplier 31,New Zealand,Asia Pacific,NZD,Inactive,32
+SUP00032,Global Supplier 32,UAE,Middle East,AED,Active,23
+SUP00033,Global Supplier 33,New Zealand,Asia Pacific,NZD,Inactive,35
+SUP00034,Global Supplier 34,India,Asia Pacific,INR,Inactive,43
+SUP00035,Global Supplier 35,Kenya,Africa,KES,Active,34
+SUP00036,Global Supplier 36,Italy,Europe,EUR,Active,16
+SUP00037,Global Supplier 37,Mexico,North America,MXN,Inactive,36
+SUP00038,Global Supplier 38,Kenya,Africa,KES,Inactive,17
+SUP00039,Global Supplier 39,Italy,Europe,EUR,Active,42
+SUP00040,Global Supplier 40,Mexico,North America,MXN,Active,14
+SUP00041,Global Supplier 41,Japan,Asia Pacific,JPY,Inactive,20
+SUP00042,Global Supplier 42,Australia,Asia Pacific,AUD,Inactive,27
+SUP00043,Global Supplier 43,Netherlands,Europe,EUR,Inactive,7
+SUP00044,Global Supplier 44,Italy,Europe,EUR,Inactive,22
+SUP00045,Global Supplier 45,Netherlands,Europe,EUR,Active,27
+SUP00046,Global Supplier 46,USA,North America,USD,Inactive,25
+SUP00047,Global Supplier 47,Kenya,Africa,KES,Inactive,24
+SUP00048,Global Supplier 48,UK,Europe,GBP,Inactive,5
+SUP00049,Global Supplier 49,UK,Europe,GBP,Active,15
+SUP00050,Global Supplier 50,Mexico,North America,MXN,Active,17
+SUP00051,Global Supplier 51,Qatar,Middle East,QAR,Active,6
+SUP00052,Global Supplier 52,USA,North America,USD,Active,24
+SUP00053,Global Supplier 53,Singapore,Asia Pacific,SGD,Inactive,11
+SUP00054,Global Supplier 54,Netherlands,Europe,EUR,Inactive,11
+SUP00055,Global Supplier 55,Mexico,North America,MXN,Inactive,25
+SUP00056,Global Supplier 56,Nigeria,Africa,NGN,Inactive,15
+SUP00057,Global Supplier 57,France,Europe,EUR,Active,36
+SUP00058,Global Supplier 58,Brazil,South America,BRL,Inactive,6
+SUP00059,Global Supplier 59,Spain,Europe,EUR,Inactive,45
+SUP00060,Global Supplier 60,India,Asia Pacific,INR,Inactive,37
+SUP00061,Global Supplier 61,UK,Europe,GBP,Active,43
+SUP00062,Global Supplier 62,Nigeria,Africa,NGN,Active,36
+SUP00063,Global Supplier 63,USA,North America,USD,Active,19
+SUP00064,Global Supplier 64,India,Asia Pacific,INR,Active,3
+SUP00065,Global Supplier 65,Nigeria,Africa,NGN,Active,13
+SUP00066,Global Supplier 66,China,Asia Pacific,CNY,Active,9
+SUP00067,Global Supplier 67,Nigeria,Africa,NGN,Active,44
+SUP00068,Global Supplier 68,Argentina,South America,ARS,Active,40
+SUP00069,Global Supplier 69,South Korea,Asia Pacific,KRW,Active,29
+SUP00070,Global Supplier 70,India,Asia Pacific,INR,Active,40
+SUP00071,Global Supplier 71,China,Asia Pacific,CNY,Active,25
+SUP00072,Global Supplier 72,Mexico,North America,MXN,Active,38
+SUP00073,Global Supplier 73,South Africa,Africa,ZAR,Active,27
+SUP00074,Global Supplier 74,Netherlands,Europe,EUR,Active,9
+SUP00075,Global Supplier 75,India,Asia Pacific,INR,Inactive,15
+SUP00076,Global Supplier 76,Kenya,Africa,KES,Inactive,17
+SUP00077,Global Supplier 77,UAE,Middle East,AED,Inactive,7
+SUP00078,Global Supplier 78,France,Europe,EUR,Active,5
+SUP00079,Global Supplier 79,Mexico,North America,MXN,Active,17
+SUP00080,Global Supplier 80,Italy,Europe,EUR,Inactive,22
+SUP00081,Global Supplier 81,India,Asia Pacific,INR,Inactive,37
+SUP00082,Global Supplier 82,India,Asia Pacific,INR,Active,8
+SUP00083,Global Supplier 83,South Korea,Asia Pacific,KRW,Active,42
+SUP00084,Global Supplier 84,UK,Europe,GBP,Active,32
+SUP00085,Global Supplier 85,Saudi Arabia,Middle East,SAR,Inactive,40
+SUP00086,Global Supplier 86,Switzerland,Europe,CHF,Inactive,34
+SUP00087,Global Supplier 87,South Korea,Asia Pacific,KRW,Active,25
+SUP00088,Global Supplier 88,Netherlands,Europe,EUR,Inactive,4
+SUP00089,Global Supplier 89,Singapore,Asia Pacific,SGD,Active,40
+SUP00090,Global Supplier 90,Brazil,South America,BRL,Inactive,23
+SUP00091,Global Supplier 91,Mexico,North America,MXN,Inactive,4
+SUP00092,Global Supplier 92,Japan,Asia Pacific,JPY,Inactive,24
+SUP00093,Global Supplier 93,Italy,Europe,EUR,Active,11
+SUP00094,Global Supplier 94,Netherlands,Europe,EUR,Inactive,37
+SUP00095,Global Supplier 95,India,Asia Pacific,INR,Active,12
+SUP00096,Global Supplier 96,Mexico,North America,MXN,Active,37
+SUP00097,Global Supplier 97,Italy,Europe,EUR,Inactive,21
+SUP00098,Global Supplier 98,Australia,Asia Pacific,AUD,Active,29
+SUP00099,Global Supplier 99,Argentina,South America,ARS,Active,44
+SUP00100,Global Supplier 100,UAE,Middle East,AED,Active,11
+SUP00101,Global Supplier 101,Mexico,North America,MXN,Inactive,28
+SUP00102,Global Supplier 102,Netherlands,Europe,EUR,Active,32
+SUP00103,Global Supplier 103,Brazil,South America,BRL,Active,37
+SUP00104,Global Supplier 104,China,Asia Pacific,CNY,Active,5
+SUP00105,Global Supplier 105,Nigeria,Africa,NGN,Active,42
+SUP00106,Global Supplier 106,New Zealand,Asia Pacific,NZD,Inactive,22
+SUP00107,Global Supplier 107,Saudi Arabia,Middle East,SAR,Inactive,12
+SUP00108,Global Supplier 108,New Zealand,Asia Pacific,NZD,Active,32
+SUP00109,Global Supplier 109,Nigeria,Africa,NGN,Active,27
+SUP00110,Global Supplier 110,India,Asia Pacific,INR,Inactive,38
+SUP00111,Global Supplier 111,Mexico,North America,MXN,Active,33
+SUP00112,Global Supplier 112,Kenya,Africa,KES,Active,33
+SUP00113,Global Supplier 113,UAE,Middle East,AED,Inactive,29
+SUP00114,Global Supplier 114,Canada,North America,CAD,Inactive,13
+SUP00115,Global Supplier 115,USA,North America,USD,Active,22
+SUP00116,Global Supplier 116,Japan,Asia Pacific,JPY,Active,31
+SUP00117,Global Supplier 117,USA,North America,USD,Inactive,42
+SUP00118,Global Supplier 118,UAE,Middle East,AED,Active,14
+SUP00119,Global Supplier 119,South Africa,Africa,ZAR,Inactive,37
+SUP00120,Global Supplier 120,China,Asia Pacific,CNY,Inactive,27
+SUP00121,Global Supplier 121,India,Asia Pacific,INR,Inactive,17
+SUP00122,Global Supplier 122,Australia,Asia Pacific,AUD,Active,29
+SUP00123,Global Supplier 123,India,Asia Pacific,INR,Inactive,33
+SUP00124,Global Supplier 124,UK,Europe,GBP,Inactive,15
+SUP00125,Global Supplier 125,UAE,Middle East,AED,Inactive,6
+SUP00126,Global Supplier 126,Saudi Arabia,Middle East,SAR,Inactive,8
+SUP00127,Global Supplier 127,China,Asia Pacific,CNY,Active,25
+SUP00128,Global Supplier 128,Canada,North America,CAD,Inactive,30
+SUP00129,Global Supplier 129,Singapore,Asia Pacific,SGD,Inactive,36
+SUP00130,Global Supplier 130,Japan,Asia Pacific,JPY,Active,21
+SUP00131,Global Supplier 131,Japan,Asia Pacific,JPY,Inactive,32
+SUP00132,Global Supplier 132,China,Asia Pacific,CNY,Inactive,2
+SUP00133,Global Supplier 133,Qatar,Middle East,QAR,Inactive,41
+SUP00134,Global Supplier 134,Saudi Arabia,Middle East,SAR,Active,32
+SUP00135,Global Supplier 135,Brazil,South America,BRL,Active,11
+SUP00136,Global Supplier 136,Saudi Arabia,Middle East,SAR,Active,38
+SUP00137,Global Supplier 137,Argentina,South America,ARS,Active,36
+SUP00138,Global Supplier 138,Spain,Europe,EUR,Active,21
+SUP00139,Global Supplier 139,China,Asia Pacific,CNY,Inactive,3
+SUP00140,Global Supplier 140,South Korea,Asia Pacific,KRW,Inactive,11
+SUP00141,Global Supplier 141,Switzerland,Europe,CHF,Active,17
+SUP00142,Global Supplier 142,Japan,Asia Pacific,JPY,Inactive,17
+SUP00143,Global Supplier 143,Qatar,Middle East,QAR,Active,28
+SUP00144,Global Supplier 144,South Korea,Asia Pacific,KRW,Active,13
+SUP00145,Global Supplier 145,Netherlands,Europe,EUR,Active,27
+SUP00146,Global Supplier 146,Japan,Asia Pacific,JPY,Inactive,9
+SUP00147,Global Supplier 147,South Korea,Asia Pacific,KRW,Inactive,22
+SUP00148,Global Supplier 148,Spain,Europe,EUR,Inactive,17
+SUP00149,Global Supplier 149,Japan,Asia Pacific,JPY,Inactive,31
+SUP00150,Global Supplier 150,Netherlands,Europe,EUR,Active,38
+SUP00151,Global Supplier 151,Australia,Asia Pacific,AUD,Active,11
+SUP00152,Global Supplier 152,UK,Europe,GBP,Inactive,15
+SUP00153,Global Supplier 153,Kenya,Africa,KES,Active,27
+SUP00154,Global Supplier 154,USA,North America,USD,Inactive,41
+SUP00155,Global Supplier 155,France,Europe,EUR,Active,5
+SUP00156,Global Supplier 156,Singapore,Asia Pacific,SGD,Active,9
+SUP00157,Global Supplier 157,Netherlands,Europe,EUR,Inactive,26
+SUP00158,Global Supplier 158,Italy,Europe,EUR,Inactive,36
+SUP00159,Global Supplier 159,Singapore,Asia Pacific,SGD,Inactive,19
+SUP00160,Global Supplier 160,UAE,Middle East,AED,Active,34
+SUP00161,Global Supplier 161,France,Europe,EUR,Active,24
+SUP00162,Global Supplier 162,Germany,Europe,EUR,Active,12
+SUP00163,Global Supplier 163,Brazil,South America,BRL,Active,32
+SUP00164,Global Supplier 164,Germany,Europe,EUR,Inactive,26
+SUP00165,Global Supplier 165,Canada,North America,CAD,Active,12
+SUP00166,Global Supplier 166,India,Asia Pacific,INR,Inactive,10
+SUP00167,Global Supplier 167,Italy,Europe,EUR,Inactive,25
+SUP00168,Global Supplier 168,Germany,Europe,EUR,Inactive,14
+SUP00169,Global Supplier 169,New Zealand,Asia Pacific,NZD,Active,19
+SUP00170,Global Supplier 170,UAE,Middle East,AED,Inactive,39
+SUP00171,Global Supplier 171,Saudi Arabia,Middle East,SAR,Active,33
+SUP00172,Global Supplier 172,India,Asia Pacific,INR,Active,33
+SUP00173,Global Supplier 173,Italy,Europe,EUR,Active,40
+SUP00174,Global Supplier 174,Spain,Europe,EUR,Inactive,42
+SUP00175,Global Supplier 175,USA,North America,USD,Inactive,5
+SUP00176,Global Supplier 176,Australia,Asia Pacific,AUD,Inactive,21
+SUP00177,Global Supplier 177,Italy,Europe,EUR,Active,40
+SUP00178,Global Supplier 178,Canada,North America,CAD,Inactive,36
+SUP00179,Global Supplier 179,UAE,Middle East,AED,Inactive,42
+SUP00180,Global Supplier 180,UAE,Middle East,AED,Active,14
+SUP00181,Global Supplier 181,Germany,Europe,EUR,Active,31
+SUP00182,Global Supplier 182,Germany,Europe,EUR,Active,17
+SUP00183,Global Supplier 183,Spain,Europe,EUR,Active,39
+SUP00184,Global Supplier 184,Qatar,Middle East,QAR,Active,31
+SUP00185,Global Supplier 185,Brazil,South America,BRL,Inactive,37
+SUP00186,Global Supplier 186,Australia,Asia Pacific,AUD,Active,8
+SUP00187,Global Supplier 187,South Africa,Africa,ZAR,Active,11
+SUP00188,Global Supplier 188,Singapore,Asia Pacific,SGD,Active,17
+SUP00189,Global Supplier 189,UK,Europe,GBP,Active,19
+SUP00190,Global Supplier 190,Germany,Europe,EUR,Active,14
+SUP00191,Global Supplier 191,New Zealand,Asia Pacific,NZD,Inactive,13
+SUP00192,Global Supplier 192,Argentina,South America,ARS,Inactive,43
+SUP00193,Global Supplier 193,South Africa,Africa,ZAR,Inactive,45
+SUP00194,Global Supplier 194,Qatar,Middle East,QAR,Inactive,15
+SUP00195,Global Supplier 195,France,Europe,EUR,Inactive,7
+SUP00196,Global Supplier 196,New Zealand,Asia Pacific,NZD,Active,17
+SUP00197,Global Supplier 197,Switzerland,Europe,CHF,Inactive,43
+SUP00198,Global Supplier 198,South Africa,Africa,ZAR,Active,38
+SUP00199,Global Supplier 199,France,Europe,EUR,Active,12
+SUP00200,Global Supplier 200,New Zealand,Asia Pacific,NZD,Inactive,10
+SUP00201,Global Supplier 201,India,Asia Pacific,INR,Active,34
+SUP00202,Global Supplier 202,Canada,North America,CAD,Inactive,39
+SUP00203,Global Supplier 203,Brazil,South America,BRL,Active,6
+SUP00204,Global Supplier 204,Singapore,Asia Pacific,SGD,Inactive,9
+SUP00205,Global Supplier 205,Mexico,North America,MXN,Inactive,26
+SUP00206,Global Supplier 206,Singapore,Asia Pacific,SGD,Inactive,24
+SUP00207,Global Supplier 207,Canada,North America,CAD,Active,20
+SUP00208,Global Supplier 208,Mexico,North America,MXN,Active,21
+SUP00209,Global Supplier 209,South Africa,Africa,ZAR,Inactive,13
+SUP00210,Global Supplier 210,France,Europe,EUR,Inactive,18
+SUP00211,Global Supplier 211,France,Europe,EUR,Inactive,28
+SUP00212,Global Supplier 212,Saudi Arabia,Middle East,SAR,Inactive,32
+SUP00213,Global Supplier 213,Australia,Asia Pacific,AUD,Active,19
+SUP00214,Global Supplier 214,Switzerland,Europe,CHF,Active,3
+SUP00215,Global Supplier 215,Mexico,North America,MXN,Active,31
+SUP00216,Global Supplier 216,Qatar,Middle East,QAR,Active,21
+SUP00217,Global Supplier 217,Italy,Europe,EUR,Inactive,39
+SUP00218,Global Supplier 218,USA,North America,USD,Active,37
+SUP00219,Global Supplier 219,Singapore,Asia Pacific,SGD,Active,8
+SUP00220,Global Supplier 220,Germany,Europe,EUR,Active,7
+SUP00221,Global Supplier 221,Netherlands,Europe,EUR,Inactive,44
+SUP00222,Global Supplier 222,France,Europe,EUR,Inactive,11
+SUP00223,Global Supplier 223,Italy,Europe,EUR,Inactive,36
+SUP00224,Global Supplier 224,Singapore,Asia Pacific,SGD,Active,34
+SUP00225,Global Supplier 225,Argentina,South America,ARS,Active,29
+SUP00226,Global Supplier 226,Argentina,South America,ARS,Active,16
+SUP00227,Global Supplier 227,South Africa,Africa,ZAR,Active,35
+SUP00228,Global Supplier 228,India,Asia Pacific,INR,Inactive,3
+SUP00229,Global Supplier 229,UK,Europe,GBP,Active,42
+SUP00230,Global Supplier 230,Brazil,South America,BRL,Active,39
+SUP00231,Global Supplier 231,Netherlands,Europe,EUR,Inactive,35
+SUP00232,Global Supplier 232,France,Europe,EUR,Active,36
+SUP00233,Global Supplier 233,China,Asia Pacific,CNY,Active,43
+SUP00234,Global Supplier 234,New Zealand,Asia Pacific,NZD,Inactive,23
+SUP00235,Global Supplier 235,China,Asia Pacific,CNY,Active,8
+SUP00236,Global Supplier 236,UK,Europe,GBP,Active,11
+SUP00237,Global Supplier 237,Saudi Arabia,Middle East,SAR,Inactive,31
+SUP00238,Global Supplier 238,UAE,Middle East,AED,Inactive,32
+SUP00239,Global Supplier 239,South Africa,Africa,ZAR,Active,35
+SUP00240,Global Supplier 240,Italy,Europe,EUR,Active,24
+SUP00241,Global Supplier 241,Italy,Europe,EUR,Active,41
+SUP00242,Global Supplier 242,India,Asia Pacific,INR,Active,32
+SUP00243,Global Supplier 243,Mexico,North America,MXN,Active,29
+SUP00244,Global Supplier 244,Singapore,Asia Pacific,SGD,Inactive,5
+SUP00245,Global Supplier 245,Canada,North America,CAD,Active,42
+SUP00246,Global Supplier 246,UK,Europe,GBP,Active,26
+SUP00247,Global Supplier 247,Netherlands,Europe,EUR,Inactive,36
+SUP00248,Global Supplier 248,Nigeria,Africa,NGN,Inactive,8
+SUP00249,Global Supplier 249,Nigeria,Africa,NGN,Active,26
+SUP00250,Global Supplier 250,Qatar,Middle East,QAR,Inactive,3
+SUP00251,Global Supplier 251,Canada,North America,CAD,Active,12
+SUP00252,Global Supplier 252,Germany,Europe,EUR,Active,42
+SUP00253,Global Supplier 253,Singapore,Asia Pacific,SGD,Active,22
+SUP00254,Global Supplier 254,Brazil,South America,BRL,Inactive,26
+SUP00255,Global Supplier 255,China,Asia Pacific,CNY,Active,20
+SUP00256,Global Supplier 256,Singapore,Asia Pacific,SGD,Active,38
+SUP00257,Global Supplier 257,South Africa,Africa,ZAR,Inactive,34
+SUP00258,Global Supplier 258,Saudi Arabia,Middle East,SAR,Inactive,43
+SUP00259,Global Supplier 259,Nigeria,Africa,NGN,Inactive,33
+SUP00260,Global Supplier 260,Japan,Asia Pacific,JPY,Active,20
+SUP00261,Global Supplier 261,Australia,Asia Pacific,AUD,Inactive,30
+SUP00262,Global Supplier 262,Germany,Europe,EUR,Active,29
+SUP00263,Global Supplier 263,China,Asia Pacific,CNY,Inactive,3
+SUP00264,Global Supplier 264,Argentina,South America,ARS,Inactive,35
+SUP00265,Global Supplier 265,UK,Europe,GBP,Active,16
+SUP00266,Global Supplier 266,Australia,Asia Pacific,AUD,Inactive,44
+SUP00267,Global Supplier 267,Nigeria,Africa,NGN,Active,15
+SUP00268,Global Supplier 268,Germany,Europe,EUR,Active,38
+SUP00269,Global Supplier 269,UK,Europe,GBP,Active,11
+SUP00270,Global Supplier 270,Singapore,Asia Pacific,SGD,Inactive,19
+SUP00271,Global Supplier 271,Switzerland,Europe,CHF,Inactive,22
+SUP00272,Global Supplier 272,Netherlands,Europe,EUR,Active,35
+SUP00273,Global Supplier 273,Qatar,Middle East,QAR,Active,17
+SUP00274,Global Supplier 274,UK,Europe,GBP,Active,3
+SUP00275,Global Supplier 275,Switzerland,Europe,CHF,Inactive,31
+SUP00276,Global Supplier 276,Argentina,South America,ARS,Inactive,20
+SUP00277,Global Supplier 277,Spain,Europe,EUR,Active,38
+SUP00278,Global Supplier 278,Saudi Arabia,Middle East,SAR,Inactive,19
+SUP00279,Global Supplier 279,Japan,Asia Pacific,JPY,Inactive,17
+SUP00280,Global Supplier 280,Japan,Asia Pacific,JPY,Active,9
+SUP00281,Global Supplier 281,South Africa,Africa,ZAR,Inactive,20
+SUP00282,Global Supplier 282,China,Asia Pacific,CNY,Active,23
+SUP00283,Global Supplier 283,Switzerland,Europe,CHF,Active,18
+SUP00284,Global Supplier 284,Nigeria,Africa,NGN,Inactive,43
+SUP00285,Global Supplier 285,USA,North America,USD,Inactive,23
+SUP00286,Global Supplier 286,South Korea,Asia Pacific,KRW,Inactive,13
+SUP00287,Global Supplier 287,India,Asia Pacific,INR,Inactive,41
+SUP00288,Global Supplier 288,Singapore,Asia Pacific,SGD,Inactive,23
+SUP00289,Global Supplier 289,Kenya,Africa,KES,Active,27
+SUP00290,Global Supplier 290,Nigeria,Africa,NGN,Inactive,35
+SUP00291,Global Supplier 291,USA,North America,USD,Inactive,35
+SUP00292,Global Supplier 292,China,Asia Pacific,CNY,Active,45
+SUP00293,Global Supplier 293,USA,North America,USD,Active,17
+SUP00294,Global Supplier 294,Singapore,Asia Pacific,SGD,Active,42
+SUP00295,Global Supplier 295,Kenya,Africa,KES,Active,35
+SUP00296,Global Supplier 296,Japan,Asia Pacific,JPY,Active,10
+SUP00297,Global Supplier 297,Argentina,South America,ARS,Active,13
+SUP00298,Global Supplier 298,Germany,Europe,EUR,Active,8
+SUP00299,Global Supplier 299,China,Asia Pacific,CNY,Active,20
+SUP00300,Global Supplier 300,New Zealand,Asia Pacific,NZD,Inactive,37
+SUP00301,Global Supplier 301,New Zealand,Asia Pacific,NZD,Active,20
+SUP00302,Global Supplier 302,Singapore,Asia Pacific,SGD,Inactive,26
+SUP00303,Global Supplier 303,New Zealand,Asia Pacific,NZD,Inactive,25
+SUP00304,Global Supplier 304,Australia,Asia Pacific,AUD,Active,25
+SUP00305,Global Supplier 305,Germany,Europe,EUR,Active,33
+SUP00306,Global Supplier 306,Italy,Europe,EUR,Active,27
+SUP00307,Global Supplier 307,UAE,Middle East,AED,Active,11
+SUP00308,Global Supplier 308,Netherlands,Europe,EUR,Inactive,36
+SUP00309,Global Supplier 309,Switzerland,Europe,CHF,Inactive,18
+SUP00310,Global Supplier 310,China,Asia Pacific,CNY,Inactive,2
+SUP00311,Global Supplier 311,Nigeria,Africa,NGN,Inactive,27
+SUP00312,Global Supplier 312,UK,Europe,GBP,Inactive,37
+SUP00313,Global Supplier 313,New Zealand,Asia Pacific,NZD,Active,3
+SUP00314,Global Supplier 314,China,Asia Pacific,CNY,Inactive,34
+SUP00315,Global Supplier 315,Canada,North America,CAD,Active,7
+SUP00316,Global Supplier 316,India,Asia Pacific,INR,Inactive,7
+SUP00317,Global Supplier 317,Kenya,Africa,KES,Active,29
+SUP00318,Global Supplier 318,UAE,Middle East,AED,Active,28
+SUP00319,Global Supplier 319,Spain,Europe,EUR,Inactive,7
+SUP00320,Global Supplier 320,Japan,Asia Pacific,JPY,Inactive,14
+SUP00321,Global Supplier 321,South Africa,Africa,ZAR,Inactive,14
+SUP00322,Global Supplier 322,UK,Europe,GBP,Active,15
+SUP00323,Global Supplier 323,South Africa,Africa,ZAR,Inactive,22
+SUP00324,Global Supplier 324,South Korea,Asia Pacific,KRW,Active,8
+SUP00325,Global Supplier 325,Qatar,Middle East,QAR,Inactive,37
+SUP00326,Global Supplier 326,Nigeria,Africa,NGN,Inactive,39
+SUP00327,Global Supplier 327,UAE,Middle East,AED,Active,28
+SUP00328,Global Supplier 328,UK,Europe,GBP,Active,31
+SUP00329,Global Supplier 329,Japan,Asia Pacific,JPY,Inactive,19
+SUP00330,Global Supplier 330,South Africa,Africa,ZAR,Inactive,7
+SUP00331,Global Supplier 331,Italy,Europe,EUR,Inactive,26
+SUP00332,Global Supplier 332,Netherlands,Europe,EUR,Inactive,35
+SUP00333,Global Supplier 333,Netherlands,Europe,EUR,Active,25
+SUP00334,Global Supplier 334,France,Europe,EUR,Inactive,20
+SUP00335,Global Supplier 335,South Korea,Asia Pacific,KRW,Active,42
+SUP00336,Global Supplier 336,Netherlands,Europe,EUR,Active,43
+SUP00337,Global Supplier 337,Mexico,North America,MXN,Active,12
+SUP00338,Global Supplier 338,Spain,Europe,EUR,Inactive,44
+SUP00339,Global Supplier 339,Mexico,North America,MXN,Active,9
+SUP00340,Global Supplier 340,Netherlands,Europe,EUR,Inactive,6
+SUP00341,Global Supplier 341,Saudi Arabia,Middle East,SAR,Inactive,23
+SUP00342,Global Supplier 342,Canada,North America,CAD,Inactive,4
+SUP00343,Global Supplier 343,Germany,Europe,EUR,Active,23
+SUP00344,Global Supplier 344,USA,North America,USD,Inactive,5
+SUP00345,Global Supplier 345,Nigeria,Africa,NGN,Active,33
+SUP00346,Global Supplier 346,South Korea,Asia Pacific,KRW,Active,38
+SUP00347,Global Supplier 347,India,Asia Pacific,INR,Active,25
+SUP00348,Global Supplier 348,Brazil,South America,BRL,Active,22
+SUP00349,Global Supplier 349,Saudi Arabia,Middle East,SAR,Inactive,21
+SUP00350,Global Supplier 350,USA,North America,USD,Active,37
+SUP00351,Global Supplier 351,Italy,Europe,EUR,Active,2
+SUP00352,Global Supplier 352,China,Asia Pacific,CNY,Active,34
+SUP00353,Global Supplier 353,Switzerland,Europe,CHF,Active,7
+SUP00354,Global Supplier 354,Netherlands,Europe,EUR,Active,44
+SUP00355,Global Supplier 355,Singapore,Asia Pacific,SGD,Inactive,10
+SUP00356,Global Supplier 356,Spain,Europe,EUR,Active,7
+SUP00357,Global Supplier 357,Singapore,Asia Pacific,SGD,Active,39
+SUP00358,Global Supplier 358,Spain,Europe,EUR,Inactive,15
+SUP00359,Global Supplier 359,Mexico,North America,MXN,Inactive,41
+SUP00360,Global Supplier 360,Singapore,Asia Pacific,SGD,Inactive,13
+SUP00361,Global Supplier 361,Spain,Europe,EUR,Active,5
+SUP00362,Global Supplier 362,Nigeria,Africa,NGN,Inactive,44
+SUP00363,Global Supplier 363,Netherlands,Europe,EUR,Inactive,35
+SUP00364,Global Supplier 364,UK,Europe,GBP,Inactive,29
+SUP00365,Global Supplier 365,Qatar,Middle East,QAR,Inactive,45
+SUP00366,Global Supplier 366,France,Europe,EUR,Inactive,40
+SUP00367,Global Supplier 367,South Korea,Asia Pacific,KRW,Inactive,26
+SUP00368,Global Supplier 368,Qatar,Middle East,QAR,Inactive,14
+SUP00369,Global Supplier 369,China,Asia Pacific,CNY,Inactive,38
+SUP00370,Global Supplier 370,South Africa,Africa,ZAR,Inactive,17
+SUP00371,Global Supplier 371,Switzerland,Europe,CHF,Inactive,10
+SUP00372,Global Supplier 372,USA,North America,USD,Inactive,13
+SUP00373,Global Supplier 373,UK,Europe,GBP,Active,15
+SUP00374,Global Supplier 374,Germany,Europe,EUR,Active,16
+SUP00375,Global Supplier 375,Italy,Europe,EUR,Active,14
+SUP00376,Global Supplier 376,Brazil,South America,BRL,Active,11
+SUP00377,Global Supplier 377,Japan,Asia Pacific,JPY,Active,17
+SUP00378,Global Supplier 378,Italy,Europe,EUR,Inactive,23
+SUP00379,Global Supplier 379,Argentina,South America,ARS,Active,24
+SUP00380,Global Supplier 380,India,Asia Pacific,INR,Inactive,22
+SUP00381,Global Supplier 381,Switzerland,Europe,CHF,Active,13
+SUP00382,Global Supplier 382,Canada,North America,CAD,Inactive,13
+SUP00383,Global Supplier 383,Germany,Europe,EUR,Active,32
+SUP00384,Global Supplier 384,USA,North America,USD,Inactive,18
+SUP00385,Global Supplier 385,India,Asia Pacific,INR,Active,9
+SUP00386,Global Supplier 386,Switzerland,Europe,CHF,Inactive,30
+SUP00387,Global Supplier 387,Saudi Arabia,Middle East,SAR,Inactive,5
+SUP00388,Global Supplier 388,New Zealand,Asia Pacific,NZD,Inactive,32
+SUP00389,Global Supplier 389,New Zealand,Asia Pacific,NZD,Inactive,29
+SUP00390,Global Supplier 390,Netherlands,Europe,EUR,Active,16
+SUP00391,Global Supplier 391,Australia,Asia Pacific,AUD,Active,37
+SUP00392,Global Supplier 392,Nigeria,Africa,NGN,Active,28
+SUP00393,Global Supplier 393,Argentina,South America,ARS,Inactive,13
+SUP00394,Global Supplier 394,Spain,Europe,EUR,Active,31
+SUP00395,Global Supplier 395,Japan,Asia Pacific,JPY,Inactive,41
+SUP00396,Global Supplier 396,Qatar,Middle East,QAR,Inactive,25
+SUP00397,Global Supplier 397,USA,North America,USD,Inactive,28
+SUP00398,Global Supplier 398,Canada,North America,CAD,Active,41
+SUP00399,Global Supplier 399,Canada,North America,CAD,Inactive,41
+SUP00400,Global Supplier 400,UAE,Middle East,AED,Active,12
+SUP00401,Global Supplier 401,New Zealand,Asia Pacific,NZD,Active,28
+SUP00402,Global Supplier 402,Australia,Asia Pacific,AUD,Inactive,4
+SUP00403,Global Supplier 403,South Africa,Africa,ZAR,Active,45
+SUP00404,Global Supplier 404,Australia,Asia Pacific,AUD,Active,38
+SUP00405,Global Supplier 405,UAE,Middle East,AED,Active,6
+SUP00406,Global Supplier 406,Qatar,Middle East,QAR,Active,45
+SUP00407,Global Supplier 407,Canada,North America,CAD,Active,25
+SUP00408,Global Supplier 408,Saudi Arabia,Middle East,SAR,Active,13
+SUP00409,Global Supplier 409,UAE,Middle East,AED,Active,12
+SUP00410,Global Supplier 410,Kenya,Africa,KES,Inactive,22
+SUP00411,Global Supplier 411,Australia,Asia Pacific,AUD,Inactive,33
+SUP00412,Global Supplier 412,Switzerland,Europe,CHF,Inactive,10
+SUP00413,Global Supplier 413,Singapore,Asia Pacific,SGD,Inactive,41
+SUP00414,Global Supplier 414,Brazil,South America,BRL,Active,27
+SUP00415,Global Supplier 415,Switzerland,Europe,CHF,Active,18
+SUP00416,Global Supplier 416,Switzerland,Europe,CHF,Active,16
+SUP00417,Global Supplier 417,Singapore,Asia Pacific,SGD,Active,41
+SUP00418,Global Supplier 418,Nigeria,Africa,NGN,Active,10
+SUP00419,Global Supplier 419,South Korea,Asia Pacific,KRW,Active,45
+SUP00420,Global Supplier 420,Canada,North America,CAD,Active,25
+SUP00421,Global Supplier 421,UAE,Middle East,AED,Active,13
+SUP00422,Global Supplier 422,UAE,Middle East,AED,Active,15
+SUP00423,Global Supplier 423,Switzerland,Europe,CHF,Inactive,28
+SUP00424,Global Supplier 424,UAE,Middle East,AED,Inactive,24
+SUP00425,Global Supplier 425,Kenya,Africa,KES,Active,26
+SUP00426,Global Supplier 426,UAE,Middle East,AED,Inactive,36
+SUP00427,Global Supplier 427,China,Asia Pacific,CNY,Inactive,31
+SUP00428,Global Supplier 428,South Korea,Asia Pacific,KRW,Active,17
+SUP00429,Global Supplier 429,South Africa,Africa,ZAR,Inactive,9
+SUP00430,Global Supplier 430,South Africa,Africa,ZAR,Inactive,24
+SUP00431,Global Supplier 431,UK,Europe,GBP,Inactive,45
+SUP00432,Global Supplier 432,USA,North America,USD,Inactive,29
+SUP00433,Global Supplier 433,South Africa,Africa,ZAR,Inactive,4
+SUP00434,Global Supplier 434,Mexico,North America,MXN,Active,2
+SUP00435,Global Supplier 435,Japan,Asia Pacific,JPY,Active,38
+SUP00436,Global Supplier 436,Argentina,South America,ARS,Active,12
+SUP00437,Global Supplier 437,South Africa,Africa,ZAR,Inactive,14
+SUP00438,Global Supplier 438,Brazil,South America,BRL,Active,10
+SUP00439,Global Supplier 439,Brazil,South America,BRL,Inactive,18
+SUP00440,Global Supplier 440,Brazil,South America,BRL,Active,14
+SUP00441,Global Supplier 441,Spain,Europe,EUR,Active,40
+SUP00442,Global Supplier 442,Japan,Asia Pacific,JPY,Inactive,3
+SUP00443,Global Supplier 443,South Africa,Africa,ZAR,Inactive,40
+SUP00444,Global Supplier 444,Qatar,Middle East,QAR,Active,29
+SUP00445,Global Supplier 445,South Africa,Africa,ZAR,Active,45
+SUP00446,Global Supplier 446,Canada,North America,CAD,Active,43
+SUP00447,Global Supplier 447,Australia,Asia Pacific,AUD,Inactive,40
+SUP00448,Global Supplier 448,South Africa,Africa,ZAR,Active,26
+SUP00449,Global Supplier 449,South Africa,Africa,ZAR,Inactive,39
+SUP00450,Global Supplier 450,South Korea,Asia Pacific,KRW,Active,3
+SUP00451,Global Supplier 451,Saudi Arabia,Middle East,SAR,Active,3
+SUP00452,Global Supplier 452,Australia,Asia Pacific,AUD,Inactive,25
+SUP00453,Global Supplier 453,Spain,Europe,EUR,Inactive,8
+SUP00454,Global Supplier 454,Saudi Arabia,Middle East,SAR,Inactive,24
+SUP00455,Global Supplier 455,UK,Europe,GBP,Active,18
+SUP00456,Global Supplier 456,Switzerland,Europe,CHF,Active,31
+SUP00457,Global Supplier 457,New Zealand,Asia Pacific,NZD,Inactive,45
+SUP00458,Global Supplier 458,Nigeria,Africa,NGN,Inactive,27
+SUP00459,Global Supplier 459,Kenya,Africa,KES,Active,7
+SUP00460,Global Supplier 460,UAE,Middle East,AED,Inactive,10
+SUP00461,Global Supplier 461,India,Asia Pacific,INR,Active,34
+SUP00462,Global Supplier 462,UK,Europe,GBP,Active,29
+SUP00463,Global Supplier 463,Kenya,Africa,KES,Active,38
+SUP00464,Global Supplier 464,Singapore,Asia Pacific,SGD,Active,5
+SUP00465,Global Supplier 465,Netherlands,Europe,EUR,Inactive,39
+SUP00466,Global Supplier 466,Mexico,North America,MXN,Active,18
+SUP00467,Global Supplier 467,Singapore,Asia Pacific,SGD,Active,39
+SUP00468,Global Supplier 468,Canada,North America,CAD,Active,9
+SUP00469,Global Supplier 469,Italy,Europe,EUR,Active,13
+SUP00470,Global Supplier 470,Saudi Arabia,Middle East,SAR,Active,42
+SUP00471,Global Supplier 471,Japan,Asia Pacific,JPY,Inactive,30
+SUP00472,Global Supplier 472,Kenya,Africa,KES,Active,38
+SUP00473,Global Supplier 473,Mexico,North America,MXN,Inactive,35
+SUP00474,Global Supplier 474,UK,Europe,GBP,Active,31
+SUP00475,Global Supplier 475,Switzerland,Europe,CHF,Active,13
+SUP00476,Global Supplier 476,France,Europe,EUR,Inactive,14
+SUP00477,Global Supplier 477,Germany,Europe,EUR,Active,15
+SUP00478,Global Supplier 478,France,Europe,EUR,Inactive,17
+SUP00479,Global Supplier 479,France,Europe,EUR,Inactive,10
+SUP00480,Global Supplier 480,Switzerland,Europe,CHF,Active,6
+SUP00481,Global Supplier 481,Italy,Europe,EUR,Inactive,24
+SUP00482,Global Supplier 482,Kenya,Africa,KES,Active,15
+SUP00483,Global Supplier 483,Netherlands,Europe,EUR,Active,3
+SUP00484,Global Supplier 484,Singapore,Asia Pacific,SGD,Inactive,11
+SUP00485,Global Supplier 485,France,Europe,EUR,Active,16
+SUP00486,Global Supplier 486,Switzerland,Europe,CHF,Active,17
+SUP00487,Global Supplier 487,Qatar,Middle East,QAR,Inactive,42
+SUP00488,Global Supplier 488,Canada,North America,CAD,Active,26
+SUP00489,Global Supplier 489,New Zealand,Asia Pacific,NZD,Active,16
+SUP00490,Global Supplier 490,Mexico,North America,MXN,Inactive,5
+SUP00491,Global Supplier 491,Mexico,North America,MXN,Inactive,44
+SUP00492,Global Supplier 492,China,Asia Pacific,CNY,Active,44
+SUP00493,Global Supplier 493,USA,North America,USD,Inactive,23
+SUP00494,Global Supplier 494,China,Asia Pacific,CNY,Inactive,22
+SUP00495,Global Supplier 495,Mexico,North America,MXN,Inactive,25
+SUP00496,Global Supplier 496,Germany,Europe,EUR,Inactive,44
+SUP00497,Global Supplier 497,South Africa,Africa,ZAR,Inactive,26
+SUP00498,Global Supplier 498,Germany,Europe,EUR,Inactive,23
+SUP00499,Global Supplier 499,Japan,Asia Pacific,JPY,Inactive,41
+SUP00500,Global Supplier 500,Argentina,South America,ARS,Inactive,17
+SUP00501,Global Supplier 501,Brazil,South America,BRL,Inactive,7
+SUP00502,Global Supplier 502,Spain,Europe,EUR,Inactive,11
+SUP00503,Global Supplier 503,Netherlands,Europe,EUR,Active,16
+SUP00504,Global Supplier 504,South Korea,Asia Pacific,KRW,Inactive,19
+SUP00505,Global Supplier 505,Kenya,Africa,KES,Inactive,30
+SUP00506,Global Supplier 506,South Korea,Asia Pacific,KRW,Inactive,13
+SUP00507,Global Supplier 507,Argentina,South America,ARS,Inactive,23
+SUP00508,Global Supplier 508,Saudi Arabia,Middle East,SAR,Inactive,21
+SUP00509,Global Supplier 509,Italy,Europe,EUR,Inactive,36
+SUP00510,Global Supplier 510,USA,North America,USD,Active,2
+SUP00511,Global Supplier 511,USA,North America,USD,Inactive,20
+SUP00512,Global Supplier 512,Singapore,Asia Pacific,SGD,Active,36
+SUP00513,Global Supplier 513,UAE,Middle East,AED,Inactive,29
+SUP00514,Global Supplier 514,Mexico,North America,MXN,Active,12
+SUP00515,Global Supplier 515,South Korea,Asia Pacific,KRW,Active,28
+SUP00516,Global Supplier 516,Mexico,North America,MXN,Active,16
+SUP00517,Global Supplier 517,UAE,Middle East,AED,Active,25
+SUP00518,Global Supplier 518,USA,North America,USD,Inactive,44
+SUP00519,Global Supplier 519,Argentina,South America,ARS,Inactive,42
+SUP00520,Global Supplier 520,Singapore,Asia Pacific,SGD,Active,5
+SUP00521,Global Supplier 521,Switzerland,Europe,CHF,Inactive,31
+SUP00522,Global Supplier 522,UAE,Middle East,AED,Inactive,26
+SUP00523,Global Supplier 523,Singapore,Asia Pacific,SGD,Inactive,7
+SUP00524,Global Supplier 524,UAE,Middle East,AED,Inactive,2
+SUP00525,Global Supplier 525,Nigeria,Africa,NGN,Inactive,3
+SUP00526,Global Supplier 526,UK,Europe,GBP,Inactive,45
+SUP00527,Global Supplier 527,Switzerland,Europe,CHF,Inactive,9
+SUP00528,Global Supplier 528,New Zealand,Asia Pacific,NZD,Active,16
+SUP00529,Global Supplier 529,China,Asia Pacific,CNY,Active,21
+SUP00530,Global Supplier 530,Germany,Europe,EUR,Active,3
+SUP00531,Global Supplier 531,Singapore,Asia Pacific,SGD,Inactive,23
+SUP00532,Global Supplier 532,UAE,Middle East,AED,Active,30
+SUP00533,Global Supplier 533,India,Asia Pacific,INR,Active,19
+SUP00534,Global Supplier 534,Italy,Europe,EUR,Inactive,27
+SUP00535,Global Supplier 535,China,Asia Pacific,CNY,Active,20
+SUP00536,Global Supplier 536,Singapore,Asia Pacific,SGD,Inactive,31
+SUP00537,Global Supplier 537,UAE,Middle East,AED,Inactive,2
+SUP00538,Global Supplier 538,Brazil,South America,BRL,Inactive,2
+SUP00539,Global Supplier 539,Qatar,Middle East,QAR,Inactive,26
+SUP00540,Global Supplier 540,Netherlands,Europe,EUR,Active,12
+SUP00541,Global Supplier 541,Switzerland,Europe,CHF,Inactive,25
+SUP00542,Global Supplier 542,South Korea,Asia Pacific,KRW,Active,13
+SUP00543,Global Supplier 543,Italy,Europe,EUR,Active,30
+SUP00544,Global Supplier 544,USA,North America,USD,Inactive,7
+SUP00545,Global Supplier 545,Singapore,Asia Pacific,SGD,Active,12
+SUP00546,Global Supplier 546,UK,Europe,GBP,Inactive,5
+SUP00547,Global Supplier 547,Brazil,South America,BRL,Active,41
+SUP00548,Global Supplier 548,Canada,North America,CAD,Active,8
+SUP00549,Global Supplier 549,UAE,Middle East,AED,Inactive,3
+SUP00550,Global Supplier 550,Saudi Arabia,Middle East,SAR,Inactive,12
+SUP00551,Global Supplier 551,Nigeria,Africa,NGN,Inactive,35
+SUP00552,Global Supplier 552,France,Europe,EUR,Active,14
+SUP00553,Global Supplier 553,Qatar,Middle East,QAR,Active,11
+SUP00554,Global Supplier 554,South Africa,Africa,ZAR,Inactive,36
+SUP00555,Global Supplier 555,South Africa,Africa,ZAR,Inactive,19
+SUP00556,Global Supplier 556,Brazil,South America,BRL,Inactive,33
+SUP00557,Global Supplier 557,France,Europe,EUR,Active,8
+SUP00558,Global Supplier 558,South Africa,Africa,ZAR,Active,30
+SUP00559,Global Supplier 559,Italy,Europe,EUR,Inactive,4
+SUP00560,Global Supplier 560,UAE,Middle East,AED,Inactive,37
+SUP00561,Global Supplier 561,UK,Europe,GBP,Inactive,3
+SUP00562,Global Supplier 562,Kenya,Africa,KES,Active,22
+SUP00563,Global Supplier 563,Argentina,South America,ARS,Inactive,13
+SUP00564,Global Supplier 564,Netherlands,Europe,EUR,Inactive,14
+SUP00565,Global Supplier 565,Singapore,Asia Pacific,SGD,Active,41
+SUP00566,Global Supplier 566,South Korea,Asia Pacific,KRW,Active,13
+SUP00567,Global Supplier 567,Kenya,Africa,KES,Inactive,15
+SUP00568,Global Supplier 568,France,Europe,EUR,Inactive,38
+SUP00569,Global Supplier 569,South Korea,Asia Pacific,KRW,Inactive,12
+SUP00570,Global Supplier 570,South Africa,Africa,ZAR,Active,41
+SUP00571,Global Supplier 571,Netherlands,Europe,EUR,Inactive,27
+SUP00572,Global Supplier 572,USA,North America,USD,Inactive,24
+SUP00573,Global Supplier 573,Qatar,Middle East,QAR,Inactive,30
+SUP00574,Global Supplier 574,Singapore,Asia Pacific,SGD,Active,9
+SUP00575,Global Supplier 575,New Zealand,Asia Pacific,NZD,Active,2
+SUP00576,Global Supplier 576,Mexico,North America,MXN,Active,11
+SUP00577,Global Supplier 577,South Africa,Africa,ZAR,Active,29
+SUP00578,Global Supplier 578,Saudi Arabia,Middle East,SAR,Active,26
+SUP00579,Global Supplier 579,UAE,Middle East,AED,Active,19
+SUP00580,Global Supplier 580,UK,Europe,GBP,Inactive,4
+SUP00581,Global Supplier 581,China,Asia Pacific,CNY,Inactive,35
+SUP00582,Global Supplier 582,UK,Europe,GBP,Inactive,29
+SUP00583,Global Supplier 583,Germany,Europe,EUR,Inactive,35
+SUP00584,Global Supplier 584,Nigeria,Africa,NGN,Inactive,8
+SUP00585,Global Supplier 585,Kenya,Africa,KES,Inactive,9
+SUP00586,Global Supplier 586,Italy,Europe,EUR,Inactive,38
+SUP00587,Global Supplier 587,India,Asia Pacific,INR,Active,31
+SUP00588,Global Supplier 588,Japan,Asia Pacific,JPY,Active,11
+SUP00589,Global Supplier 589,Saudi Arabia,Middle East,SAR,Inactive,26
+SUP00590,Global Supplier 590,Switzerland,Europe,CHF,Active,12
+SUP00591,Global Supplier 591,France,Europe,EUR,Inactive,5
+SUP00592,Global Supplier 592,Japan,Asia Pacific,JPY,Active,27
+SUP00593,Global Supplier 593,Saudi Arabia,Middle East,SAR,Active,15
+SUP00594,Global Supplier 594,Singapore,Asia Pacific,SGD,Inactive,41
+SUP00595,Global Supplier 595,Germany,Europe,EUR,Inactive,26
+SUP00596,Global Supplier 596,India,Asia Pacific,INR,Active,26
+SUP00597,Global Supplier 597,Netherlands,Europe,EUR,Inactive,13
+SUP00598,Global Supplier 598,Saudi Arabia,Middle East,SAR,Active,15
+SUP00599,Global Supplier 599,Australia,Asia Pacific,AUD,Inactive,22
+SUP00600,Global Supplier 600,Italy,Europe,EUR,Active,30
+SUP00601,Global Supplier 601,Spain,Europe,EUR,Active,5
+SUP00602,Global Supplier 602,Japan,Asia Pacific,JPY,Inactive,35
+SUP00603,Global Supplier 603,Qatar,Middle East,QAR,Inactive,17
+SUP00604,Global Supplier 604,South Africa,Africa,ZAR,Inactive,36
+SUP00605,Global Supplier 605,China,Asia Pacific,CNY,Active,42
+SUP00606,Global Supplier 606,Switzerland,Europe,CHF,Inactive,19
+SUP00607,Global Supplier 607,Germany,Europe,EUR,Active,40
+SUP00608,Global Supplier 608,India,Asia Pacific,INR,Inactive,40
+SUP00609,Global Supplier 609,Canada,North America,CAD,Active,9
+SUP00610,Global Supplier 610,Spain,Europe,EUR,Active,5
+SUP00611,Global Supplier 611,UAE,Middle East,AED,Active,26
+SUP00612,Global Supplier 612,Germany,Europe,EUR,Inactive,22
+SUP00613,Global Supplier 613,Germany,Europe,EUR,Inactive,32
+SUP00614,Global Supplier 614,China,Asia Pacific,CNY,Active,24
+SUP00615,Global Supplier 615,Spain,Europe,EUR,Inactive,3
+SUP00616,Global Supplier 616,Canada,North America,CAD,Active,44
+SUP00617,Global Supplier 617,Saudi Arabia,Middle East,SAR,Inactive,17
+SUP00618,Global Supplier 618,Kenya,Africa,KES,Inactive,6
+SUP00619,Global Supplier 619,Canada,North America,CAD,Inactive,45
+SUP00620,Global Supplier 620,Nigeria,Africa,NGN,Inactive,21
+SUP00621,Global Supplier 621,Mexico,North America,MXN,Inactive,34
+SUP00622,Global Supplier 622,Brazil,South America,BRL,Active,24
+SUP00623,Global Supplier 623,New Zealand,Asia Pacific,NZD,Inactive,43
+SUP00624,Global Supplier 624,Mexico,North America,MXN,Active,28
+SUP00625,Global Supplier 625,Kenya,Africa,KES,Inactive,38
+SUP00626,Global Supplier 626,Switzerland,Europe,CHF,Active,40
+SUP00627,Global Supplier 627,Germany,Europe,EUR,Inactive,33
+SUP00628,Global Supplier 628,Canada,North America,CAD,Active,45
+SUP00629,Global Supplier 629,Nigeria,Africa,NGN,Active,2
+SUP00630,Global Supplier 630,South Korea,Asia Pacific,KRW,Inactive,14
+SUP00631,Global Supplier 631,Italy,Europe,EUR,Active,5
+SUP00632,Global Supplier 632,Spain,Europe,EUR,Active,33
+SUP00633,Global Supplier 633,Nigeria,Africa,NGN,Inactive,18
+SUP00634,Global Supplier 634,Mexico,North America,MXN,Inactive,44
+SUP00635,Global Supplier 635,China,Asia Pacific,CNY,Active,17
+SUP00636,Global Supplier 636,Saudi Arabia,Middle East,SAR,Inactive,27
+SUP00637,Global Supplier 637,Germany,Europe,EUR,Active,15
+SUP00638,Global Supplier 638,Brazil,South America,BRL,Active,7
+SUP00639,Global Supplier 639,Qatar,Middle East,QAR,Inactive,38
+SUP00640,Global Supplier 640,Kenya,Africa,KES,Active,17
+SUP00641,Global Supplier 641,USA,North America,USD,Inactive,35
+SUP00642,Global Supplier 642,Singapore,Asia Pacific,SGD,Inactive,26
+SUP00643,Global Supplier 643,France,Europe,EUR,Active,11
+SUP00644,Global Supplier 644,Argentina,South America,ARS,Active,30
+SUP00645,Global Supplier 645,South Africa,Africa,ZAR,Inactive,19
+SUP00646,Global Supplier 646,Mexico,North America,MXN,Active,38
+SUP00647,Global Supplier 647,Japan,Asia Pacific,JPY,Active,25
+SUP00648,Global Supplier 648,Brazil,South America,BRL,Inactive,8
+SUP00649,Global Supplier 649,UAE,Middle East,AED,Active,3
+SUP00650,Global Supplier 650,Saudi Arabia,Middle East,SAR,Active,6
+SUP00651,Global Supplier 651,Saudi Arabia,Middle East,SAR,Active,31
+SUP00652,Global Supplier 652,Singapore,Asia Pacific,SGD,Active,44
+SUP00653,Global Supplier 653,Kenya,Africa,KES,Inactive,27
+SUP00654,Global Supplier 654,Japan,Asia Pacific,JPY,Inactive,2
+SUP00655,Global Supplier 655,Germany,Europe,EUR,Inactive,26
+SUP00656,Global Supplier 656,China,Asia Pacific,CNY,Inactive,31
+SUP00657,Global Supplier 657,Singapore,Asia Pacific,SGD,Inactive,21
+SUP00658,Global Supplier 658,Italy,Europe,EUR,Inactive,21
+SUP00659,Global Supplier 659,South Africa,Africa,ZAR,Active,41
+SUP00660,Global Supplier 660,Nigeria,Africa,NGN,Active,27
+SUP00661,Global Supplier 661,Singapore,Asia Pacific,SGD,Active,40
+SUP00662,Global Supplier 662,Canada,North America,CAD,Active,6
+SUP00663,Global Supplier 663,Mexico,North America,MXN,Active,25
+SUP00664,Global Supplier 664,USA,North America,USD,Inactive,22
+SUP00665,Global Supplier 665,UAE,Middle East,AED,Inactive,17
+SUP00666,Global Supplier 666,USA,North America,USD,Active,37
+SUP00667,Global Supplier 667,Mexico,North America,MXN,Inactive,35
+SUP00668,Global Supplier 668,Qatar,Middle East,QAR,Inactive,43
+SUP00669,Global Supplier 669,Kenya,Africa,KES,Active,2
+SUP00670,Global Supplier 670,Qatar,Middle East,QAR,Active,8
+SUP00671,Global Supplier 671,Mexico,North America,MXN,Active,39
+SUP00672,Global Supplier 672,Australia,Asia Pacific,AUD,Inactive,21
+SUP00673,Global Supplier 673,USA,North America,USD,Active,24
+SUP00674,Global Supplier 674,South Africa,Africa,ZAR,Inactive,11
+SUP00675,Global Supplier 675,New Zealand,Asia Pacific,NZD,Active,9
+SUP00676,Global Supplier 676,Singapore,Asia Pacific,SGD,Inactive,30
+SUP00677,Global Supplier 677,UK,Europe,GBP,Active,44
+SUP00678,Global Supplier 678,Argentina,South America,ARS,Inactive,7
+SUP00679,Global Supplier 679,Spain,Europe,EUR,Active,10
+SUP00680,Global Supplier 680,Saudi Arabia,Middle East,SAR,Active,3
+SUP00681,Global Supplier 681,Germany,Europe,EUR,Inactive,40
+SUP00682,Global Supplier 682,China,Asia Pacific,CNY,Inactive,44
+SUP00683,Global Supplier 683,Canada,North America,CAD,Active,17
+SUP00684,Global Supplier 684,South Africa,Africa,ZAR,Inactive,24
+SUP00685,Global Supplier 685,Argentina,South America,ARS,Inactive,17
+SUP00686,Global Supplier 686,China,Asia Pacific,CNY,Inactive,37
+SUP00687,Global Supplier 687,Singapore,Asia Pacific,SGD,Inactive,10
+SUP00688,Global Supplier 688,India,Asia Pacific,INR,Inactive,13
+SUP00689,Global Supplier 689,South Korea,Asia Pacific,KRW,Active,16
+SUP00690,Global Supplier 690,Australia,Asia Pacific,AUD,Inactive,16
+SUP00691,Global Supplier 691,Kenya,Africa,KES,Active,2
+SUP00692,Global Supplier 692,Qatar,Middle East,QAR,Active,7
+SUP00693,Global Supplier 693,Singapore,Asia Pacific,SGD,Inactive,24
+SUP00694,Global Supplier 694,Nigeria,Africa,NGN,Inactive,29
+SUP00695,Global Supplier 695,Saudi Arabia,Middle East,SAR,Inactive,38
+SUP00696,Global Supplier 696,Germany,Europe,EUR,Inactive,41
+SUP00697,Global Supplier 697,China,Asia Pacific,CNY,Inactive,36
+SUP00698,Global Supplier 698,India,Asia Pacific,INR,Inactive,7
+SUP00699,Global Supplier 699,Saudi Arabia,Middle East,SAR,Inactive,14
+SUP00700,Global Supplier 700,UAE,Middle East,AED,Active,3
+SUP00701,Global Supplier 701,Saudi Arabia,Middle East,SAR,Inactive,7
+SUP00702,Global Supplier 702,South Africa,Africa,ZAR,Inactive,21
+SUP00703,Global Supplier 703,UK,Europe,GBP,Active,8
+SUP00704,Global Supplier 704,France,Europe,EUR,Inactive,39
+SUP00705,Global Supplier 705,Qatar,Middle East,QAR,Inactive,5
+SUP00706,Global Supplier 706,Nigeria,Africa,NGN,Inactive,40
+SUP00707,Global Supplier 707,Argentina,South America,ARS,Inactive,38
+SUP00708,Global Supplier 708,France,Europe,EUR,Active,26
+SUP00709,Global Supplier 709,UK,Europe,GBP,Inactive,33
+SUP00710,Global Supplier 710,UAE,Middle East,AED,Inactive,13
+SUP00711,Global Supplier 711,New Zealand,Asia Pacific,NZD,Active,13
+SUP00712,Global Supplier 712,China,Asia Pacific,CNY,Active,42
+SUP00713,Global Supplier 713,Netherlands,Europe,EUR,Inactive,38
+SUP00714,Global Supplier 714,Argentina,South America,ARS,Inactive,22
+SUP00715,Global Supplier 715,Nigeria,Africa,NGN,Active,14
+SUP00716,Global Supplier 716,Italy,Europe,EUR,Active,3
+SUP00717,Global Supplier 717,USA,North America,USD,Inactive,17
+SUP00718,Global Supplier 718,Italy,Europe,EUR,Active,4
+SUP00719,Global Supplier 719,Mexico,North America,MXN,Active,36
+SUP00720,Global Supplier 720,Japan,Asia Pacific,JPY,Inactive,7
+SUP00721,Global Supplier 721,Kenya,Africa,KES,Active,6
+SUP00722,Global Supplier 722,Nigeria,Africa,NGN,Inactive,8
+SUP00723,Global Supplier 723,Switzerland,Europe,CHF,Inactive,4
+SUP00724,Global Supplier 724,Netherlands,Europe,EUR,Active,10
+SUP00725,Global Supplier 725,Spain,Europe,EUR,Inactive,14
+SUP00726,Global Supplier 726,Spain,Europe,EUR,Active,26
+SUP00727,Global Supplier 727,Japan,Asia Pacific,JPY,Inactive,11
+SUP00728,Global Supplier 728,UAE,Middle East,AED,Active,17
+SUP00729,Global Supplier 729,Italy,Europe,EUR,Active,32
+SUP00730,Global Supplier 730,Canada,North America,CAD,Active,29
+SUP00731,Global Supplier 731,China,Asia Pacific,CNY,Active,25
+SUP00732,Global Supplier 732,China,Asia Pacific,CNY,Inactive,35
+SUP00733,Global Supplier 733,South Korea,Asia Pacific,KRW,Active,36
+SUP00734,Global Supplier 734,Australia,Asia Pacific,AUD,Inactive,19
+SUP00735,Global Supplier 735,South Korea,Asia Pacific,KRW,Active,23
+SUP00736,Global Supplier 736,Canada,North America,CAD,Active,17
+SUP00737,Global Supplier 737,USA,North America,USD,Inactive,27
+SUP00738,Global Supplier 738,Brazil,South America,BRL,Inactive,40
+SUP00739,Global Supplier 739,Italy,Europe,EUR,Active,6
+SUP00740,Global Supplier 740,Australia,Asia Pacific,AUD,Inactive,4
+SUP00741,Global Supplier 741,Germany,Europe,EUR,Inactive,14
+SUP00742,Global Supplier 742,Japan,Asia Pacific,JPY,Active,10
+SUP00743,Global Supplier 743,Mexico,North America,MXN,Active,8
+SUP00744,Global Supplier 744,South Korea,Asia Pacific,KRW,Inactive,27
+SUP00745,Global Supplier 745,Germany,Europe,EUR,Active,31
+SUP00746,Global Supplier 746,Singapore,Asia Pacific,SGD,Active,18
+SUP00747,Global Supplier 747,Argentina,South America,ARS,Active,31
+SUP00748,Global Supplier 748,Nigeria,Africa,NGN,Active,29
+SUP00749,Global Supplier 749,Japan,Asia Pacific,JPY,Inactive,34
+SUP00750,Global Supplier 750,Kenya,Africa,KES,Inactive,2
+SUP00751,Global Supplier 751,New Zealand,Asia Pacific,NZD,Inactive,20
+SUP00752,Global Supplier 752,Mexico,North America,MXN,Inactive,21
+SUP00753,Global Supplier 753,Mexico,North America,MXN,Active,28
+SUP00754,Global Supplier 754,India,Asia Pacific,INR,Inactive,12
+SUP00755,Global Supplier 755,Kenya,Africa,KES,Inactive,32
+SUP00756,Global Supplier 756,Singapore,Asia Pacific,SGD,Active,40
+SUP00757,Global Supplier 757,UAE,Middle East,AED,Active,13
+SUP00758,Global Supplier 758,Australia,Asia Pacific,AUD,Inactive,10
+SUP00759,Global Supplier 759,India,Asia Pacific,INR,Inactive,4
+SUP00760,Global Supplier 760,Germany,Europe,EUR,Inactive,3
+SUP00761,Global Supplier 761,USA,North America,USD,Inactive,26
+SUP00762,Global Supplier 762,Argentina,South America,ARS,Active,15
+SUP00763,Global Supplier 763,South Africa,Africa,ZAR,Inactive,14
+SUP00764,Global Supplier 764,UK,Europe,GBP,Active,25
+SUP00765,Global Supplier 765,Japan,Asia Pacific,JPY,Inactive,36
+SUP00766,Global Supplier 766,Saudi Arabia,Middle East,SAR,Inactive,39
+SUP00767,Global Supplier 767,France,Europe,EUR,Active,12
+SUP00768,Global Supplier 768,Australia,Asia Pacific,AUD,Active,37
+SUP00769,Global Supplier 769,Mexico,North America,MXN,Inactive,33
+SUP00770,Global Supplier 770,Australia,Asia Pacific,AUD,Inactive,43
+SUP00771,Global Supplier 771,Canada,North America,CAD,Inactive,38
+SUP00772,Global Supplier 772,South Korea,Asia Pacific,KRW,Active,33
+SUP00773,Global Supplier 773,Italy,Europe,EUR,Inactive,29
+SUP00774,Global Supplier 774,UAE,Middle East,AED,Active,7
+SUP00775,Global Supplier 775,Kenya,Africa,KES,Inactive,13
+SUP00776,Global Supplier 776,Canada,North America,CAD,Inactive,29
+SUP00777,Global Supplier 777,USA,North America,USD,Active,22
+SUP00778,Global Supplier 778,Saudi Arabia,Middle East,SAR,Inactive,42
+SUP00779,Global Supplier 779,South Korea,Asia Pacific,KRW,Active,36
+SUP00780,Global Supplier 780,Saudi Arabia,Middle East,SAR,Inactive,15
+SUP00781,Global Supplier 781,India,Asia Pacific,INR,Inactive,17
+SUP00782,Global Supplier 782,Argentina,South America,ARS,Inactive,8
+SUP00783,Global Supplier 783,Germany,Europe,EUR,Inactive,13
+SUP00784,Global Supplier 784,Singapore,Asia Pacific,SGD,Active,12
+SUP00785,Global Supplier 785,Kenya,Africa,KES,Active,16
+SUP00786,Global Supplier 786,Netherlands,Europe,EUR,Inactive,23
+SUP00787,Global Supplier 787,Brazil,South America,BRL,Inactive,41
+SUP00788,Global Supplier 788,Japan,Asia Pacific,JPY,Active,6
+SUP00789,Global Supplier 789,Mexico,North America,MXN,Active,39
+SUP00790,Global Supplier 790,Japan,Asia Pacific,JPY,Inactive,12
+SUP00791,Global Supplier 791,Kenya,Africa,KES,Inactive,28
+SUP00792,Global Supplier 792,Japan,Asia Pacific,JPY,Inactive,2
+SUP00793,Global Supplier 793,Mexico,North America,MXN,Active,36
+SUP00794,Global Supplier 794,New Zealand,Asia Pacific,NZD,Inactive,20
+SUP00795,Global Supplier 795,China,Asia Pacific,CNY,Active,26
+SUP00796,Global Supplier 796,Italy,Europe,EUR,Inactive,12
+SUP00797,Global Supplier 797,Kenya,Africa,KES,Inactive,43
+SUP00798,Global Supplier 798,Italy,Europe,EUR,Active,39
+SUP00799,Global Supplier 799,Spain,Europe,EUR,Active,45
+SUP00800,Global Supplier 800,Saudi Arabia,Middle East,SAR,Inactive,32
+SUP00801,Global Supplier 801,Saudi Arabia,Middle East,SAR,Inactive,7
+SUP00802,Global Supplier 802,Brazil,South America,BRL,Active,8
+SUP00803,Global Supplier 803,Netherlands,Europe,EUR,Inactive,40
+SUP00804,Global Supplier 804,UK,Europe,GBP,Active,15
+SUP00805,Global Supplier 805,Kenya,Africa,KES,Active,9
+SUP00806,Global Supplier 806,Spain,Europe,EUR,Active,10
+SUP00807,Global Supplier 807,Japan,Asia Pacific,JPY,Active,22
+SUP00808,Global Supplier 808,Brazil,South America,BRL,Inactive,9
+SUP00809,Global Supplier 809,Australia,Asia Pacific,AUD,Inactive,37
+SUP00810,Global Supplier 810,Argentina,South America,ARS,Active,2
+SUP00811,Global Supplier 811,Brazil,South America,BRL,Active,21
+SUP00812,Global Supplier 812,Australia,Asia Pacific,AUD,Inactive,15
+SUP00813,Global Supplier 813,Saudi Arabia,Middle East,SAR,Inactive,21
+SUP00814,Global Supplier 814,USA,North America,USD,Active,15
+SUP00815,Global Supplier 815,Netherlands,Europe,EUR,Active,35
+SUP00816,Global Supplier 816,Kenya,Africa,KES,Active,28
+SUP00817,Global Supplier 817,Singapore,Asia Pacific,SGD,Inactive,17
+SUP00818,Global Supplier 818,Qatar,Middle East,QAR,Active,39
+SUP00819,Global Supplier 819,Qatar,Middle East,QAR,Active,28
+SUP00820,Global Supplier 820,Australia,Asia Pacific,AUD,Inactive,7
+SUP00821,Global Supplier 821,China,Asia Pacific,CNY,Active,10
+SUP00822,Global Supplier 822,Italy,Europe,EUR,Inactive,41
+SUP00823,Global Supplier 823,Mexico,North America,MXN,Active,15
+SUP00824,Global Supplier 824,Germany,Europe,EUR,Active,6
+SUP00825,Global Supplier 825,Argentina,South America,ARS,Active,7
+SUP00826,Global Supplier 826,Netherlands,Europe,EUR,Inactive,15
+SUP00827,Global Supplier 827,Saudi Arabia,Middle East,SAR,Inactive,8
+SUP00828,Global Supplier 828,UK,Europe,GBP,Active,23
+SUP00829,Global Supplier 829,UAE,Middle East,AED,Inactive,13
+SUP00830,Global Supplier 830,Spain,Europe,EUR,Active,15
+SUP00831,Global Supplier 831,Brazil,South America,BRL,Inactive,12
+SUP00832,Global Supplier 832,India,Asia Pacific,INR,Inactive,21
+SUP00833,Global Supplier 833,Germany,Europe,EUR,Inactive,21
+SUP00834,Global Supplier 834,Japan,Asia Pacific,JPY,Inactive,32
+SUP00835,Global Supplier 835,Switzerland,Europe,CHF,Inactive,44
+SUP00836,Global Supplier 836,South Korea,Asia Pacific,KRW,Inactive,17
+SUP00837,Global Supplier 837,South Africa,Africa,ZAR,Active,5
+SUP00838,Global Supplier 838,UK,Europe,GBP,Inactive,17
+SUP00839,Global Supplier 839,Netherlands,Europe,EUR,Inactive,35
+SUP00840,Global Supplier 840,Australia,Asia Pacific,AUD,Active,37
+SUP00841,Global Supplier 841,China,Asia Pacific,CNY,Inactive,17
+SUP00842,Global Supplier 842,Germany,Europe,EUR,Active,16
+SUP00843,Global Supplier 843,Brazil,South America,BRL,Inactive,16
+SUP00844,Global Supplier 844,China,Asia Pacific,CNY,Inactive,9
+SUP00845,Global Supplier 845,Australia,Asia Pacific,AUD,Inactive,30
+SUP00846,Global Supplier 846,Italy,Europe,EUR,Inactive,29
+SUP00847,Global Supplier 847,Canada,North America,CAD,Active,3
+SUP00848,Global Supplier 848,Argentina,South America,ARS,Active,4
+SUP00849,Global Supplier 849,Kenya,Africa,KES,Inactive,25
+SUP00850,Global Supplier 850,Spain,Europe,EUR,Active,21
+SUP00851,Global Supplier 851,Spain,Europe,EUR,Active,22
+SUP00852,Global Supplier 852,Singapore,Asia Pacific,SGD,Active,9
+SUP00853,Global Supplier 853,Argentina,South America,ARS,Inactive,18
+SUP00854,Global Supplier 854,South Africa,Africa,ZAR,Active,28
+SUP00855,Global Supplier 855,Netherlands,Europe,EUR,Inactive,9
+SUP00856,Global Supplier 856,Canada,North America,CAD,Active,3
+SUP00857,Global Supplier 857,Canada,North America,CAD,Active,44
+SUP00858,Global Supplier 858,South Africa,Africa,ZAR,Inactive,15
+SUP00859,Global Supplier 859,Saudi Arabia,Middle East,SAR,Active,38
+SUP00860,Global Supplier 860,Switzerland,Europe,CHF,Active,33
+SUP00861,Global Supplier 861,UAE,Middle East,AED,Inactive,24
+SUP00862,Global Supplier 862,Nigeria,Africa,NGN,Active,41
+SUP00863,Global Supplier 863,Italy,Europe,EUR,Inactive,2
+SUP00864,Global Supplier 864,Netherlands,Europe,EUR,Active,45
+SUP00865,Global Supplier 865,Germany,Europe,EUR,Inactive,23
+SUP00866,Global Supplier 866,Brazil,South America,BRL,Active,25
+SUP00867,Global Supplier 867,Italy,Europe,EUR,Active,17
+SUP00868,Global Supplier 868,Kenya,Africa,KES,Inactive,21
+SUP00869,Global Supplier 869,Nigeria,Africa,NGN,Active,28
+SUP00870,Global Supplier 870,UK,Europe,GBP,Inactive,26
+SUP00871,Global Supplier 871,South Africa,Africa,ZAR,Inactive,17
+SUP00872,Global Supplier 872,UK,Europe,GBP,Inactive,31
+SUP00873,Global Supplier 873,Kenya,Africa,KES,Active,26
+SUP00874,Global Supplier 874,Kenya,Africa,KES,Active,6
+SUP00875,Global Supplier 875,Netherlands,Europe,EUR,Active,27
+SUP00876,Global Supplier 876,Brazil,South America,BRL,Active,36
+SUP00877,Global Supplier 877,France,Europe,EUR,Inactive,27
+SUP00878,Global Supplier 878,UAE,Middle East,AED,Active,18
+SUP00879,Global Supplier 879,Italy,Europe,EUR,Inactive,41
+SUP00880,Global Supplier 880,UK,Europe,GBP,Active,9
+SUP00881,Global Supplier 881,Australia,Asia Pacific,AUD,Inactive,31
+SUP00882,Global Supplier 882,UAE,Middle East,AED,Inactive,29
+SUP00883,Global Supplier 883,USA,North America,USD,Active,10
+SUP00884,Global Supplier 884,Germany,Europe,EUR,Inactive,3
+SUP00885,Global Supplier 885,Mexico,North America,MXN,Inactive,26
+SUP00886,Global Supplier 886,Italy,Europe,EUR,Active,24
+SUP00887,Global Supplier 887,Nigeria,Africa,NGN,Active,4
+SUP00888,Global Supplier 888,Saudi Arabia,Middle East,SAR,Inactive,4
+SUP00889,Global Supplier 889,China,Asia Pacific,CNY,Active,2
+SUP00890,Global Supplier 890,Saudi Arabia,Middle East,SAR,Active,26
+SUP00891,Global Supplier 891,UAE,Middle East,AED,Inactive,9
+SUP00892,Global Supplier 892,Nigeria,Africa,NGN,Active,42
+SUP00893,Global Supplier 893,Mexico,North America,MXN,Active,41
+SUP00894,Global Supplier 894,Kenya,Africa,KES,Active,12
+SUP00895,Global Supplier 895,USA,North America,USD,Inactive,40
+SUP00896,Global Supplier 896,UK,Europe,GBP,Active,16
+SUP00897,Global Supplier 897,Netherlands,Europe,EUR,Inactive,26
+SUP00898,Global Supplier 898,Saudi Arabia,Middle East,SAR,Inactive,33
+SUP00899,Global Supplier 899,New Zealand,Asia Pacific,NZD,Inactive,37
+SUP00900,Global Supplier 900,Spain,Europe,EUR,Inactive,44
+SUP00901,Global Supplier 901,Brazil,South America,BRL,Inactive,27
+SUP00902,Global Supplier 902,UK,Europe,GBP,Inactive,31
+SUP00903,Global Supplier 903,Mexico,North America,MXN,Inactive,26
+SUP00904,Global Supplier 904,Australia,Asia Pacific,AUD,Active,36
+SUP00905,Global Supplier 905,Argentina,South America,ARS,Active,10
+SUP00906,Global Supplier 906,South Africa,Africa,ZAR,Active,8
+SUP00907,Global Supplier 907,UAE,Middle East,AED,Inactive,38
+SUP00908,Global Supplier 908,France,Europe,EUR,Active,44
+SUP00909,Global Supplier 909,USA,North America,USD,Active,12
+SUP00910,Global Supplier 910,Japan,Asia Pacific,JPY,Active,5
+SUP00911,Global Supplier 911,South Africa,Africa,ZAR,Inactive,43
+SUP00912,Global Supplier 912,Singapore,Asia Pacific,SGD,Active,19
+SUP00913,Global Supplier 913,Qatar,Middle East,QAR,Active,10
+SUP00914,Global Supplier 914,China,Asia Pacific,CNY,Active,4
+SUP00915,Global Supplier 915,Japan,Asia Pacific,JPY,Active,10
+SUP00916,Global Supplier 916,USA,North America,USD,Active,19
+SUP00917,Global Supplier 917,India,Asia Pacific,INR,Inactive,23
+SUP00918,Global Supplier 918,South Africa,Africa,ZAR,Inactive,38
+SUP00919,Global Supplier 919,Spain,Europe,EUR,Inactive,25
+SUP00920,Global Supplier 920,Germany,Europe,EUR,Inactive,32
+SUP00921,Global Supplier 921,Mexico,North America,MXN,Inactive,29
+SUP00922,Global Supplier 922,Australia,Asia Pacific,AUD,Active,15
+SUP00923,Global Supplier 923,UK,Europe,GBP,Active,19
+SUP00924,Global Supplier 924,UAE,Middle East,AED,Inactive,2
+SUP00925,Global Supplier 925,Argentina,South America,ARS,Inactive,16
+SUP00926,Global Supplier 926,Saudi Arabia,Middle East,SAR,Inactive,22
+SUP00927,Global Supplier 927,Canada,North America,CAD,Active,43
+SUP00928,Global Supplier 928,India,Asia Pacific,INR,Inactive,15
+SUP00929,Global Supplier 929,USA,North America,USD,Inactive,16
+SUP00930,Global Supplier 930,UAE,Middle East,AED,Inactive,13
+SUP00931,Global Supplier 931,Kenya,Africa,KES,Active,3
+SUP00932,Global Supplier 932,Canada,North America,CAD,Inactive,41
+SUP00933,Global Supplier 933,Switzerland,Europe,CHF,Inactive,36
+SUP00934,Global Supplier 934,Italy,Europe,EUR,Inactive,37
+SUP00935,Global Supplier 935,New Zealand,Asia Pacific,NZD,Active,20
+SUP00936,Global Supplier 936,China,Asia Pacific,CNY,Active,14
+SUP00937,Global Supplier 937,Netherlands,Europe,EUR,Active,20
+SUP00938,Global Supplier 938,USA,North America,USD,Active,22
+SUP00939,Global Supplier 939,Netherlands,Europe,EUR,Inactive,10
+SUP00940,Global Supplier 940,Qatar,Middle East,QAR,Inactive,37
+SUP00941,Global Supplier 941,Singapore,Asia Pacific,SGD,Active,13
+SUP00942,Global Supplier 942,Brazil,South America,BRL,Inactive,9
+SUP00943,Global Supplier 943,France,Europe,EUR,Inactive,31
+SUP00944,Global Supplier 944,Kenya,Africa,KES,Inactive,22
+SUP00945,Global Supplier 945,USA,North America,USD,Inactive,30
+SUP00946,Global Supplier 946,Australia,Asia Pacific,AUD,Inactive,15
+SUP00947,Global Supplier 947,Canada,North America,CAD,Inactive,35
+SUP00948,Global Supplier 948,Qatar,Middle East,QAR,Inactive,25
+SUP00949,Global Supplier 949,Australia,Asia Pacific,AUD,Inactive,8
+SUP00950,Global Supplier 950,Singapore,Asia Pacific,SGD,Inactive,5
+SUP00951,Global Supplier 951,New Zealand,Asia Pacific,NZD,Active,20
+SUP00952,Global Supplier 952,Canada,North America,CAD,Active,27
+SUP00953,Global Supplier 953,Qatar,Middle East,QAR,Active,17
+SUP00954,Global Supplier 954,China,Asia Pacific,CNY,Inactive,4
+SUP00955,Global Supplier 955,Singapore,Asia Pacific,SGD,Active,5
+SUP00956,Global Supplier 956,Japan,Asia Pacific,JPY,Inactive,36
+SUP00957,Global Supplier 957,Spain,Europe,EUR,Active,31
+SUP00958,Global Supplier 958,Switzerland,Europe,CHF,Active,3
+SUP00959,Global Supplier 959,Netherlands,Europe,EUR,Active,13
+SUP00960,Global Supplier 960,Netherlands,Europe,EUR,Inactive,8
+SUP00961,Global Supplier 961,South Korea,Asia Pacific,KRW,Active,9
+SUP00962,Global Supplier 962,Germany,Europe,EUR,Inactive,34
+SUP00963,Global Supplier 963,UK,Europe,GBP,Active,36
+SUP00964,Global Supplier 964,France,Europe,EUR,Active,27
+SUP00965,Global Supplier 965,Netherlands,Europe,EUR,Active,14
+SUP00966,Global Supplier 966,Kenya,Africa,KES,Active,5
+SUP00967,Global Supplier 967,Switzerland,Europe,CHF,Active,33
+SUP00968,Global Supplier 968,Mexico,North America,MXN,Inactive,27
+SUP00969,Global Supplier 969,Kenya,Africa,KES,Inactive,3
+SUP00970,Global Supplier 970,Qatar,Middle East,QAR,Active,7
+SUP00971,Global Supplier 971,Argentina,South America,ARS,Inactive,2
+SUP00972,Global Supplier 972,UK,Europe,GBP,Inactive,19
+SUP00973,Global Supplier 973,Switzerland,Europe,CHF,Inactive,29
+SUP00974,Global Supplier 974,China,Asia Pacific,CNY,Active,3
+SUP00975,Global Supplier 975,China,Asia Pacific,CNY,Inactive,45
+SUP00976,Global Supplier 976,Brazil,South America,BRL,Inactive,9
+SUP00977,Global Supplier 977,Singapore,Asia Pacific,SGD,Inactive,13
+SUP00978,Global Supplier 978,Japan,Asia Pacific,JPY,Active,42
+SUP00979,Global Supplier 979,USA,North America,USD,Inactive,25
+SUP00980,Global Supplier 980,Australia,Asia Pacific,AUD,Inactive,12
+SUP00981,Global Supplier 981,New Zealand,Asia Pacific,NZD,Inactive,13
+SUP00982,Global Supplier 982,Mexico,North America,MXN,Inactive,8
+SUP00983,Global Supplier 983,Germany,Europe,EUR,Inactive,44
+SUP00984,Global Supplier 984,Germany,Europe,EUR,Active,39
+SUP00985,Global Supplier 985,Kenya,Africa,KES,Active,15
+SUP00986,Global Supplier 986,Argentina,South America,ARS,Inactive,9
+SUP00987,Global Supplier 987,South Korea,Asia Pacific,KRW,Active,31
+SUP00988,Global Supplier 988,South Korea,Asia Pacific,KRW,Active,15
+SUP00989,Global Supplier 989,Netherlands,Europe,EUR,Active,16
+SUP00990,Global Supplier 990,South Korea,Asia Pacific,KRW,Inactive,10
+SUP00991,Global Supplier 991,Qatar,Middle East,QAR,Active,15
+SUP00992,Global Supplier 992,South Africa,Africa,ZAR,Active,9
+SUP00993,Global Supplier 993,New Zealand,Asia Pacific,NZD,Inactive,20
+SUP00994,Global Supplier 994,UAE,Middle East,AED,Inactive,17
+SUP00995,Global Supplier 995,Brazil,South America,BRL,Inactive,30
+SUP00996,Global Supplier 996,Canada,North America,CAD,Active,15
+SUP00997,Global Supplier 997,China,Asia Pacific,CNY,Active,6
+SUP00998,Global Supplier 998,Italy,Europe,EUR,Inactive,5
+SUP00999,Global Supplier 999,South Africa,Africa,ZAR,Inactive,27
+SUP01000,Global Supplier 1000,Japan,Asia Pacific,JPY,Inactive,2
+SUP01001,Global Supplier 1001,Qatar,Middle East,QAR,Inactive,23
+SUP01002,Global Supplier 1002,France,Europe,EUR,Inactive,14
+SUP01003,Global Supplier 1003,USA,North America,USD,Active,6
+SUP01004,Global Supplier 1004,Japan,Asia Pacific,JPY,Inactive,45
+SUP01005,Global Supplier 1005,New Zealand,Asia Pacific,NZD,Active,37
+SUP01006,Global Supplier 1006,Japan,Asia Pacific,JPY,Active,33
+SUP01007,Global Supplier 1007,Qatar,Middle East,QAR,Inactive,11
+SUP01008,Global Supplier 1008,Canada,North America,CAD,Active,9
+SUP01009,Global Supplier 1009,Kenya,Africa,KES,Inactive,9
+SUP01010,Global Supplier 1010,Kenya,Africa,KES,Active,27
+SUP01011,Global Supplier 1011,Italy,Europe,EUR,Inactive,11
+SUP01012,Global Supplier 1012,Argentina,South America,ARS,Inactive,6
+SUP01013,Global Supplier 1013,UK,Europe,GBP,Inactive,10
+SUP01014,Global Supplier 1014,Australia,Asia Pacific,AUD,Inactive,26
+SUP01015,Global Supplier 1015,Switzerland,Europe,CHF,Active,5
+SUP01016,Global Supplier 1016,Canada,North America,CAD,Active,17
+SUP01017,Global Supplier 1017,China,Asia Pacific,CNY,Inactive,35
+SUP01018,Global Supplier 1018,Brazil,South America,BRL,Inactive,42
+SUP01019,Global Supplier 1019,France,Europe,EUR,Active,32
+SUP01020,Global Supplier 1020,Canada,North America,CAD,Active,18
+SUP01021,Global Supplier 1021,New Zealand,Asia Pacific,NZD,Inactive,34
+SUP01022,Global Supplier 1022,Saudi Arabia,Middle East,SAR,Active,44
+SUP01023,Global Supplier 1023,France,Europe,EUR,Active,21
+SUP01024,Global Supplier 1024,Singapore,Asia Pacific,SGD,Active,22
+SUP01025,Global Supplier 1025,Germany,Europe,EUR,Inactive,3
+SUP01026,Global Supplier 1026,China,Asia Pacific,CNY,Active,40
+SUP01027,Global Supplier 1027,Germany,Europe,EUR,Inactive,3
+SUP01028,Global Supplier 1028,USA,North America,USD,Active,41
+SUP01029,Global Supplier 1029,Canada,North America,CAD,Inactive,23
+SUP01030,Global Supplier 1030,South Africa,Africa,ZAR,Inactive,40
+SUP01031,Global Supplier 1031,South Korea,Asia Pacific,KRW,Active,43
+SUP01032,Global Supplier 1032,China,Asia Pacific,CNY,Active,19
+SUP01033,Global Supplier 1033,UAE,Middle East,AED,Inactive,33
+SUP01034,Global Supplier 1034,Germany,Europe,EUR,Active,17
+SUP01035,Global Supplier 1035,Netherlands,Europe,EUR,Inactive,34
+SUP01036,Global Supplier 1036,Brazil,South America,BRL,Active,40
+SUP01037,Global Supplier 1037,Kenya,Africa,KES,Active,44
+SUP01038,Global Supplier 1038,France,Europe,EUR,Inactive,24
+SUP01039,Global Supplier 1039,Japan,Asia Pacific,JPY,Active,28
+SUP01040,Global Supplier 1040,South Africa,Africa,ZAR,Inactive,26
+SUP01041,Global Supplier 1041,China,Asia Pacific,CNY,Active,11
+SUP01042,Global Supplier 1042,Saudi Arabia,Middle East,SAR,Active,43
+SUP01043,Global Supplier 1043,Spain,Europe,EUR,Active,11
+SUP01044,Global Supplier 1044,Italy,Europe,EUR,Active,36
+SUP01045,Global Supplier 1045,South Africa,Africa,ZAR,Inactive,44
+SUP01046,Global Supplier 1046,Netherlands,Europe,EUR,Active,26
+SUP01047,Global Supplier 1047,South Korea,Asia Pacific,KRW,Inactive,38
+SUP01048,Global Supplier 1048,India,Asia Pacific,INR,Active,12
+SUP01049,Global Supplier 1049,South Africa,Africa,ZAR,Inactive,14
+SUP01050,Global Supplier 1050,China,Asia Pacific,CNY,Active,32
+SUP01051,Global Supplier 1051,Australia,Asia Pacific,AUD,Active,11
+SUP01052,Global Supplier 1052,Germany,Europe,EUR,Inactive,20
+SUP01053,Global Supplier 1053,Australia,Asia Pacific,AUD,Active,32
+SUP01054,Global Supplier 1054,Mexico,North America,MXN,Inactive,8
+SUP01055,Global Supplier 1055,France,Europe,EUR,Inactive,10
+SUP01056,Global Supplier 1056,Netherlands,Europe,EUR,Active,30
+SUP01057,Global Supplier 1057,Canada,North America,CAD,Inactive,44
+SUP01058,Global Supplier 1058,South Africa,Africa,ZAR,Inactive,25
+SUP01059,Global Supplier 1059,New Zealand,Asia Pacific,NZD,Inactive,4
+SUP01060,Global Supplier 1060,South Africa,Africa,ZAR,Active,44
+SUP01061,Global Supplier 1061,South Africa,Africa,ZAR,Active,28
+SUP01062,Global Supplier 1062,USA,North America,USD,Active,34
+SUP01063,Global Supplier 1063,South Korea,Asia Pacific,KRW,Active,17
+SUP01064,Global Supplier 1064,South Korea,Asia Pacific,KRW,Active,42
+SUP01065,Global Supplier 1065,India,Asia Pacific,INR,Active,25
+SUP01066,Global Supplier 1066,China,Asia Pacific,CNY,Active,31
+SUP01067,Global Supplier 1067,Mexico,North America,MXN,Active,7
+SUP01068,Global Supplier 1068,Qatar,Middle East,QAR,Inactive,15
+SUP01069,Global Supplier 1069,Nigeria,Africa,NGN,Active,6
+SUP01070,Global Supplier 1070,Qatar,Middle East,QAR,Inactive,43
+SUP01071,Global Supplier 1071,Canada,North America,CAD,Active,34
+SUP01072,Global Supplier 1072,South Africa,Africa,ZAR,Active,41
+SUP01073,Global Supplier 1073,Germany,Europe,EUR,Active,17
+SUP01074,Global Supplier 1074,New Zealand,Asia Pacific,NZD,Active,25
+SUP01075,Global Supplier 1075,Kenya,Africa,KES,Active,5
+SUP01076,Global Supplier 1076,Spain,Europe,EUR,Inactive,21
+SUP01077,Global Supplier 1077,USA,North America,USD,Active,17
+SUP01078,Global Supplier 1078,France,Europe,EUR,Active,2
+SUP01079,Global Supplier 1079,Germany,Europe,EUR,Active,5
+SUP01080,Global Supplier 1080,UAE,Middle East,AED,Active,24
+SUP01081,Global Supplier 1081,UK,Europe,GBP,Active,31
+SUP01082,Global Supplier 1082,China,Asia Pacific,CNY,Inactive,14
+SUP01083,Global Supplier 1083,Kenya,Africa,KES,Inactive,8
+SUP01084,Global Supplier 1084,France,Europe,EUR,Active,12
+SUP01085,Global Supplier 1085,Qatar,Middle East,QAR,Inactive,7
+SUP01086,Global Supplier 1086,South Africa,Africa,ZAR,Inactive,30
+SUP01087,Global Supplier 1087,USA,North America,USD,Active,12
+SUP01088,Global Supplier 1088,Switzerland,Europe,CHF,Inactive,28
+SUP01089,Global Supplier 1089,Saudi Arabia,Middle East,SAR,Active,2
+SUP01090,Global Supplier 1090,Qatar,Middle East,QAR,Inactive,37
+SUP01091,Global Supplier 1091,Argentina,South America,ARS,Active,21
+SUP01092,Global Supplier 1092,China,Asia Pacific,CNY,Active,24
+SUP01093,Global Supplier 1093,Canada,North America,CAD,Active,3
+SUP01094,Global Supplier 1094,Spain,Europe,EUR,Inactive,41
+SUP01095,Global Supplier 1095,Canada,North America,CAD,Active,36
+SUP01096,Global Supplier 1096,Brazil,South America,BRL,Active,11
+SUP01097,Global Supplier 1097,Spain,Europe,EUR,Inactive,22
+SUP01098,Global Supplier 1098,Brazil,South America,BRL,Active,22
+SUP01099,Global Supplier 1099,China,Asia Pacific,CNY,Active,16
+SUP01100,Global Supplier 1100,China,Asia Pacific,CNY,Inactive,26
+SUP01101,Global Supplier 1101,Australia,Asia Pacific,AUD,Active,9
+SUP01102,Global Supplier 1102,Japan,Asia Pacific,JPY,Inactive,24
+SUP01103,Global Supplier 1103,Kenya,Africa,KES,Inactive,36
+SUP01104,Global Supplier 1104,Nigeria,Africa,NGN,Active,10
+SUP01105,Global Supplier 1105,Mexico,North America,MXN,Active,19
+SUP01106,Global Supplier 1106,UAE,Middle East,AED,Active,45
+SUP01107,Global Supplier 1107,China,Asia Pacific,CNY,Active,24
+SUP01108,Global Supplier 1108,France,Europe,EUR,Inactive,27
+SUP01109,Global Supplier 1109,Singapore,Asia Pacific,SGD,Inactive,39
+SUP01110,Global Supplier 1110,Spain,Europe,EUR,Active,2
+SUP01111,Global Supplier 1111,Saudi Arabia,Middle East,SAR,Active,44
+SUP01112,Global Supplier 1112,South Korea,Asia Pacific,KRW,Active,14
+SUP01113,Global Supplier 1113,Australia,Asia Pacific,AUD,Active,8
+SUP01114,Global Supplier 1114,Japan,Asia Pacific,JPY,Inactive,40
+SUP01115,Global Supplier 1115,Qatar,Middle East,QAR,Inactive,5
+SUP01116,Global Supplier 1116,UK,Europe,GBP,Inactive,27
+SUP01117,Global Supplier 1117,Kenya,Africa,KES,Active,34
+SUP01118,Global Supplier 1118,South Africa,Africa,ZAR,Inactive,27
+SUP01119,Global Supplier 1119,USA,North America,USD,Active,3
+SUP01120,Global Supplier 1120,France,Europe,EUR,Active,2
+SUP01121,Global Supplier 1121,France,Europe,EUR,Active,2
+SUP01122,Global Supplier 1122,UK,Europe,GBP,Active,33
+SUP01123,Global Supplier 1123,Singapore,Asia Pacific,SGD,Active,43
+SUP01124,Global Supplier 1124,India,Asia Pacific,INR,Inactive,33
+SUP01125,Global Supplier 1125,Brazil,South America,BRL,Inactive,2
+SUP01126,Global Supplier 1126,Mexico,North America,MXN,Inactive,11
+SUP01127,Global Supplier 1127,South Korea,Asia Pacific,KRW,Inactive,24
+SUP01128,Global Supplier 1128,China,Asia Pacific,CNY,Active,38
+SUP01129,Global Supplier 1129,Argentina,South America,ARS,Inactive,36
+SUP01130,Global Supplier 1130,Nigeria,Africa,NGN,Active,26
+SUP01131,Global Supplier 1131,Nigeria,Africa,NGN,Inactive,25
+SUP01132,Global Supplier 1132,USA,North America,USD,Active,2
+SUP01133,Global Supplier 1133,Italy,Europe,EUR,Inactive,22
+SUP01134,Global Supplier 1134,Japan,Asia Pacific,JPY,Inactive,4
+SUP01135,Global Supplier 1135,Germany,Europe,EUR,Active,31
+SUP01136,Global Supplier 1136,Brazil,South America,BRL,Inactive,40
+SUP01137,Global Supplier 1137,Netherlands,Europe,EUR,Inactive,28
+SUP01138,Global Supplier 1138,South Korea,Asia Pacific,KRW,Inactive,29
+SUP01139,Global Supplier 1139,Singapore,Asia Pacific,SGD,Inactive,30
+SUP01140,Global Supplier 1140,France,Europe,EUR,Active,42
+SUP01141,Global Supplier 1141,Canada,North America,CAD,Inactive,11
+SUP01142,Global Supplier 1142,Argentina,South America,ARS,Active,17
+SUP01143,Global Supplier 1143,South Korea,Asia Pacific,KRW,Inactive,6
+SUP01144,Global Supplier 1144,Australia,Asia Pacific,AUD,Inactive,28
+SUP01145,Global Supplier 1145,France,Europe,EUR,Inactive,25
+SUP01146,Global Supplier 1146,France,Europe,EUR,Active,23
+SUP01147,Global Supplier 1147,UAE,Middle East,AED,Inactive,5
+SUP01148,Global Supplier 1148,Australia,Asia Pacific,AUD,Inactive,2
+SUP01149,Global Supplier 1149,Canada,North America,CAD,Active,25
+SUP01150,Global Supplier 1150,China,Asia Pacific,CNY,Active,19
+SUP01151,Global Supplier 1151,Switzerland,Europe,CHF,Inactive,25
+SUP01152,Global Supplier 1152,France,Europe,EUR,Active,4
+SUP01153,Global Supplier 1153,China,Asia Pacific,CNY,Active,8
+SUP01154,Global Supplier 1154,UAE,Middle East,AED,Active,31
+SUP01155,Global Supplier 1155,Singapore,Asia Pacific,SGD,Inactive,27
+SUP01156,Global Supplier 1156,Canada,North America,CAD,Active,9
+SUP01157,Global Supplier 1157,Switzerland,Europe,CHF,Active,32
+SUP01158,Global Supplier 1158,Mexico,North America,MXN,Active,2
+SUP01159,Global Supplier 1159,South Africa,Africa,ZAR,Active,19
+SUP01160,Global Supplier 1160,UK,Europe,GBP,Active,23
+SUP01161,Global Supplier 1161,Kenya,Africa,KES,Inactive,44
+SUP01162,Global Supplier 1162,Japan,Asia Pacific,JPY,Active,7
+SUP01163,Global Supplier 1163,India,Asia Pacific,INR,Inactive,8
+SUP01164,Global Supplier 1164,Kenya,Africa,KES,Active,24
+SUP01165,Global Supplier 1165,Netherlands,Europe,EUR,Active,39
+SUP01166,Global Supplier 1166,Mexico,North America,MXN,Active,29
+SUP01167,Global Supplier 1167,Switzerland,Europe,CHF,Active,5
+SUP01168,Global Supplier 1168,Brazil,South America,BRL,Active,2
+SUP01169,Global Supplier 1169,UK,Europe,GBP,Inactive,6
+SUP01170,Global Supplier 1170,Brazil,South America,BRL,Inactive,44
+SUP01171,Global Supplier 1171,Spain,Europe,EUR,Active,17
+SUP01172,Global Supplier 1172,Mexico,North America,MXN,Active,4
+SUP01173,Global Supplier 1173,Netherlands,Europe,EUR,Inactive,33
+SUP01174,Global Supplier 1174,South Korea,Asia Pacific,KRW,Inactive,12
+SUP01175,Global Supplier 1175,Switzerland,Europe,CHF,Active,40
+SUP01176,Global Supplier 1176,Canada,North America,CAD,Inactive,27
+SUP01177,Global Supplier 1177,Germany,Europe,EUR,Inactive,30
+SUP01178,Global Supplier 1178,South Africa,Africa,ZAR,Inactive,3
+SUP01179,Global Supplier 1179,Nigeria,Africa,NGN,Active,11
+SUP01180,Global Supplier 1180,UK,Europe,GBP,Active,8
+SUP01181,Global Supplier 1181,Spain,Europe,EUR,Active,2
+SUP01182,Global Supplier 1182,UK,Europe,GBP,Inactive,2
+SUP01183,Global Supplier 1183,Japan,Asia Pacific,JPY,Inactive,16
+SUP01184,Global Supplier 1184,Mexico,North America,MXN,Inactive,42
+SUP01185,Global Supplier 1185,Qatar,Middle East,QAR,Inactive,32
+SUP01186,Global Supplier 1186,Australia,Asia Pacific,AUD,Active,11
+SUP01187,Global Supplier 1187,UAE,Middle East,AED,Active,11
+SUP01188,Global Supplier 1188,Brazil,South America,BRL,Inactive,30
+SUP01189,Global Supplier 1189,Saudi Arabia,Middle East,SAR,Inactive,18
+SUP01190,Global Supplier 1190,Qatar,Middle East,QAR,Active,29
+SUP01191,Global Supplier 1191,Saudi Arabia,Middle East,SAR,Inactive,38
+SUP01192,Global Supplier 1192,South Africa,Africa,ZAR,Inactive,22
+SUP01193,Global Supplier 1193,Brazil,South America,BRL,Inactive,28
+SUP01194,Global Supplier 1194,Nigeria,Africa,NGN,Active,30
+SUP01195,Global Supplier 1195,Spain,Europe,EUR,Inactive,27
+SUP01196,Global Supplier 1196,South Africa,Africa,ZAR,Inactive,34
+SUP01197,Global Supplier 1197,Germany,Europe,EUR,Active,23
+SUP01198,Global Supplier 1198,Australia,Asia Pacific,AUD,Active,37
+SUP01199,Global Supplier 1199,South Africa,Africa,ZAR,Active,42
+SUP01200,Global Supplier 1200,South Africa,Africa,ZAR,Active,13
+SUP01201,Global Supplier 1201,Nigeria,Africa,NGN,Active,26
+SUP01202,Global Supplier 1202,Italy,Europe,EUR,Inactive,38
+SUP01203,Global Supplier 1203,New Zealand,Asia Pacific,NZD,Inactive,38
+SUP01204,Global Supplier 1204,Argentina,South America,ARS,Active,35
+SUP01205,Global Supplier 1205,Mexico,North America,MXN,Inactive,14
+SUP01206,Global Supplier 1206,Brazil,South America,BRL,Active,19
+SUP01207,Global Supplier 1207,Switzerland,Europe,CHF,Inactive,21
+SUP01208,Global Supplier 1208,Qatar,Middle East,QAR,Active,22
+SUP01209,Global Supplier 1209,Saudi Arabia,Middle East,SAR,Active,25
+SUP01210,Global Supplier 1210,New Zealand,Asia Pacific,NZD,Inactive,12
+SUP01211,Global Supplier 1211,UAE,Middle East,AED,Active,43
+SUP01212,Global Supplier 1212,South Korea,Asia Pacific,KRW,Inactive,22
+SUP01213,Global Supplier 1213,Spain,Europe,EUR,Active,22
+SUP01214,Global Supplier 1214,Italy,Europe,EUR,Inactive,13
+SUP01215,Global Supplier 1215,Kenya,Africa,KES,Active,30
+SUP01216,Global Supplier 1216,Brazil,South America,BRL,Active,39
+SUP01217,Global Supplier 1217,Mexico,North America,MXN,Inactive,44
+SUP01218,Global Supplier 1218,Canada,North America,CAD,Active,44
+SUP01219,Global Supplier 1219,UAE,Middle East,AED,Active,33
+SUP01220,Global Supplier 1220,New Zealand,Asia Pacific,NZD,Active,2
+SUP01221,Global Supplier 1221,Saudi Arabia,Middle East,SAR,Active,35
+SUP01222,Global Supplier 1222,UAE,Middle East,AED,Active,23
+SUP01223,Global Supplier 1223,South Africa,Africa,ZAR,Inactive,15
+SUP01224,Global Supplier 1224,Australia,Asia Pacific,AUD,Inactive,23
+SUP01225,Global Supplier 1225,Spain,Europe,EUR,Inactive,44
+SUP01226,Global Supplier 1226,Qatar,Middle East,QAR,Inactive,41
+SUP01227,Global Supplier 1227,Netherlands,Europe,EUR,Inactive,11
+SUP01228,Global Supplier 1228,Germany,Europe,EUR,Inactive,43
+SUP01229,Global Supplier 1229,France,Europe,EUR,Inactive,4
+SUP01230,Global Supplier 1230,Japan,Asia Pacific,JPY,Active,45
+SUP01231,Global Supplier 1231,Italy,Europe,EUR,Inactive,42
+SUP01232,Global Supplier 1232,Argentina,South America,ARS,Active,9
+SUP01233,Global Supplier 1233,New Zealand,Asia Pacific,NZD,Inactive,10
+SUP01234,Global Supplier 1234,South Korea,Asia Pacific,KRW,Inactive,26
+SUP01235,Global Supplier 1235,Switzerland,Europe,CHF,Inactive,39
+SUP01236,Global Supplier 1236,Australia,Asia Pacific,AUD,Active,4
+SUP01237,Global Supplier 1237,South Africa,Africa,ZAR,Active,45
+SUP01238,Global Supplier 1238,Singapore,Asia Pacific,SGD,Active,15
+SUP01239,Global Supplier 1239,Singapore,Asia Pacific,SGD,Active,37
+SUP01240,Global Supplier 1240,UK,Europe,GBP,Inactive,35
+SUP01241,Global Supplier 1241,South Africa,Africa,ZAR,Inactive,39
+SUP01242,Global Supplier 1242,Saudi Arabia,Middle East,SAR,Active,8
+SUP01243,Global Supplier 1243,UAE,Middle East,AED,Active,6
+SUP01244,Global Supplier 1244,Germany,Europe,EUR,Inactive,24
+SUP01245,Global Supplier 1245,New Zealand,Asia Pacific,NZD,Inactive,13
+SUP01246,Global Supplier 1246,South Korea,Asia Pacific,KRW,Inactive,35
+SUP01247,Global Supplier 1247,South Africa,Africa,ZAR,Active,37
+SUP01248,Global Supplier 1248,Argentina,South America,ARS,Inactive,26
+SUP01249,Global Supplier 1249,South Africa,Africa,ZAR,Active,16
+SUP01250,Global Supplier 1250,China,Asia Pacific,CNY,Active,16
+SUP01251,Global Supplier 1251,USA,North America,USD,Active,39
+SUP01252,Global Supplier 1252,Brazil,South America,BRL,Inactive,14
+SUP01253,Global Supplier 1253,Japan,Asia Pacific,JPY,Active,21
+SUP01254,Global Supplier 1254,Australia,Asia Pacific,AUD,Active,33
+SUP01255,Global Supplier 1255,Singapore,Asia Pacific,SGD,Active,11
+SUP01256,Global Supplier 1256,South Africa,Africa,ZAR,Inactive,7
+SUP01257,Global Supplier 1257,Switzerland,Europe,CHF,Inactive,24
+SUP01258,Global Supplier 1258,New Zealand,Asia Pacific,NZD,Active,8
+SUP01259,Global Supplier 1259,Japan,Asia Pacific,JPY,Inactive,45
+SUP01260,Global Supplier 1260,Mexico,North America,MXN,Active,42
+SUP01261,Global Supplier 1261,UK,Europe,GBP,Active,3
+SUP01262,Global Supplier 1262,Brazil,South America,BRL,Active,5
+SUP01263,Global Supplier 1263,USA,North America,USD,Active,6
+SUP01264,Global Supplier 1264,Brazil,South America,BRL,Active,36
+SUP01265,Global Supplier 1265,New Zealand,Asia Pacific,NZD,Active,30
+SUP01266,Global Supplier 1266,UAE,Middle East,AED,Inactive,6
+SUP01267,Global Supplier 1267,Argentina,South America,ARS,Active,23
+SUP01268,Global Supplier 1268,Argentina,South America,ARS,Active,45
+SUP01269,Global Supplier 1269,Kenya,Africa,KES,Inactive,44
+SUP01270,Global Supplier 1270,Singapore,Asia Pacific,SGD,Inactive,22
+SUP01271,Global Supplier 1271,Netherlands,Europe,EUR,Inactive,39
+SUP01272,Global Supplier 1272,China,Asia Pacific,CNY,Active,5
+SUP01273,Global Supplier 1273,China,Asia Pacific,CNY,Active,43
+SUP01274,Global Supplier 1274,Netherlands,Europe,EUR,Inactive,13
+SUP01275,Global Supplier 1275,Singapore,Asia Pacific,SGD,Inactive,44
+SUP01276,Global Supplier 1276,USA,North America,USD,Inactive,25
+SUP01277,Global Supplier 1277,New Zealand,Asia Pacific,NZD,Active,25
+SUP01278,Global Supplier 1278,UAE,Middle East,AED,Active,45
+SUP01279,Global Supplier 1279,Brazil,South America,BRL,Active,23
+SUP01280,Global Supplier 1280,Nigeria,Africa,NGN,Inactive,40
+SUP01281,Global Supplier 1281,New Zealand,Asia Pacific,NZD,Inactive,13
+SUP01282,Global Supplier 1282,Mexico,North America,MXN,Inactive,17
+SUP01283,Global Supplier 1283,Saudi Arabia,Middle East,SAR,Inactive,10
+SUP01284,Global Supplier 1284,France,Europe,EUR,Active,10
+SUP01285,Global Supplier 1285,Nigeria,Africa,NGN,Active,27
+SUP01286,Global Supplier 1286,Brazil,South America,BRL,Active,38
+SUP01287,Global Supplier 1287,New Zealand,Asia Pacific,NZD,Active,11
+SUP01288,Global Supplier 1288,Switzerland,Europe,CHF,Inactive,18
+SUP01289,Global Supplier 1289,France,Europe,EUR,Inactive,41
+SUP01290,Global Supplier 1290,Australia,Asia Pacific,AUD,Inactive,22
+SUP01291,Global Supplier 1291,France,Europe,EUR,Inactive,42
+SUP01292,Global Supplier 1292,Spain,Europe,EUR,Active,16
+SUP01293,Global Supplier 1293,UAE,Middle East,AED,Inactive,28
+SUP01294,Global Supplier 1294,Switzerland,Europe,CHF,Active,31
+SUP01295,Global Supplier 1295,Kenya,Africa,KES,Inactive,43
+SUP01296,Global Supplier 1296,Spain,Europe,EUR,Inactive,40
+SUP01297,Global Supplier 1297,UK,Europe,GBP,Inactive,8
+SUP01298,Global Supplier 1298,Canada,North America,CAD,Active,31
+SUP01299,Global Supplier 1299,Italy,Europe,EUR,Inactive,15
+SUP01300,Global Supplier 1300,Mexico,North America,MXN,Inactive,31
+SUP01301,Global Supplier 1301,Nigeria,Africa,NGN,Active,23
+SUP01302,Global Supplier 1302,Spain,Europe,EUR,Active,36
+SUP01303,Global Supplier 1303,USA,North America,USD,Inactive,42
+SUP01304,Global Supplier 1304,Australia,Asia Pacific,AUD,Inactive,3
+SUP01305,Global Supplier 1305,Singapore,Asia Pacific,SGD,Active,36
+SUP01306,Global Supplier 1306,Argentina,South America,ARS,Active,37
+SUP01307,Global Supplier 1307,Switzerland,Europe,CHF,Active,3
+SUP01308,Global Supplier 1308,Nigeria,Africa,NGN,Active,35
+SUP01309,Global Supplier 1309,Argentina,South America,ARS,Active,33
+SUP01310,Global Supplier 1310,Japan,Asia Pacific,JPY,Active,12
+SUP01311,Global Supplier 1311,UK,Europe,GBP,Active,2
+SUP01312,Global Supplier 1312,South Korea,Asia Pacific,KRW,Inactive,37
+SUP01313,Global Supplier 1313,Germany,Europe,EUR,Inactive,20
+SUP01314,Global Supplier 1314,UK,Europe,GBP,Active,44
+SUP01315,Global Supplier 1315,Japan,Asia Pacific,JPY,Active,22
+SUP01316,Global Supplier 1316,China,Asia Pacific,CNY,Active,5
+SUP01317,Global Supplier 1317,Netherlands,Europe,EUR,Inactive,12
+SUP01318,Global Supplier 1318,Kenya,Africa,KES,Active,44
+SUP01319,Global Supplier 1319,Argentina,South America,ARS,Inactive,34
+SUP01320,Global Supplier 1320,France,Europe,EUR,Active,45
+SUP01321,Global Supplier 1321,UAE,Middle East,AED,Active,12
+SUP01322,Global Supplier 1322,Mexico,North America,MXN,Inactive,27
+SUP01323,Global Supplier 1323,India,Asia Pacific,INR,Active,9
+SUP01324,Global Supplier 1324,Kenya,Africa,KES,Inactive,28
+SUP01325,Global Supplier 1325,USA,North America,USD,Active,25
+SUP01326,Global Supplier 1326,Argentina,South America,ARS,Inactive,37
+SUP01327,Global Supplier 1327,Brazil,South America,BRL,Active,18
+SUP01328,Global Supplier 1328,Mexico,North America,MXN,Active,41
+SUP01329,Global Supplier 1329,France,Europe,EUR,Inactive,8
+SUP01330,Global Supplier 1330,Japan,Asia Pacific,JPY,Active,23
+SUP01331,Global Supplier 1331,Netherlands,Europe,EUR,Active,27
+SUP01332,Global Supplier 1332,Japan,Asia Pacific,JPY,Active,22
+SUP01333,Global Supplier 1333,Spain,Europe,EUR,Inactive,4
+SUP01334,Global Supplier 1334,Kenya,Africa,KES,Active,32
+SUP01335,Global Supplier 1335,Argentina,South America,ARS,Active,33
+SUP01336,Global Supplier 1336,Japan,Asia Pacific,JPY,Inactive,12
+SUP01337,Global Supplier 1337,Mexico,North America,MXN,Inactive,36
+SUP01338,Global Supplier 1338,Argentina,South America,ARS,Inactive,28
+SUP01339,Global Supplier 1339,UAE,Middle East,AED,Inactive,20
+SUP01340,Global Supplier 1340,Kenya,Africa,KES,Active,21
+SUP01341,Global Supplier 1341,Italy,Europe,EUR,Inactive,32
+SUP01342,Global Supplier 1342,Nigeria,Africa,NGN,Inactive,32
+SUP01343,Global Supplier 1343,Nigeria,Africa,NGN,Active,16
+SUP01344,Global Supplier 1344,Kenya,Africa,KES,Inactive,6
+SUP01345,Global Supplier 1345,Japan,Asia Pacific,JPY,Active,34
+SUP01346,Global Supplier 1346,UAE,Middle East,AED,Active,15
+SUP01347,Global Supplier 1347,Germany,Europe,EUR,Inactive,10
+SUP01348,Global Supplier 1348,Germany,Europe,EUR,Inactive,3
+SUP01349,Global Supplier 1349,Australia,Asia Pacific,AUD,Inactive,38
+SUP01350,Global Supplier 1350,Argentina,South America,ARS,Active,24
+SUP01351,Global Supplier 1351,Japan,Asia Pacific,JPY,Active,28
+SUP01352,Global Supplier 1352,USA,North America,USD,Active,44
+SUP01353,Global Supplier 1353,Germany,Europe,EUR,Active,38
+SUP01354,Global Supplier 1354,France,Europe,EUR,Inactive,10
+SUP01355,Global Supplier 1355,Switzerland,Europe,CHF,Inactive,13
+SUP01356,Global Supplier 1356,Kenya,Africa,KES,Active,30
+SUP01357,Global Supplier 1357,New Zealand,Asia Pacific,NZD,Active,24
+SUP01358,Global Supplier 1358,Argentina,South America,ARS,Active,34
+SUP01359,Global Supplier 1359,Canada,North America,CAD,Inactive,22
+SUP01360,Global Supplier 1360,Nigeria,Africa,NGN,Inactive,37
+SUP01361,Global Supplier 1361,Switzerland,Europe,CHF,Active,19
+SUP01362,Global Supplier 1362,Nigeria,Africa,NGN,Active,44
+SUP01363,Global Supplier 1363,Singapore,Asia Pacific,SGD,Inactive,23
+SUP01364,Global Supplier 1364,Australia,Asia Pacific,AUD,Inactive,23
+SUP01365,Global Supplier 1365,USA,North America,USD,Inactive,27
+SUP01366,Global Supplier 1366,New Zealand,Asia Pacific,NZD,Inactive,41
+SUP01367,Global Supplier 1367,Nigeria,Africa,NGN,Inactive,44
+SUP01368,Global Supplier 1368,Italy,Europe,EUR,Active,26
+SUP01369,Global Supplier 1369,Saudi Arabia,Middle East,SAR,Active,30
+SUP01370,Global Supplier 1370,Netherlands,Europe,EUR,Active,25
+SUP01371,Global Supplier 1371,Italy,Europe,EUR,Active,3
+SUP01372,Global Supplier 1372,Netherlands,Europe,EUR,Active,16
+SUP01373,Global Supplier 1373,Mexico,North America,MXN,Inactive,10
+SUP01374,Global Supplier 1374,India,Asia Pacific,INR,Active,9
+SUP01375,Global Supplier 1375,Singapore,Asia Pacific,SGD,Inactive,10
+SUP01376,Global Supplier 1376,Saudi Arabia,Middle East,SAR,Active,2
+SUP01377,Global Supplier 1377,Kenya,Africa,KES,Active,44
+SUP01378,Global Supplier 1378,India,Asia Pacific,INR,Inactive,9
+SUP01379,Global Supplier 1379,Nigeria,Africa,NGN,Active,35
+SUP01380,Global Supplier 1380,UAE,Middle East,AED,Inactive,4
+SUP01381,Global Supplier 1381,Spain,Europe,EUR,Active,40
+SUP01382,Global Supplier 1382,USA,North America,USD,Inactive,26
+SUP01383,Global Supplier 1383,UAE,Middle East,AED,Inactive,9
+SUP01384,Global Supplier 1384,UK,Europe,GBP,Active,37
+SUP01385,Global Supplier 1385,Spain,Europe,EUR,Inactive,19
+SUP01386,Global Supplier 1386,UAE,Middle East,AED,Inactive,11
+SUP01387,Global Supplier 1387,China,Asia Pacific,CNY,Active,31
+SUP01388,Global Supplier 1388,South Korea,Asia Pacific,KRW,Active,15
+SUP01389,Global Supplier 1389,UK,Europe,GBP,Active,9
+SUP01390,Global Supplier 1390,Qatar,Middle East,QAR,Inactive,32
+SUP01391,Global Supplier 1391,Australia,Asia Pacific,AUD,Active,12
+SUP01392,Global Supplier 1392,Qatar,Middle East,QAR,Inactive,34
+SUP01393,Global Supplier 1393,South Korea,Asia Pacific,KRW,Inactive,2
+SUP01394,Global Supplier 1394,South Korea,Asia Pacific,KRW,Active,21
+SUP01395,Global Supplier 1395,Qatar,Middle East,QAR,Active,18
+SUP01396,Global Supplier 1396,Nigeria,Africa,NGN,Inactive,36
+SUP01397,Global Supplier 1397,Australia,Asia Pacific,AUD,Inactive,13
+SUP01398,Global Supplier 1398,UAE,Middle East,AED,Active,8
+SUP01399,Global Supplier 1399,Nigeria,Africa,NGN,Inactive,10
+SUP01400,Global Supplier 1400,Kenya,Africa,KES,Inactive,13
+SUP01401,Global Supplier 1401,New Zealand,Asia Pacific,NZD,Active,29
+SUP01402,Global Supplier 1402,India,Asia Pacific,INR,Active,32
+SUP01403,Global Supplier 1403,USA,North America,USD,Inactive,33
+SUP01404,Global Supplier 1404,Switzerland,Europe,CHF,Active,41
+SUP01405,Global Supplier 1405,New Zealand,Asia Pacific,NZD,Inactive,17
+SUP01406,Global Supplier 1406,Saudi Arabia,Middle East,SAR,Inactive,15
+SUP01407,Global Supplier 1407,New Zealand,Asia Pacific,NZD,Active,31
+SUP01408,Global Supplier 1408,France,Europe,EUR,Active,26
+SUP01409,Global Supplier 1409,USA,North America,USD,Active,3
+SUP01410,Global Supplier 1410,Spain,Europe,EUR,Active,6
+SUP01411,Global Supplier 1411,India,Asia Pacific,INR,Active,3
+SUP01412,Global Supplier 1412,Singapore,Asia Pacific,SGD,Inactive,11
+SUP01413,Global Supplier 1413,Singapore,Asia Pacific,SGD,Active,4
+SUP01414,Global Supplier 1414,Nigeria,Africa,NGN,Active,28
+SUP01415,Global Supplier 1415,UAE,Middle East,AED,Active,13
+SUP01416,Global Supplier 1416,Japan,Asia Pacific,JPY,Active,31
+SUP01417,Global Supplier 1417,Kenya,Africa,KES,Inactive,39
+SUP01418,Global Supplier 1418,Italy,Europe,EUR,Inactive,18
+SUP01419,Global Supplier 1419,Kenya,Africa,KES,Inactive,25
+SUP01420,Global Supplier 1420,New Zealand,Asia Pacific,NZD,Active,7
+SUP01421,Global Supplier 1421,South Korea,Asia Pacific,KRW,Inactive,39
+SUP01422,Global Supplier 1422,UK,Europe,GBP,Active,15
+SUP01423,Global Supplier 1423,China,Asia Pacific,CNY,Inactive,5
+SUP01424,Global Supplier 1424,Qatar,Middle East,QAR,Active,16
+SUP01425,Global Supplier 1425,Brazil,South America,BRL,Inactive,18
+SUP01426,Global Supplier 1426,China,Asia Pacific,CNY,Inactive,39
+SUP01427,Global Supplier 1427,Saudi Arabia,Middle East,SAR,Active,20
+SUP01428,Global Supplier 1428,New Zealand,Asia Pacific,NZD,Active,3
+SUP01429,Global Supplier 1429,South Korea,Asia Pacific,KRW,Active,34
+SUP01430,Global Supplier 1430,South Africa,Africa,ZAR,Inactive,34
+SUP01431,Global Supplier 1431,New Zealand,Asia Pacific,NZD,Inactive,12
+SUP01432,Global Supplier 1432,USA,North America,USD,Active,18
+SUP01433,Global Supplier 1433,USA,North America,USD,Inactive,38
+SUP01434,Global Supplier 1434,South Korea,Asia Pacific,KRW,Active,14
+SUP01435,Global Supplier 1435,Switzerland,Europe,CHF,Inactive,20
+SUP01436,Global Supplier 1436,New Zealand,Asia Pacific,NZD,Inactive,15
+SUP01437,Global Supplier 1437,UK,Europe,GBP,Inactive,23
+SUP01438,Global Supplier 1438,Australia,Asia Pacific,AUD,Inactive,13
+SUP01439,Global Supplier 1439,Nigeria,Africa,NGN,Inactive,40
+SUP01440,Global Supplier 1440,Canada,North America,CAD,Active,12
+SUP01441,Global Supplier 1441,Qatar,Middle East,QAR,Inactive,20
+SUP01442,Global Supplier 1442,India,Asia Pacific,INR,Inactive,14
+SUP01443,Global Supplier 1443,Spain,Europe,EUR,Active,24
+SUP01444,Global Supplier 1444,China,Asia Pacific,CNY,Active,6
+SUP01445,Global Supplier 1445,USA,North America,USD,Inactive,29
+SUP01446,Global Supplier 1446,France,Europe,EUR,Inactive,28
+SUP01447,Global Supplier 1447,Saudi Arabia,Middle East,SAR,Inactive,37
+SUP01448,Global Supplier 1448,China,Asia Pacific,CNY,Inactive,37
+SUP01449,Global Supplier 1449,South Korea,Asia Pacific,KRW,Active,35
+SUP01450,Global Supplier 1450,Saudi Arabia,Middle East,SAR,Active,25
+SUP01451,Global Supplier 1451,Germany,Europe,EUR,Active,39
+SUP01452,Global Supplier 1452,Brazil,South America,BRL,Inactive,16
+SUP01453,Global Supplier 1453,Switzerland,Europe,CHF,Inactive,4
+SUP01454,Global Supplier 1454,UAE,Middle East,AED,Inactive,31
+SUP01455,Global Supplier 1455,Japan,Asia Pacific,JPY,Inactive,26
+SUP01456,Global Supplier 1456,Kenya,Africa,KES,Inactive,3
+SUP01457,Global Supplier 1457,UK,Europe,GBP,Active,40
+SUP01458,Global Supplier 1458,Argentina,South America,ARS,Inactive,32
+SUP01459,Global Supplier 1459,Argentina,South America,ARS,Inactive,43
+SUP01460,Global Supplier 1460,Germany,Europe,EUR,Active,15
+SUP01461,Global Supplier 1461,Mexico,North America,MXN,Active,11
+SUP01462,Global Supplier 1462,Argentina,South America,ARS,Active,17
+SUP01463,Global Supplier 1463,Saudi Arabia,Middle East,SAR,Inactive,10
+SUP01464,Global Supplier 1464,Germany,Europe,EUR,Active,40
+SUP01465,Global Supplier 1465,China,Asia Pacific,CNY,Active,17
+SUP01466,Global Supplier 1466,Nigeria,Africa,NGN,Active,38
+SUP01467,Global Supplier 1467,Saudi Arabia,Middle East,SAR,Inactive,34
+SUP01468,Global Supplier 1468,Spain,Europe,EUR,Inactive,20
+SUP01469,Global Supplier 1469,France,Europe,EUR,Inactive,19
+SUP01470,Global Supplier 1470,China,Asia Pacific,CNY,Inactive,4
+SUP01471,Global Supplier 1471,China,Asia Pacific,CNY,Inactive,38
+SUP01472,Global Supplier 1472,Germany,Europe,EUR,Active,29
+SUP01473,Global Supplier 1473,Brazil,South America,BRL,Active,34
+SUP01474,Global Supplier 1474,South Korea,Asia Pacific,KRW,Active,38
+SUP01475,Global Supplier 1475,New Zealand,Asia Pacific,NZD,Active,30
+SUP01476,Global Supplier 1476,Australia,Asia Pacific,AUD,Active,21
+SUP01477,Global Supplier 1477,Saudi Arabia,Middle East,SAR,Active,43
+SUP01478,Global Supplier 1478,Singapore,Asia Pacific,SGD,Active,19
+SUP01479,Global Supplier 1479,Mexico,North America,MXN,Inactive,41
+SUP01480,Global Supplier 1480,Japan,Asia Pacific,JPY,Active,36
+SUP01481,Global Supplier 1481,China,Asia Pacific,CNY,Inactive,14
+SUP01482,Global Supplier 1482,Brazil,South America,BRL,Active,24
+SUP01483,Global Supplier 1483,Saudi Arabia,Middle East,SAR,Active,12
+SUP01484,Global Supplier 1484,Italy,Europe,EUR,Active,15
+SUP01485,Global Supplier 1485,Qatar,Middle East,QAR,Inactive,13
+SUP01486,Global Supplier 1486,New Zealand,Asia Pacific,NZD,Active,24
+SUP01487,Global Supplier 1487,Nigeria,Africa,NGN,Active,9
+SUP01488,Global Supplier 1488,France,Europe,EUR,Inactive,18
+SUP01489,Global Supplier 1489,Germany,Europe,EUR,Inactive,7
+SUP01490,Global Supplier 1490,Singapore,Asia Pacific,SGD,Active,14
+SUP01491,Global Supplier 1491,UAE,Middle East,AED,Active,35
+SUP01492,Global Supplier 1492,Japan,Asia Pacific,JPY,Inactive,43
+SUP01493,Global Supplier 1493,Argentina,South America,ARS,Inactive,31
+SUP01494,Global Supplier 1494,China,Asia Pacific,CNY,Inactive,5
+SUP01495,Global Supplier 1495,China,Asia Pacific,CNY,Active,28
+SUP01496,Global Supplier 1496,Japan,Asia Pacific,JPY,Inactive,20
+SUP01497,Global Supplier 1497,Kenya,Africa,KES,Inactive,26
+SUP01498,Global Supplier 1498,Mexico,North America,MXN,Inactive,28
+SUP01499,Global Supplier 1499,South Africa,Africa,ZAR,Inactive,9
+SUP01500,Global Supplier 1500,China,Asia Pacific,CNY,Active,37
+SUP01501,Global Supplier 1501,India,Asia Pacific,INR,Active,39
+SUP01502,Global Supplier 1502,Kenya,Africa,KES,Active,28
+SUP01503,Global Supplier 1503,Singapore,Asia Pacific,SGD,Inactive,2
+SUP01504,Global Supplier 1504,Mexico,North America,MXN,Inactive,30
+SUP01505,Global Supplier 1505,Switzerland,Europe,CHF,Inactive,43
+SUP01506,Global Supplier 1506,USA,North America,USD,Active,6
+SUP01507,Global Supplier 1507,Canada,North America,CAD,Active,23
+SUP01508,Global Supplier 1508,New Zealand,Asia Pacific,NZD,Inactive,41
+SUP01509,Global Supplier 1509,Australia,Asia Pacific,AUD,Active,37
+SUP01510,Global Supplier 1510,Spain,Europe,EUR,Active,28
+SUP01511,Global Supplier 1511,UAE,Middle East,AED,Active,40
+SUP01512,Global Supplier 1512,Italy,Europe,EUR,Inactive,42
+SUP01513,Global Supplier 1513,Switzerland,Europe,CHF,Active,20
+SUP01514,Global Supplier 1514,Germany,Europe,EUR,Active,29
+SUP01515,Global Supplier 1515,Canada,North America,CAD,Active,39
+SUP01516,Global Supplier 1516,Mexico,North America,MXN,Inactive,25
+SUP01517,Global Supplier 1517,Australia,Asia Pacific,AUD,Inactive,43
+SUP01518,Global Supplier 1518,Italy,Europe,EUR,Inactive,31
+SUP01519,Global Supplier 1519,Qatar,Middle East,QAR,Active,19
+SUP01520,Global Supplier 1520,China,Asia Pacific,CNY,Active,13
+SUP01521,Global Supplier 1521,China,Asia Pacific,CNY,Active,31
+SUP01522,Global Supplier 1522,Germany,Europe,EUR,Inactive,6
+SUP01523,Global Supplier 1523,Singapore,Asia Pacific,SGD,Active,45
+SUP01524,Global Supplier 1524,Nigeria,Africa,NGN,Inactive,24
+SUP01525,Global Supplier 1525,New Zealand,Asia Pacific,NZD,Inactive,15
+SUP01526,Global Supplier 1526,UK,Europe,GBP,Inactive,24
+SUP01527,Global Supplier 1527,France,Europe,EUR,Active,20
+SUP01528,Global Supplier 1528,Singapore,Asia Pacific,SGD,Inactive,26
+SUP01529,Global Supplier 1529,UAE,Middle East,AED,Active,42
+SUP01530,Global Supplier 1530,Switzerland,Europe,CHF,Active,7
+SUP01531,Global Supplier 1531,South Africa,Africa,ZAR,Active,33
+SUP01532,Global Supplier 1532,Canada,North America,CAD,Active,16
+SUP01533,Global Supplier 1533,USA,North America,USD,Active,12
+SUP01534,Global Supplier 1534,South Korea,Asia Pacific,KRW,Active,39
+SUP01535,Global Supplier 1535,USA,North America,USD,Active,13
+SUP01536,Global Supplier 1536,Singapore,Asia Pacific,SGD,Active,41
+SUP01537,Global Supplier 1537,Qatar,Middle East,QAR,Inactive,12
+SUP01538,Global Supplier 1538,Netherlands,Europe,EUR,Active,24
+SUP01539,Global Supplier 1539,France,Europe,EUR,Active,5
+SUP01540,Global Supplier 1540,UK,Europe,GBP,Active,35
+SUP01541,Global Supplier 1541,USA,North America,USD,Inactive,40
+SUP01542,Global Supplier 1542,Singapore,Asia Pacific,SGD,Active,20
+SUP01543,Global Supplier 1543,New Zealand,Asia Pacific,NZD,Inactive,5
+SUP01544,Global Supplier 1544,China,Asia Pacific,CNY,Active,9
+SUP01545,Global Supplier 1545,UAE,Middle East,AED,Active,27
+SUP01546,Global Supplier 1546,Canada,North America,CAD,Inactive,6
+SUP01547,Global Supplier 1547,Italy,Europe,EUR,Inactive,27
+SUP01548,Global Supplier 1548,Kenya,Africa,KES,Active,32
+SUP01549,Global Supplier 1549,Mexico,North America,MXN,Inactive,11
+SUP01550,Global Supplier 1550,Netherlands,Europe,EUR,Inactive,30
+SUP01551,Global Supplier 1551,Saudi Arabia,Middle East,SAR,Active,22
+SUP01552,Global Supplier 1552,Australia,Asia Pacific,AUD,Active,20
+SUP01553,Global Supplier 1553,UAE,Middle East,AED,Active,28
+SUP01554,Global Supplier 1554,France,Europe,EUR,Inactive,14
+SUP01555,Global Supplier 1555,South Korea,Asia Pacific,KRW,Active,27
+SUP01556,Global Supplier 1556,China,Asia Pacific,CNY,Inactive,12
+SUP01557,Global Supplier 1557,Canada,North America,CAD,Inactive,17
+SUP01558,Global Supplier 1558,Saudi Arabia,Middle East,SAR,Active,8
+SUP01559,Global Supplier 1559,Brazil,South America,BRL,Active,43
+SUP01560,Global Supplier 1560,India,Asia Pacific,INR,Active,23
+SUP01561,Global Supplier 1561,USA,North America,USD,Active,33
+SUP01562,Global Supplier 1562,Kenya,Africa,KES,Inactive,39
+SUP01563,Global Supplier 1563,Germany,Europe,EUR,Inactive,21
+SUP01564,Global Supplier 1564,Nigeria,Africa,NGN,Active,32
+SUP01565,Global Supplier 1565,India,Asia Pacific,INR,Active,32
+SUP01566,Global Supplier 1566,Qatar,Middle East,QAR,Active,34
+SUP01567,Global Supplier 1567,Argentina,South America,ARS,Inactive,8
+SUP01568,Global Supplier 1568,Netherlands,Europe,EUR,Active,35
+SUP01569,Global Supplier 1569,Spain,Europe,EUR,Active,28
+SUP01570,Global Supplier 1570,New Zealand,Asia Pacific,NZD,Inactive,14
+SUP01571,Global Supplier 1571,India,Asia Pacific,INR,Active,16
+SUP01572,Global Supplier 1572,Mexico,North America,MXN,Inactive,5
+SUP01573,Global Supplier 1573,Spain,Europe,EUR,Inactive,45
+SUP01574,Global Supplier 1574,Germany,Europe,EUR,Active,14
+SUP01575,Global Supplier 1575,Australia,Asia Pacific,AUD,Inactive,37
+SUP01576,Global Supplier 1576,Italy,Europe,EUR,Inactive,24
+SUP01577,Global Supplier 1577,UAE,Middle East,AED,Active,42
+SUP01578,Global Supplier 1578,Netherlands,Europe,EUR,Inactive,15
+SUP01579,Global Supplier 1579,Nigeria,Africa,NGN,Inactive,17
+SUP01580,Global Supplier 1580,Argentina,South America,ARS,Active,30
+SUP01581,Global Supplier 1581,Qatar,Middle East,QAR,Active,42
+SUP01582,Global Supplier 1582,Spain,Europe,EUR,Active,20
+SUP01583,Global Supplier 1583,Saudi Arabia,Middle East,SAR,Inactive,3
+SUP01584,Global Supplier 1584,South Africa,Africa,ZAR,Active,36
+SUP01585,Global Supplier 1585,China,Asia Pacific,CNY,Active,2
+SUP01586,Global Supplier 1586,Spain,Europe,EUR,Active,37
+SUP01587,Global Supplier 1587,Canada,North America,CAD,Active,13
+SUP01588,Global Supplier 1588,New Zealand,Asia Pacific,NZD,Active,15
+SUP01589,Global Supplier 1589,Canada,North America,CAD,Active,18
+SUP01590,Global Supplier 1590,Saudi Arabia,Middle East,SAR,Inactive,10
+SUP01591,Global Supplier 1591,UAE,Middle East,AED,Active,11
+SUP01592,Global Supplier 1592,India,Asia Pacific,INR,Inactive,20
+SUP01593,Global Supplier 1593,Kenya,Africa,KES,Active,43
+SUP01594,Global Supplier 1594,Switzerland,Europe,CHF,Inactive,16
+SUP01595,Global Supplier 1595,Nigeria,Africa,NGN,Active,36
+SUP01596,Global Supplier 1596,Qatar,Middle East,QAR,Inactive,20
+SUP01597,Global Supplier 1597,South Africa,Africa,ZAR,Active,19
+SUP01598,Global Supplier 1598,Singapore,Asia Pacific,SGD,Inactive,21
+SUP01599,Global Supplier 1599,China,Asia Pacific,CNY,Inactive,38
+SUP01600,Global Supplier 1600,Kenya,Africa,KES,Inactive,26
+SUP01601,Global Supplier 1601,Japan,Asia Pacific,JPY,Inactive,36
+SUP01602,Global Supplier 1602,Mexico,North America,MXN,Active,8
+SUP01603,Global Supplier 1603,Nigeria,Africa,NGN,Active,23
+SUP01604,Global Supplier 1604,Italy,Europe,EUR,Inactive,16
+SUP01605,Global Supplier 1605,Mexico,North America,MXN,Active,29
+SUP01606,Global Supplier 1606,Nigeria,Africa,NGN,Inactive,45
+SUP01607,Global Supplier 1607,Kenya,Africa,KES,Inactive,26
+SUP01608,Global Supplier 1608,India,Asia Pacific,INR,Active,4
+SUP01609,Global Supplier 1609,South Africa,Africa,ZAR,Inactive,21
+SUP01610,Global Supplier 1610,UK,Europe,GBP,Active,11
+SUP01611,Global Supplier 1611,Nigeria,Africa,NGN,Inactive,29
+SUP01612,Global Supplier 1612,Kenya,Africa,KES,Active,32
+SUP01613,Global Supplier 1613,New Zealand,Asia Pacific,NZD,Inactive,7
+SUP01614,Global Supplier 1614,South Africa,Africa,ZAR,Active,28
+SUP01615,Global Supplier 1615,UK,Europe,GBP,Active,35
+SUP01616,Global Supplier 1616,Canada,North America,CAD,Active,34
+SUP01617,Global Supplier 1617,Argentina,South America,ARS,Inactive,41
+SUP01618,Global Supplier 1618,Nigeria,Africa,NGN,Inactive,41
+SUP01619,Global Supplier 1619,Spain,Europe,EUR,Inactive,9
+SUP01620,Global Supplier 1620,Japan,Asia Pacific,JPY,Active,9
+SUP01621,Global Supplier 1621,Switzerland,Europe,CHF,Active,33
+SUP01622,Global Supplier 1622,Qatar,Middle East,QAR,Active,23
+SUP01623,Global Supplier 1623,Japan,Asia Pacific,JPY,Inactive,7
+SUP01624,Global Supplier 1624,China,Asia Pacific,CNY,Inactive,31
+SUP01625,Global Supplier 1625,France,Europe,EUR,Active,6
+SUP01626,Global Supplier 1626,Nigeria,Africa,NGN,Inactive,24
+SUP01627,Global Supplier 1627,Brazil,South America,BRL,Active,22
+SUP01628,Global Supplier 1628,New Zealand,Asia Pacific,NZD,Active,27
+SUP01629,Global Supplier 1629,France,Europe,EUR,Active,9
+SUP01630,Global Supplier 1630,Brazil,South America,BRL,Active,19
+SUP01631,Global Supplier 1631,India,Asia Pacific,INR,Active,22
+SUP01632,Global Supplier 1632,New Zealand,Asia Pacific,NZD,Active,17
+SUP01633,Global Supplier 1633,Germany,Europe,EUR,Active,26
+SUP01634,Global Supplier 1634,Japan,Asia Pacific,JPY,Inactive,2
+SUP01635,Global Supplier 1635,South Africa,Africa,ZAR,Active,44
+SUP01636,Global Supplier 1636,Qatar,Middle East,QAR,Active,35
+SUP01637,Global Supplier 1637,India,Asia Pacific,INR,Inactive,27
+SUP01638,Global Supplier 1638,Switzerland,Europe,CHF,Inactive,16
+SUP01639,Global Supplier 1639,Qatar,Middle East,QAR,Inactive,21
+SUP01640,Global Supplier 1640,France,Europe,EUR,Inactive,3
+SUP01641,Global Supplier 1641,South Africa,Africa,ZAR,Active,35
+SUP01642,Global Supplier 1642,India,Asia Pacific,INR,Active,40
+SUP01643,Global Supplier 1643,UK,Europe,GBP,Active,19
+SUP01644,Global Supplier 1644,Spain,Europe,EUR,Inactive,13
+SUP01645,Global Supplier 1645,Australia,Asia Pacific,AUD,Active,31
+SUP01646,Global Supplier 1646,Singapore,Asia Pacific,SGD,Active,22
+SUP01647,Global Supplier 1647,Nigeria,Africa,NGN,Active,11
+SUP01648,Global Supplier 1648,Mexico,North America,MXN,Inactive,24
+SUP01649,Global Supplier 1649,USA,North America,USD,Inactive,5
+SUP01650,Global Supplier 1650,UAE,Middle East,AED,Active,35
+SUP01651,Global Supplier 1651,Saudi Arabia,Middle East,SAR,Active,14
+SUP01652,Global Supplier 1652,Mexico,North America,MXN,Active,40
+SUP01653,Global Supplier 1653,Japan,Asia Pacific,JPY,Active,41
+SUP01654,Global Supplier 1654,Germany,Europe,EUR,Inactive,40
+SUP01655,Global Supplier 1655,New Zealand,Asia Pacific,NZD,Active,35
+SUP01656,Global Supplier 1656,UAE,Middle East,AED,Inactive,11
+SUP01657,Global Supplier 1657,Japan,Asia Pacific,JPY,Inactive,33
+SUP01658,Global Supplier 1658,France,Europe,EUR,Inactive,8
+SUP01659,Global Supplier 1659,South Korea,Asia Pacific,KRW,Inactive,13
+SUP01660,Global Supplier 1660,Japan,Asia Pacific,JPY,Active,44
+SUP01661,Global Supplier 1661,Italy,Europe,EUR,Inactive,26
+SUP01662,Global Supplier 1662,Germany,Europe,EUR,Active,18
+SUP01663,Global Supplier 1663,Germany,Europe,EUR,Active,10
+SUP01664,Global Supplier 1664,Argentina,South America,ARS,Inactive,21
+SUP01665,Global Supplier 1665,Italy,Europe,EUR,Active,22
+SUP01666,Global Supplier 1666,Qatar,Middle East,QAR,Inactive,45
+SUP01667,Global Supplier 1667,Australia,Asia Pacific,AUD,Inactive,33
+SUP01668,Global Supplier 1668,Spain,Europe,EUR,Active,7
+SUP01669,Global Supplier 1669,Canada,North America,CAD,Inactive,44
+SUP01670,Global Supplier 1670,Japan,Asia Pacific,JPY,Inactive,12
+SUP01671,Global Supplier 1671,Australia,Asia Pacific,AUD,Active,11
+SUP01672,Global Supplier 1672,Canada,North America,CAD,Active,15
+SUP01673,Global Supplier 1673,China,Asia Pacific,CNY,Inactive,37
+SUP01674,Global Supplier 1674,Brazil,South America,BRL,Active,43
+SUP01675,Global Supplier 1675,France,Europe,EUR,Active,4
+SUP01676,Global Supplier 1676,Italy,Europe,EUR,Inactive,23
+SUP01677,Global Supplier 1677,South Africa,Africa,ZAR,Inactive,28
+SUP01678,Global Supplier 1678,Canada,North America,CAD,Inactive,13
+SUP01679,Global Supplier 1679,UAE,Middle East,AED,Inactive,15
+SUP01680,Global Supplier 1680,Nigeria,Africa,NGN,Inactive,26
+SUP01681,Global Supplier 1681,Kenya,Africa,KES,Active,17
+SUP01682,Global Supplier 1682,China,Asia Pacific,CNY,Inactive,28
+SUP01683,Global Supplier 1683,Switzerland,Europe,CHF,Active,27
+SUP01684,Global Supplier 1684,Qatar,Middle East,QAR,Inactive,29
+SUP01685,Global Supplier 1685,Switzerland,Europe,CHF,Active,41
+SUP01686,Global Supplier 1686,France,Europe,EUR,Inactive,38
+SUP01687,Global Supplier 1687,Netherlands,Europe,EUR,Active,8
+SUP01688,Global Supplier 1688,Brazil,South America,BRL,Inactive,32
+SUP01689,Global Supplier 1689,Switzerland,Europe,CHF,Inactive,44
+SUP01690,Global Supplier 1690,Qatar,Middle East,QAR,Inactive,5
+SUP01691,Global Supplier 1691,South Korea,Asia Pacific,KRW,Inactive,7
+SUP01692,Global Supplier 1692,UK,Europe,GBP,Inactive,5
+SUP01693,Global Supplier 1693,Saudi Arabia,Middle East,SAR,Inactive,30
+SUP01694,Global Supplier 1694,Singapore,Asia Pacific,SGD,Inactive,26
+SUP01695,Global Supplier 1695,New Zealand,Asia Pacific,NZD,Active,45
+SUP01696,Global Supplier 1696,Mexico,North America,MXN,Active,26
+SUP01697,Global Supplier 1697,UK,Europe,GBP,Active,21
+SUP01698,Global Supplier 1698,South Africa,Africa,ZAR,Inactive,10
+SUP01699,Global Supplier 1699,Nigeria,Africa,NGN,Active,34
+SUP01700,Global Supplier 1700,UAE,Middle East,AED,Inactive,23
+SUP01701,Global Supplier 1701,Italy,Europe,EUR,Active,24
+SUP01702,Global Supplier 1702,UAE,Middle East,AED,Active,24
+SUP01703,Global Supplier 1703,Kenya,Africa,KES,Active,2
+SUP01704,Global Supplier 1704,UK,Europe,GBP,Inactive,45
+SUP01705,Global Supplier 1705,New Zealand,Asia Pacific,NZD,Inactive,26
+SUP01706,Global Supplier 1706,Australia,Asia Pacific,AUD,Active,19
+SUP01707,Global Supplier 1707,Japan,Asia Pacific,JPY,Inactive,2
+SUP01708,Global Supplier 1708,Saudi Arabia,Middle East,SAR,Active,38
+SUP01709,Global Supplier 1709,USA,North America,USD,Inactive,10
+SUP01710,Global Supplier 1710,Switzerland,Europe,CHF,Inactive,18
+SUP01711,Global Supplier 1711,Canada,North America,CAD,Active,38
+SUP01712,Global Supplier 1712,Canada,North America,CAD,Active,44
+SUP01713,Global Supplier 1713,Switzerland,Europe,CHF,Active,13
+SUP01714,Global Supplier 1714,Nigeria,Africa,NGN,Inactive,22
+SUP01715,Global Supplier 1715,Canada,North America,CAD,Inactive,45
+SUP01716,Global Supplier 1716,New Zealand,Asia Pacific,NZD,Inactive,35
+SUP01717,Global Supplier 1717,South Korea,Asia Pacific,KRW,Active,29
+SUP01718,Global Supplier 1718,France,Europe,EUR,Active,23
+SUP01719,Global Supplier 1719,Canada,North America,CAD,Inactive,17
+SUP01720,Global Supplier 1720,India,Asia Pacific,INR,Inactive,30
+SUP01721,Global Supplier 1721,Saudi Arabia,Middle East,SAR,Inactive,32
+SUP01722,Global Supplier 1722,China,Asia Pacific,CNY,Inactive,45
+SUP01723,Global Supplier 1723,Singapore,Asia Pacific,SGD,Inactive,34
+SUP01724,Global Supplier 1724,Argentina,South America,ARS,Active,14
+SUP01725,Global Supplier 1725,France,Europe,EUR,Inactive,28
+SUP01726,Global Supplier 1726,New Zealand,Asia Pacific,NZD,Inactive,42
+SUP01727,Global Supplier 1727,France,Europe,EUR,Inactive,31
+SUP01728,Global Supplier 1728,Mexico,North America,MXN,Inactive,9
+SUP01729,Global Supplier 1729,South Africa,Africa,ZAR,Active,7
+SUP01730,Global Supplier 1730,Italy,Europe,EUR,Active,39
+SUP01731,Global Supplier 1731,South Korea,Asia Pacific,KRW,Active,34
+SUP01732,Global Supplier 1732,Italy,Europe,EUR,Active,6
+SUP01733,Global Supplier 1733,Germany,Europe,EUR,Inactive,24
+SUP01734,Global Supplier 1734,Spain,Europe,EUR,Active,17
+SUP01735,Global Supplier 1735,Kenya,Africa,KES,Active,39
+SUP01736,Global Supplier 1736,Argentina,South America,ARS,Active,26
+SUP01737,Global Supplier 1737,Saudi Arabia,Middle East,SAR,Active,3
+SUP01738,Global Supplier 1738,China,Asia Pacific,CNY,Active,7
+SUP01739,Global Supplier 1739,Germany,Europe,EUR,Active,45
+SUP01740,Global Supplier 1740,Nigeria,Africa,NGN,Inactive,28
+SUP01741,Global Supplier 1741,Italy,Europe,EUR,Active,39
+SUP01742,Global Supplier 1742,Saudi Arabia,Middle East,SAR,Active,44
+SUP01743,Global Supplier 1743,India,Asia Pacific,INR,Active,10
+SUP01744,Global Supplier 1744,Canada,North America,CAD,Inactive,2
+SUP01745,Global Supplier 1745,UAE,Middle East,AED,Inactive,18
+SUP01746,Global Supplier 1746,Argentina,South America,ARS,Active,12
+SUP01747,Global Supplier 1747,Germany,Europe,EUR,Inactive,3
+SUP01748,Global Supplier 1748,Argentina,South America,ARS,Active,38
+SUP01749,Global Supplier 1749,India,Asia Pacific,INR,Active,41
+SUP01750,Global Supplier 1750,Kenya,Africa,KES,Inactive,8
+SUP01751,Global Supplier 1751,Netherlands,Europe,EUR,Active,40
+SUP01752,Global Supplier 1752,Germany,Europe,EUR,Inactive,25
+SUP01753,Global Supplier 1753,Netherlands,Europe,EUR,Active,13
+SUP01754,Global Supplier 1754,Nigeria,Africa,NGN,Inactive,9
+SUP01755,Global Supplier 1755,Kenya,Africa,KES,Active,41
+SUP01756,Global Supplier 1756,Nigeria,Africa,NGN,Active,26
+SUP01757,Global Supplier 1757,South Korea,Asia Pacific,KRW,Active,7
+SUP01758,Global Supplier 1758,Germany,Europe,EUR,Inactive,3
+SUP01759,Global Supplier 1759,South Korea,Asia Pacific,KRW,Inactive,27
+SUP01760,Global Supplier 1760,Nigeria,Africa,NGN,Active,9
+SUP01761,Global Supplier 1761,Brazil,South America,BRL,Inactive,20
+SUP01762,Global Supplier 1762,Canada,North America,CAD,Inactive,9
+SUP01763,Global Supplier 1763,Kenya,Africa,KES,Active,30
+SUP01764,Global Supplier 1764,Italy,Europe,EUR,Inactive,17
+SUP01765,Global Supplier 1765,Netherlands,Europe,EUR,Inactive,29
+SUP01766,Global Supplier 1766,Mexico,North America,MXN,Active,31
+SUP01767,Global Supplier 1767,China,Asia Pacific,CNY,Inactive,5
+SUP01768,Global Supplier 1768,USA,North America,USD,Active,45
+SUP01769,Global Supplier 1769,Argentina,South America,ARS,Active,6
+SUP01770,Global Supplier 1770,UK,Europe,GBP,Active,7
+SUP01771,Global Supplier 1771,UAE,Middle East,AED,Inactive,5
+SUP01772,Global Supplier 1772,Canada,North America,CAD,Inactive,10
+SUP01773,Global Supplier 1773,Brazil,South America,BRL,Active,25
+SUP01774,Global Supplier 1774,Qatar,Middle East,QAR,Active,19
+SUP01775,Global Supplier 1775,Canada,North America,CAD,Active,20
+SUP01776,Global Supplier 1776,Mexico,North America,MXN,Active,20
+SUP01777,Global Supplier 1777,Brazil,South America,BRL,Inactive,31
+SUP01778,Global Supplier 1778,Switzerland,Europe,CHF,Inactive,8
+SUP01779,Global Supplier 1779,South Korea,Asia Pacific,KRW,Inactive,40
+SUP01780,Global Supplier 1780,New Zealand,Asia Pacific,NZD,Active,15
+SUP01781,Global Supplier 1781,Singapore,Asia Pacific,SGD,Active,43
+SUP01782,Global Supplier 1782,UAE,Middle East,AED,Inactive,19
+SUP01783,Global Supplier 1783,New Zealand,Asia Pacific,NZD,Active,14
+SUP01784,Global Supplier 1784,Japan,Asia Pacific,JPY,Active,27
+SUP01785,Global Supplier 1785,Singapore,Asia Pacific,SGD,Inactive,45
+SUP01786,Global Supplier 1786,Switzerland,Europe,CHF,Inactive,43
+SUP01787,Global Supplier 1787,Mexico,North America,MXN,Active,19
+SUP01788,Global Supplier 1788,UK,Europe,GBP,Active,36
+SUP01789,Global Supplier 1789,China,Asia Pacific,CNY,Inactive,42
+SUP01790,Global Supplier 1790,Qatar,Middle East,QAR,Active,22
+SUP01791,Global Supplier 1791,Canada,North America,CAD,Inactive,37
+SUP01792,Global Supplier 1792,Nigeria,Africa,NGN,Inactive,23
+SUP01793,Global Supplier 1793,UK,Europe,GBP,Inactive,20
+SUP01794,Global Supplier 1794,South Africa,Africa,ZAR,Active,13
+SUP01795,Global Supplier 1795,New Zealand,Asia Pacific,NZD,Inactive,37
+SUP01796,Global Supplier 1796,Argentina,South America,ARS,Active,41
+SUP01797,Global Supplier 1797,France,Europe,EUR,Active,13
+SUP01798,Global Supplier 1798,USA,North America,USD,Inactive,45
+SUP01799,Global Supplier 1799,Australia,Asia Pacific,AUD,Inactive,40
+SUP01800,Global Supplier 1800,USA,North America,USD,Active,19
+SUP01801,Global Supplier 1801,South Korea,Asia Pacific,KRW,Active,33
+SUP01802,Global Supplier 1802,Canada,North America,CAD,Active,24
+SUP01803,Global Supplier 1803,New Zealand,Asia Pacific,NZD,Inactive,29
+SUP01804,Global Supplier 1804,Mexico,North America,MXN,Active,15
+SUP01805,Global Supplier 1805,Spain,Europe,EUR,Active,26
+SUP01806,Global Supplier 1806,UK,Europe,GBP,Inactive,33
+SUP01807,Global Supplier 1807,France,Europe,EUR,Active,42
+SUP01808,Global Supplier 1808,Qatar,Middle East,QAR,Active,5
+SUP01809,Global Supplier 1809,USA,North America,USD,Active,43
+SUP01810,Global Supplier 1810,South Africa,Africa,ZAR,Inactive,44
+SUP01811,Global Supplier 1811,Canada,North America,CAD,Active,35
+SUP01812,Global Supplier 1812,Spain,Europe,EUR,Active,37
+SUP01813,Global Supplier 1813,Italy,Europe,EUR,Active,28
+SUP01814,Global Supplier 1814,Mexico,North America,MXN,Active,42
+SUP01815,Global Supplier 1815,Japan,Asia Pacific,JPY,Active,30
+SUP01816,Global Supplier 1816,Canada,North America,CAD,Active,18
+SUP01817,Global Supplier 1817,Saudi Arabia,Middle East,SAR,Active,33
+SUP01818,Global Supplier 1818,Switzerland,Europe,CHF,Inactive,43
+SUP01819,Global Supplier 1819,Italy,Europe,EUR,Inactive,18
+SUP01820,Global Supplier 1820,Argentina,South America,ARS,Active,8
+SUP01821,Global Supplier 1821,Spain,Europe,EUR,Active,14
+SUP01822,Global Supplier 1822,Nigeria,Africa,NGN,Active,11
+SUP01823,Global Supplier 1823,Switzerland,Europe,CHF,Active,38
+SUP01824,Global Supplier 1824,Canada,North America,CAD,Inactive,19
+SUP01825,Global Supplier 1825,Saudi Arabia,Middle East,SAR,Inactive,21
+SUP01826,Global Supplier 1826,China,Asia Pacific,CNY,Inactive,34
+SUP01827,Global Supplier 1827,Nigeria,Africa,NGN,Inactive,20
+SUP01828,Global Supplier 1828,Spain,Europe,EUR,Active,39
+SUP01829,Global Supplier 1829,UAE,Middle East,AED,Inactive,8
+SUP01830,Global Supplier 1830,South Africa,Africa,ZAR,Active,4
+SUP01831,Global Supplier 1831,Mexico,North America,MXN,Inactive,5
+SUP01832,Global Supplier 1832,Singapore,Asia Pacific,SGD,Active,20
+SUP01833,Global Supplier 1833,Australia,Asia Pacific,AUD,Inactive,43
+SUP01834,Global Supplier 1834,South Korea,Asia Pacific,KRW,Active,41
+SUP01835,Global Supplier 1835,Netherlands,Europe,EUR,Inactive,23
+SUP01836,Global Supplier 1836,China,Asia Pacific,CNY,Inactive,44
+SUP01837,Global Supplier 1837,Brazil,South America,BRL,Active,17
+SUP01838,Global Supplier 1838,South Africa,Africa,ZAR,Inactive,2
+SUP01839,Global Supplier 1839,Qatar,Middle East,QAR,Active,36
+SUP01840,Global Supplier 1840,Saudi Arabia,Middle East,SAR,Inactive,25
+SUP01841,Global Supplier 1841,Brazil,South America,BRL,Inactive,20
+SUP01842,Global Supplier 1842,Switzerland,Europe,CHF,Active,2
+SUP01843,Global Supplier 1843,Netherlands,Europe,EUR,Inactive,31
+SUP01844,Global Supplier 1844,Kenya,Africa,KES,Inactive,17
+SUP01845,Global Supplier 1845,New Zealand,Asia Pacific,NZD,Active,9
+SUP01846,Global Supplier 1846,UK,Europe,GBP,Inactive,43
+SUP01847,Global Supplier 1847,India,Asia Pacific,INR,Active,15
+SUP01848,Global Supplier 1848,Kenya,Africa,KES,Active,41
+SUP01849,Global Supplier 1849,New Zealand,Asia Pacific,NZD,Inactive,28
+SUP01850,Global Supplier 1850,Spain,Europe,EUR,Active,10
+SUP01851,Global Supplier 1851,South Africa,Africa,ZAR,Active,18
+SUP01852,Global Supplier 1852,UAE,Middle East,AED,Inactive,29
+SUP01853,Global Supplier 1853,Kenya,Africa,KES,Active,45
+SUP01854,Global Supplier 1854,Australia,Asia Pacific,AUD,Active,45
+SUP01855,Global Supplier 1855,Saudi Arabia,Middle East,SAR,Inactive,20
+SUP01856,Global Supplier 1856,Saudi Arabia,Middle East,SAR,Inactive,38
+SUP01857,Global Supplier 1857,Switzerland,Europe,CHF,Inactive,3
+SUP01858,Global Supplier 1858,Kenya,Africa,KES,Inactive,11
+SUP01859,Global Supplier 1859,Netherlands,Europe,EUR,Inactive,22
+SUP01860,Global Supplier 1860,UAE,Middle East,AED,Active,26
+SUP01861,Global Supplier 1861,Singapore,Asia Pacific,SGD,Active,24
+SUP01862,Global Supplier 1862,Kenya,Africa,KES,Active,42
+SUP01863,Global Supplier 1863,Spain,Europe,EUR,Inactive,37
+SUP01864,Global Supplier 1864,UK,Europe,GBP,Inactive,40
+SUP01865,Global Supplier 1865,Italy,Europe,EUR,Active,37
+SUP01866,Global Supplier 1866,Singapore,Asia Pacific,SGD,Inactive,24
+SUP01867,Global Supplier 1867,Saudi Arabia,Middle East,SAR,Inactive,25
+SUP01868,Global Supplier 1868,Canada,North America,CAD,Inactive,21
+SUP01869,Global Supplier 1869,New Zealand,Asia Pacific,NZD,Active,11
+SUP01870,Global Supplier 1870,UK,Europe,GBP,Active,33
+SUP01871,Global Supplier 1871,Canada,North America,CAD,Inactive,9
+SUP01872,Global Supplier 1872,Argentina,South America,ARS,Inactive,26
+SUP01873,Global Supplier 1873,Brazil,South America,BRL,Active,9
+SUP01874,Global Supplier 1874,Kenya,Africa,KES,Inactive,18
+SUP01875,Global Supplier 1875,Brazil,South America,BRL,Inactive,13
+SUP01876,Global Supplier 1876,Argentina,South America,ARS,Active,28
+SUP01877,Global Supplier 1877,Mexico,North America,MXN,Inactive,11
+SUP01878,Global Supplier 1878,New Zealand,Asia Pacific,NZD,Active,40
+SUP01879,Global Supplier 1879,Brazil,South America,BRL,Inactive,18
+SUP01880,Global Supplier 1880,Saudi Arabia,Middle East,SAR,Inactive,24
+SUP01881,Global Supplier 1881,Saudi Arabia,Middle East,SAR,Inactive,35
+SUP01882,Global Supplier 1882,Spain,Europe,EUR,Inactive,6
+SUP01883,Global Supplier 1883,New Zealand,Asia Pacific,NZD,Active,10
+SUP01884,Global Supplier 1884,Italy,Europe,EUR,Inactive,45
+SUP01885,Global Supplier 1885,Canada,North America,CAD,Inactive,5
+SUP01886,Global Supplier 1886,Brazil,South America,BRL,Inactive,6
+SUP01887,Global Supplier 1887,Netherlands,Europe,EUR,Inactive,37
+SUP01888,Global Supplier 1888,Switzerland,Europe,CHF,Inactive,4
+SUP01889,Global Supplier 1889,Nigeria,Africa,NGN,Inactive,6
+SUP01890,Global Supplier 1890,Australia,Asia Pacific,AUD,Inactive,17
+SUP01891,Global Supplier 1891,UK,Europe,GBP,Inactive,4
+SUP01892,Global Supplier 1892,Kenya,Africa,KES,Inactive,23
+SUP01893,Global Supplier 1893,Australia,Asia Pacific,AUD,Inactive,30
+SUP01894,Global Supplier 1894,South Africa,Africa,ZAR,Active,41
+SUP01895,Global Supplier 1895,Germany,Europe,EUR,Inactive,21
+SUP01896,Global Supplier 1896,Canada,North America,CAD,Inactive,10
+SUP01897,Global Supplier 1897,South Africa,Africa,ZAR,Active,40
+SUP01898,Global Supplier 1898,Nigeria,Africa,NGN,Active,10
+SUP01899,Global Supplier 1899,Mexico,North America,MXN,Inactive,41
+SUP01900,Global Supplier 1900,South Korea,Asia Pacific,KRW,Inactive,41
+SUP01901,Global Supplier 1901,Italy,Europe,EUR,Active,12
+SUP01902,Global Supplier 1902,Nigeria,Africa,NGN,Active,30
+SUP01903,Global Supplier 1903,Spain,Europe,EUR,Active,12
+SUP01904,Global Supplier 1904,Spain,Europe,EUR,Inactive,18
+SUP01905,Global Supplier 1905,Germany,Europe,EUR,Active,40
+SUP01906,Global Supplier 1906,Argentina,South America,ARS,Active,25
+SUP01907,Global Supplier 1907,Spain,Europe,EUR,Inactive,22
+SUP01908,Global Supplier 1908,Australia,Asia Pacific,AUD,Inactive,14
+SUP01909,Global Supplier 1909,Spain,Europe,EUR,Inactive,33
+SUP01910,Global Supplier 1910,UAE,Middle East,AED,Active,20
+SUP01911,Global Supplier 1911,Argentina,South America,ARS,Active,5
+SUP01912,Global Supplier 1912,Canada,North America,CAD,Inactive,26
+SUP01913,Global Supplier 1913,Argentina,South America,ARS,Active,19
+SUP01914,Global Supplier 1914,France,Europe,EUR,Active,3
+SUP01915,Global Supplier 1915,South Korea,Asia Pacific,KRW,Active,43
+SUP01916,Global Supplier 1916,UAE,Middle East,AED,Active,23
+SUP01917,Global Supplier 1917,South Korea,Asia Pacific,KRW,Inactive,3
+SUP01918,Global Supplier 1918,USA,North America,USD,Active,29
+SUP01919,Global Supplier 1919,UAE,Middle East,AED,Active,18
+SUP01920,Global Supplier 1920,Netherlands,Europe,EUR,Inactive,24
+SUP01921,Global Supplier 1921,Canada,North America,CAD,Active,32
+SUP01922,Global Supplier 1922,Kenya,Africa,KES,Inactive,32
+SUP01923,Global Supplier 1923,South Korea,Asia Pacific,KRW,Inactive,44
+SUP01924,Global Supplier 1924,South Africa,Africa,ZAR,Inactive,39
+SUP01925,Global Supplier 1925,Australia,Asia Pacific,AUD,Inactive,43
+SUP01926,Global Supplier 1926,Germany,Europe,EUR,Inactive,7
+SUP01927,Global Supplier 1927,Singapore,Asia Pacific,SGD,Active,12
+SUP01928,Global Supplier 1928,Australia,Asia Pacific,AUD,Active,6
+SUP01929,Global Supplier 1929,Netherlands,Europe,EUR,Inactive,30
+SUP01930,Global Supplier 1930,Switzerland,Europe,CHF,Active,29
+SUP01931,Global Supplier 1931,India,Asia Pacific,INR,Active,19
+SUP01932,Global Supplier 1932,Mexico,North America,MXN,Active,35
+SUP01933,Global Supplier 1933,New Zealand,Asia Pacific,NZD,Inactive,14
+SUP01934,Global Supplier 1934,Qatar,Middle East,QAR,Active,3
+SUP01935,Global Supplier 1935,Canada,North America,CAD,Active,29
+SUP01936,Global Supplier 1936,Spain,Europe,EUR,Inactive,26
+SUP01937,Global Supplier 1937,UK,Europe,GBP,Inactive,4
+SUP01938,Global Supplier 1938,Switzerland,Europe,CHF,Inactive,41
+SUP01939,Global Supplier 1939,Nigeria,Africa,NGN,Inactive,44
+SUP01940,Global Supplier 1940,Kenya,Africa,KES,Active,41
+SUP01941,Global Supplier 1941,Netherlands,Europe,EUR,Active,43
+SUP01942,Global Supplier 1942,Nigeria,Africa,NGN,Inactive,30
+SUP01943,Global Supplier 1943,Brazil,South America,BRL,Inactive,2
+SUP01944,Global Supplier 1944,Japan,Asia Pacific,JPY,Inactive,37
+SUP01945,Global Supplier 1945,Netherlands,Europe,EUR,Inactive,18
+SUP01946,Global Supplier 1946,Switzerland,Europe,CHF,Active,27
+SUP01947,Global Supplier 1947,South Korea,Asia Pacific,KRW,Inactive,16
+SUP01948,Global Supplier 1948,Qatar,Middle East,QAR,Inactive,28
+SUP01949,Global Supplier 1949,UAE,Middle East,AED,Inactive,39
+SUP01950,Global Supplier 1950,UAE,Middle East,AED,Inactive,14
+SUP01951,Global Supplier 1951,France,Europe,EUR,Active,4
+SUP01952,Global Supplier 1952,Australia,Asia Pacific,AUD,Inactive,32
+SUP01953,Global Supplier 1953,UAE,Middle East,AED,Inactive,12
+SUP01954,Global Supplier 1954,Japan,Asia Pacific,JPY,Inactive,15
+SUP01955,Global Supplier 1955,New Zealand,Asia Pacific,NZD,Active,15
+SUP01956,Global Supplier 1956,Kenya,Africa,KES,Inactive,12
+SUP01957,Global Supplier 1957,Nigeria,Africa,NGN,Active,31
+SUP01958,Global Supplier 1958,UAE,Middle East,AED,Inactive,6
+SUP01959,Global Supplier 1959,South Korea,Asia Pacific,KRW,Active,31
+SUP01960,Global Supplier 1960,Mexico,North America,MXN,Inactive,19
+SUP01961,Global Supplier 1961,New Zealand,Asia Pacific,NZD,Active,42
+SUP01962,Global Supplier 1962,Brazil,South America,BRL,Inactive,14
+SUP01963,Global Supplier 1963,South Africa,Africa,ZAR,Active,2
+SUP01964,Global Supplier 1964,Australia,Asia Pacific,AUD,Active,45
+SUP01965,Global Supplier 1965,China,Asia Pacific,CNY,Inactive,31
+SUP01966,Global Supplier 1966,Spain,Europe,EUR,Active,21
+SUP01967,Global Supplier 1967,Japan,Asia Pacific,JPY,Active,9
+SUP01968,Global Supplier 1968,South Africa,Africa,ZAR,Inactive,5
+SUP01969,Global Supplier 1969,New Zealand,Asia Pacific,NZD,Inactive,15
+SUP01970,Global Supplier 1970,Nigeria,Africa,NGN,Inactive,23
+SUP01971,Global Supplier 1971,India,Asia Pacific,INR,Inactive,38
+SUP01972,Global Supplier 1972,France,Europe,EUR,Active,8
+SUP01973,Global Supplier 1973,Canada,North America,CAD,Active,43
+SUP01974,Global Supplier 1974,Italy,Europe,EUR,Inactive,43
+SUP01975,Global Supplier 1975,Spain,Europe,EUR,Active,21
+SUP01976,Global Supplier 1976,Australia,Asia Pacific,AUD,Inactive,43
+SUP01977,Global Supplier 1977,China,Asia Pacific,CNY,Active,9
+SUP01978,Global Supplier 1978,South Korea,Asia Pacific,KRW,Active,27
+SUP01979,Global Supplier 1979,Switzerland,Europe,CHF,Inactive,6
+SUP01980,Global Supplier 1980,New Zealand,Asia Pacific,NZD,Active,15
+SUP01981,Global Supplier 1981,Australia,Asia Pacific,AUD,Active,41
+SUP01982,Global Supplier 1982,Singapore,Asia Pacific,SGD,Inactive,22
+SUP01983,Global Supplier 1983,Switzerland,Europe,CHF,Active,44
+SUP01984,Global Supplier 1984,Italy,Europe,EUR,Active,17
+SUP01985,Global Supplier 1985,Australia,Asia Pacific,AUD,Active,22
+SUP01986,Global Supplier 1986,Germany,Europe,EUR,Inactive,20
+SUP01987,Global Supplier 1987,South Korea,Asia Pacific,KRW,Active,36
+SUP01988,Global Supplier 1988,Argentina,South America,ARS,Inactive,21
+SUP01989,Global Supplier 1989,South Korea,Asia Pacific,KRW,Inactive,39
+SUP01990,Global Supplier 1990,Mexico,North America,MXN,Inactive,36
+SUP01991,Global Supplier 1991,Spain,Europe,EUR,Active,36
+SUP01992,Global Supplier 1992,Italy,Europe,EUR,Inactive,15
+SUP01993,Global Supplier 1993,South Korea,Asia Pacific,KRW,Inactive,24
+SUP01994,Global Supplier 1994,Singapore,Asia Pacific,SGD,Inactive,45
+SUP01995,Global Supplier 1995,Italy,Europe,EUR,Active,3
+SUP01996,Global Supplier 1996,Saudi Arabia,Middle East,SAR,Active,29
+SUP01997,Global Supplier 1997,Netherlands,Europe,EUR,Inactive,2
+SUP01998,Global Supplier 1998,Canada,North America,CAD,Active,28
+SUP01999,Global Supplier 1999,Italy,Europe,EUR,Inactive,9
+SUP02000,Global Supplier 2000,Brazil,South America,BRL,Inactive,7
